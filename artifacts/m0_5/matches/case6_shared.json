@@ -1,0 +1,1381 @@
+{
+  "circuit": "case6_shared",
+  "matches": [
+    {
+      "match_id": "case6_shared:m0",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m1",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m2",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m3",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m4",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m5",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m6",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m7",
+      "root": 7,
+      "cut_id": "case6_shared:n7:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        1,
+        2
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m8",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m9",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m10",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m11",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m12",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m13",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m14",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m15",
+      "root": 8,
+      "cut_id": "case6_shared:n8:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        3,
+        7
+      ],
+      "covered_internal_nodes": [
+        8
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m16",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m17",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m18",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m19",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m20",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m21",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m22",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m23",
+      "root": 9,
+      "cut_id": "case6_shared:n9:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        4,
+        7
+      ],
+      "covered_internal_nodes": [
+        9
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m24",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m25",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m26",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m27",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m28",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m29",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m30",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m31",
+      "root": 10,
+      "cut_id": "case6_shared:n10:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        5,
+        8
+      ],
+      "covered_internal_nodes": [
+        10
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m32",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m33",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m34",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m35",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m36",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m37",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m38",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m39",
+      "root": 11,
+      "cut_id": "case6_shared:n11:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        6,
+        9
+      ],
+      "covered_internal_nodes": [
+        11
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m40",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m41",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m42",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m43",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m44",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m45",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "OR2x4_ASAP7_75t_R",
+      "cell_area": 0.12,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m46",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m47",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c0",
+      "cell_name": "NAND2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0
+      ],
+      "input_phases": [
+        1,
+        1
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        10,
+        11
+      ],
+      "covered_internal_nodes": [
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m48",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c1",
+      "cell_name": "OA21x2_ASAP7_75t_R",
+      "cell_area": 0.1,
+      "input_permutation": [
+        0,
+        1,
+        2
+      ],
+      "input_phases": [
+        1,
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        6,
+        9,
+        10
+      ],
+      "covered_internal_nodes": [
+        11,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m49",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c1",
+      "cell_name": "OA21x2_ASAP7_75t_R",
+      "cell_area": 0.1,
+      "input_permutation": [
+        1,
+        0,
+        2
+      ],
+      "input_phases": [
+        1,
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        6,
+        9,
+        10
+      ],
+      "covered_internal_nodes": [
+        11,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m50",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c1",
+      "cell_name": "AO21x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1,
+        2
+      ],
+      "input_phases": [
+        0,
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        6,
+        9,
+        10
+      ],
+      "covered_internal_nodes": [
+        11,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m51",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c1",
+      "cell_name": "AO21x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0,
+        2
+      ],
+      "input_phases": [
+        0,
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        6,
+        9,
+        10
+      ],
+      "covered_internal_nodes": [
+        11,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m52",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c2",
+      "cell_name": "OA21x2_ASAP7_75t_R",
+      "cell_area": 0.1,
+      "input_permutation": [
+        0,
+        1,
+        2
+      ],
+      "input_phases": [
+        1,
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        5,
+        8,
+        11
+      ],
+      "covered_internal_nodes": [
+        10,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m53",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c2",
+      "cell_name": "OA21x2_ASAP7_75t_R",
+      "cell_area": 0.1,
+      "input_permutation": [
+        1,
+        0,
+        2
+      ],
+      "input_phases": [
+        1,
+        1,
+        1
+      ],
+      "output_phase": 0,
+      "cut_leaves": [
+        5,
+        8,
+        11
+      ],
+      "covered_internal_nodes": [
+        10,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m54",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c2",
+      "cell_name": "AO21x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        0,
+        1,
+        2
+      ],
+      "input_phases": [
+        0,
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        5,
+        8,
+        11
+      ],
+      "covered_internal_nodes": [
+        10,
+        12
+      ],
+      "truth_verified": true
+    },
+    {
+      "match_id": "case6_shared:m55",
+      "root": 12,
+      "cut_id": "case6_shared:n12:c2",
+      "cell_name": "AO21x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "input_permutation": [
+        1,
+        0,
+        2
+      ],
+      "input_phases": [
+        0,
+        0,
+        0
+      ],
+      "output_phase": 1,
+      "cut_leaves": [
+        5,
+        8,
+        11
+      ],
+      "covered_internal_nodes": [
+        10,
+        12
+      ],
+      "truth_verified": true
+    }
+  ]
+}

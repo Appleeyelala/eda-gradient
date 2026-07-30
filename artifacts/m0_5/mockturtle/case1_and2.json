@@ -1,0 +1,9 @@
+{
+  "circuit": "case1_and2",
+  "area": 0.09,
+  "stats_area": 0.09000000357627869,
+  "cells": {
+    "AND2x2_ASAP7_75t_R": 1
+  },
+  "mapping_error": false
+}

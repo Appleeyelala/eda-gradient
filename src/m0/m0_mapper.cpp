@@ -6,6 +6,7 @@
 #include <set>
 #include <string>
 #include <vector>
+#include <cstdio>
 
 #include <kitty/kitty.hpp>
 #include <lorina/genlib.hpp>
@@ -14,6 +15,7 @@
 #include <mockturtle/algorithms/emap.hpp>
 #include <mockturtle/algorithms/simulation.hpp>
 #include <mockturtle/io/write_aiger.hpp>
+#include <mockturtle/io/aiger_reader.hpp>
 #include <mockturtle/io/genlib_reader.hpp>
 #include <mockturtle/io/verilog_reader.hpp>
 #include <mockturtle/io/write_dot.hpp>
@@ -24,6 +26,7 @@
 
 using json = nlohmann::ordered_json;
 using namespace mockturtle;
+static std::string sha256(std::filesystem::path const& p){auto s=p.string();if(s.find('\'')!=std::string::npos)throw std::runtime_error("unsupported quote in path");std::string cmd="sha256sum '"+s+"'";FILE*f=popen(cmd.c_str(),"r");char b[128]{};if(!f||!fgets(b,sizeof b,f)||pclose(f)!=0)throw std::runtime_error("sha256sum failed");return std::string(b,64);}
 
 static void save_json(std::filesystem::path const& p, json const& j) {
   std::filesystem::create_directories(p.parent_path());
@@ -59,7 +62,7 @@ static bool configured_gate_matches(gate const& g, kitty::dynamic_truth_table co
   return true;
 }
 
-static aig_network build_case(std::string const& name) {
+static aig_network build_fixture(std::string const& name) {
   aig_network a;
   if (name == "case1_and2") { auto x=a.create_pi(), y=a.create_pi(); a.create_po(a.create_and(x,y)); }
   else if (name == "case2_and_tree") { auto x=a.create_pi(),y=a.create_pi(),z=a.create_pi(); auto n=a.create_and(x,y); a.create_po(a.create_and(n,z)); }
@@ -72,18 +75,22 @@ static aig_network build_case(std::string const& name) {
 }
 
 int main(int argc, char** argv) {
-  if (argc != 6) {
-    std::cerr << "usage: m0_mapper <case> <verilog> <genlib> <artifact-root> <mock-verilog>\n";
+  if (argc != 11) {
+    std::cerr << "usage: m0_mapper --input-aiger PATH --case-id ID --genlib PATH --artifact-root PATH --mock-verilog PATH\n";
     return 2;
   }
-  std::string name = argv[1];
-  std::filesystem::path verilog = argv[2], genlib = argv[3], out = argv[4], mock_v = argv[5];
+  std::string name; std::filesystem::path input,genlib,out,mock_v;
+  for(int i=1;i<argc;i+=2){std::string k=argv[i],v=argv[i+1];if(k=="--input-aiger")input=v;else if(k=="--case-id")name=v;else if(k=="--genlib")genlib=v;else if(k=="--artifact-root")out=v;else if(k=="--mock-verilog")mock_v=v;else return 2;}
+  if(!std::filesystem::exists(input)){std::cerr<<"input AIGER does not exist\n";return 3;}
 
-  aig_network aig = build_case(name);
+  aig_network aig;
+  if(lorina::read_aiger(input.string(),aiger_reader(aig))!=lorina::return_code::success){std::cerr<<"failed to read AIGER\n";return 3;}
+  if(aig.num_pos()!=1){std::cerr<<"tree-only mode requires exactly one PO\n";return 3;}
   write_aiger(aig, (out / "aiger" / (name + ".aig")).string());
   write_dot(aig, (out / "topology" / (name + ".dot")).string());
 
-  json topo{{"circuit", name}, {"pis", aig.num_pis()}, {"pos", aig.num_pos()}, {"aig_nodes", aig.num_gates()}, {"nodes", json::array()}, {"outputs", json::array()}};
+  json topo{{"circuit", name},{"input_aiger",std::filesystem::absolute(input).string()},{"input_sha256",sha256(input)},{"input_format","AIGER"},{"reader_commit","25beb0e294e4613bb9fe62319b91d9f2ab764e88"}, {"pis", aig.num_pis()}, {"pos", aig.num_pos()}, {"aig_nodes", aig.num_gates()}, {"ordered_pis",json::array()},{"nodes", json::array()}, {"outputs", json::array()}};
+  uint32_t pi_i=0;aig.foreach_pi([&](auto n){topo["ordered_pis"].push_back({{"node",aig.node_to_index(n)},{"name","pi"+std::to_string(pi_i++)}});});
   aig.foreach_node([&](auto n) {
     json x{{"id", aig.node_to_index(n)}, {"is_pi", aig.is_pi(n)}, {"is_constant", aig.is_constant(n)}, {"fanout", aig.fanout_size(n)}, {"fanins", json::array()}};
     aig.foreach_fanin(n, [&](auto const& f) { x["fanins"].push_back({{"node", aig.node_to_index(aig.get_node(f))}, {"complemented", aig.is_complemented(f)}}); });
@@ -97,7 +104,7 @@ int main(int argc, char** argv) {
   cut_enumeration_params cps; cps.cut_size = 3; cps.cut_limit = 16; cps.minimize_truth_table = false;
   cut_enumeration_stats cst;
   auto cuts = cut_enumeration<aig_network, true>(aig, cps, &cst);
-  json cj{{"circuit", name}, {"cut_size", 3}, {"cut_limit", 16}, {"total_cuts", cuts.total_cuts()}, {"cuts", json::array()}};
+  json cj{{"circuit", name}, {"cut_size", 3}, {"cut_limit", 16}, {"mockturtle_total_cuts", cuts.total_cuts()}, {"cuts", json::array()}};
   json mj{{"circuit", name}, {"matches", json::array()}};
 
   std::vector<gate> gates;
@@ -137,6 +144,7 @@ int main(int argc, char** argv) {
     }
   });
   save_json(out / "cuts" / (name + ".json"), cj);
+  auto& cr=cj["cuts"];size_t trivial=std::count_if(cr.begin(),cr.end(),[](auto const&x){return x["trivial"].template get<bool>();});cj["all_cut_records"]=cr.size();cj["trivial_cuts"]=trivial;cj["pi_cuts"]=std::count_if(cr.begin(),cr.end(),[](auto const&x){return x["root_is_pi"].template get<bool>();});cj["constant_cuts"]=0;cj["pruned_cuts"]=0;cj["nontrivial_cuts"]=cr.size()-trivial;cj["mapping_candidate_cuts"]=cr.size()-trivial;save_json(out / "cuts" / (name + ".json"), cj);
   save_json(out / "matches" / (name + ".json"), mj);
 
   emap_params eps; eps.area_oriented_mapping = true; eps.matching_mode = emap_params::boolean; eps.map_multioutput = false; eps.cut_enumeration_ps.cut_limit = 16; eps.cut_enumeration_ps.minimize_truth_table = false;

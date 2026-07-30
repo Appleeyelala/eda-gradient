@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/artifacts/abc/build-src/abc -c read_library\ /data/wushangge/eda-gradient-repro/configs/m0_asap7_subset.genlib\;\ cec\ -n\ /data/wushangge/eda-gradient-repro/circuits/m0/case3_and_or.v\ /data/wushangge/eda-gradient-repro/artifacts/m0_5/abc/case3_and_or_reference.blif 

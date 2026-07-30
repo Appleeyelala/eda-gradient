@@ -3,10 +3,9 @@ import argparse, json
 from pathlib import Path
 
 INV_NAME, INV_AREA = "INVx1_ASAP7_75t_R", 0.04
-INPUTS = {
- "case1_and2":["a","b"], "case2_and_tree":["a","b","c"], "case3_and_or":["a","b","c"],
- "case4_distributive_a":["a","b","c"], "case5_distributive_b":["a","b","c"],
- "case6_shared":["a","b","c","d","e","f"]}
+def ident(s):
+ s=''.join(c if c.isalnum() or c in '_$' else '_' for c in s)
+ return s if s and (s[0].isalpha() or s[0]=='_') else '_'+s
 
 def key(c):
     return (round(c["cost"], 12), c["cell_count"], -len(c.get("covered_internal_nodes", [])),
@@ -15,6 +14,7 @@ def key(c):
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("case"); ap.add_argument("topology"); ap.add_argument("matches"); ap.add_argument("output"); ap.add_argument("netlist")
     ap.add_argument("--exclude-cell-substring", action="append", default=[])
+    ap.add_argument("--sharing-policy",choices=('report','reject'),default='reject')
     a=ap.parse_args()
     with open(a.topology) as f: topo=json.load(f)
     with open(a.matches) as f: matches=json.load(f)["matches"]
@@ -71,19 +71,22 @@ def main():
             for x in c["child_states"]: walk(tuple(x))
     walk(root_state)
     unique_area=sum((c.get("cell_area",INV_AREA) if c["kind"] in ("match","inv") else 0) for c in unique.values())
-    result={"circuit":a.case,"root_state":list(root_state),"tree_expanded_area":dp[root_state]["cost"],
+    repeated=any(n>1 and dp[s]["kind"] not in ('pi','constant') for s,n in visits.items())
+    result={"circuit":a.case,"root_state":list(root_state),"tree_expanded_area":dp[root_state]["cost"] if not(repeated and a.sharing_policy=='reject') else None,
             "unique_selected_cell_area":unique_area,"expanded_selections":expanded,
             "unique_selections":[{"state":list(s),"selection":c} for s,c in sorted(unique.items())],
             "repeated_states":[{"state":list(s),"visits":n} for s,n in visits.items() if n>1],
-            "has_repeated_counting":any(n>1 for n in visits.values()),"dp_states":candidates,
+            "has_repeated_counting":repeated,"sharing_policy":a.sharing_policy,"tree_like":not repeated,"m1_eligible":not repeated,"dp_states":candidates,
             "tie_break":"cost,cell_count,-covered_nodes,cell_name,cut_id,match_id"}
     result["excluded_cell_substrings"]=a.exclude_cell_substring
     Path(a.output).parent.mkdir(parents=True,exist_ok=True)
     with open(a.output,"w") as f: json.dump(result,f,indent=2,sort_keys=True)
+    if repeated and a.sharing_policy=='reject': raise RuntimeError('tree-like covering only: repeated nonterminal DP state')
 
-    pi_ids=[n["id"] for n in topo["nodes"] if n["is_pi"]]; pi_name=dict(zip(pi_ids,INPUTS[a.case])); wires={}
-    ports=", ".join(INPUTS[a.case]+["y"])
-    lines=[f"module {a.case}_m0 ( {ports} );",f"  input {', '.join(INPUTS[a.case])};","  output y;"]
+    pis=topo.get('ordered_pis') or [{"node":n["id"],"name":f"pi{i}"} for i,n in enumerate(x for x in topo["nodes"] if x["is_pi"])]
+    names=[ident(x.get('name') or f'pi{i}') for i,x in enumerate(pis)];pi_name={x['node']:names[i] for i,x in enumerate(pis)};wires={}
+    ports=", ".join(names+["y"])
+    lines=[f"module {ident(a.case)}_m0 ( {ports} );",f"  input {', '.join(names)};","  output y;"]
     def emit(state):
         if state in wires: return wires[state]
         v,p=state; c=dp[state]
