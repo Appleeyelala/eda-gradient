@@ -1,0 +1,22 @@
+/data/wushangge/eda-gradient-m1/tests/m1/test_soft_dp.py:10: ResourceWarning: unclosed file <_io.TextIOWrapper name='/data/wushangge/eda-gradient-m1/artifacts/m1/action_graphs/case3_and_or.json' mode='r' encoding='utf-8'>
+  c.g=json.load(open(ROOT/'artifacts/m1/action_graphs/case3_and_or.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+test_case6_rejected (test_soft_dp.T.test_case6_rejected) ... /data/wushangge/eda-gradient-m1/tests/m1/test_soft_dp.py:23: ResourceWarning: unclosed file <_io.TextIOWrapper name='/data/wushangge/eda-gradient-m1/artifacts/m0_5/topology/case6_shared.json' mode='r' encoding='utf-8'>
+  with self.assertRaises(ValueError):build(json.load(open(ROOT/'artifacts/m0_5/topology/case6_shared.json')),json.load(open(ROOT/'artifacts/m0_5/matches/case6_shared.json')),json.load(open(ROOT/'artifacts/m0_5/coverings/case6_shared.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/data/wushangge/eda-gradient-m1/tests/m1/test_soft_dp.py:23: ResourceWarning: unclosed file <_io.TextIOWrapper name='/data/wushangge/eda-gradient-m1/artifacts/m0_5/matches/case6_shared.json' mode='r' encoding='utf-8'>
+  with self.assertRaises(ValueError):build(json.load(open(ROOT/'artifacts/m0_5/topology/case6_shared.json')),json.load(open(ROOT/'artifacts/m0_5/matches/case6_shared.json')),json.load(open(ROOT/'artifacts/m0_5/coverings/case6_shared.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/data/wushangge/eda-gradient-m1/tests/m1/test_soft_dp.py:23: ResourceWarning: unclosed file <_io.TextIOWrapper name='/data/wushangge/eda-gradient-m1/artifacts/m0_5/coverings/case6_shared.json' mode='r' encoding='utf-8'>
+  with self.assertRaises(ValueError):build(json.load(open(ROOT/'artifacts/m0_5/topology/case6_shared.json')),json.load(open(ROOT/'artifacts/m0_5/matches/case6_shared.json')),json.load(open(ROOT/'artifacts/m0_5/coverings/case6_shared.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_finite_difference (test_soft_dp.T.test_finite_difference) ... ok
+test_graph (test_soft_dp.T.test_graph) ... ok
+test_oracle (test_soft_dp.T.test_oracle) ... ok
+test_probability_and_gradient (test_soft_dp.T.test_probability_and_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+OK

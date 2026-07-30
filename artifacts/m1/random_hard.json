@@ -1,0 +1,112 @@
+{
+  "case1_and2": [
+    {
+      "area": 0.13,
+      "seed": 0
+    },
+    {
+      "area": 0.17,
+      "seed": 1
+    },
+    {
+      "area": 0.09,
+      "seed": 2
+    },
+    {
+      "area": 0.17,
+      "seed": 3
+    },
+    {
+      "area": 0.17,
+      "seed": 4
+    }
+  ],
+  "case2_and_tree": [
+    {
+      "area": 0.22,
+      "seed": 0
+    },
+    {
+      "area": 0.39999999999999997,
+      "seed": 1
+    },
+    {
+      "area": 0.26,
+      "seed": 2
+    },
+    {
+      "area": 0.41,
+      "seed": 3
+    },
+    {
+      "area": 0.39999999999999997,
+      "seed": 4
+    }
+  ],
+  "case3_and_or": [
+    {
+      "area": 0.26,
+      "seed": 0
+    },
+    {
+      "area": 0.21,
+      "seed": 1
+    },
+    {
+      "area": 0.22,
+      "seed": 2
+    },
+    {
+      "area": 0.29,
+      "seed": 3
+    },
+    {
+      "area": 0.36,
+      "seed": 4
+    }
+  ],
+  "case4_distributive_a": [
+    {
+      "area": 0.31000000000000005,
+      "seed": 0
+    },
+    {
+      "area": 0.33999999999999997,
+      "seed": 1
+    },
+    {
+      "area": 0.55,
+      "seed": 2
+    },
+    {
+      "area": 0.42,
+      "seed": 3
+    },
+    {
+      "area": 0.31,
+      "seed": 4
+    }
+  ],
+  "case5_distributive_b": [
+    {
+      "area": 0.1,
+      "seed": 0
+    },
+    {
+      "area": 0.36,
+      "seed": 1
+    },
+    {
+      "area": 0.3,
+      "seed": 2
+    },
+    {
+      "area": 0.29,
+      "seed": 3
+    },
+    {
+      "area": 0.36,
+      "seed": 4
+    }
+  ]
+}

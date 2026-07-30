@@ -1,0 +1,12 @@
+dtype: float64
+device: cpu
+seeds: [0, 1, 2, 3, 4]
+steps: 1000
+learning_rate: 0.05
+initial_temperature: 1.0
+final_temperature: 0.05
+log_interval: 10
+finite_difference_epsilon: 1.0e-6
+finite_difference_relative_tolerance: 1.0e-5
+cases: [case1_and2, case2_and_tree, case3_and_or, case4_distributive_a, case5_distributive_b]
+m0_optima: {case1_and2: 0.09, case2_and_tree: 0.18, case3_and_or: 0.09, case4_distributive_a: 0.10, case5_distributive_b: 0.10}
