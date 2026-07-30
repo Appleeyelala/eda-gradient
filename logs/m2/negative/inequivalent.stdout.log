@@ -1,0 +1,6 @@
+======== ABC command line "cec -n /data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g000/g000_c00.v /data/wushangge/eda-gradient-m2/tests/m2/fixtures/inequivalent_4input.v"
+Networks are NOT EQUIVALENT.  Time =     0.00 sec
+INPUT: pi0 = 1'h1, pi1 = 1'h0, pi2 = 1'h1, pi3 = 1'h0.  OUTPUT: po0 = 1'h0 (g000_c00), po0 = 1'h1 (inequivalent_4input).
+Verification failed for at least 1 outputs:  po0
+Output po0: Value in Network1 = 0. Value in Network2 = 1.
+Input pattern:  pi0=1 pi3=0 pi1=0 pi2=1

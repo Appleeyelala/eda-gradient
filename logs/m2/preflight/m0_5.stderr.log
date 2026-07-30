@@ -1,0 +1,24 @@
+test_exit (test_cec_parser.TestCEC.test_exit) ... ok
+test_failed (test_cec_parser.TestCEC.test_failed) ... ok
+test_negative (test_cec_parser.TestCEC.test_negative) ... ok
+test_success (test_cec_parser.TestCEC.test_success) ... ok
+test_unknown (test_cec_parser.TestCEC.test_unknown) ... ok
+test_missing (test_generic_pipeline.TestGeneric.test_missing) ... ok
+test_same_id_different_input (test_generic_pipeline.TestGeneric.test_same_id_different_input) ... /data/wushangge/eda-gradient-m2/tests/m0_5/test_generic_pipeline.py:12: ResourceWarning: unclosed file <_io.TextIOWrapper name='/data/wushangge/eda-gradient-m2/tmp/m2-31193/tmpgshaop2u/a/topology/novel-id.json' mode='r' encoding='utf-8'>
+  a=json.load(open(d/'a/topology/novel-id.json'));b=json.load(open(d/'b/topology/novel-id.json'));self.assertNotEqual(a['input_sha256'],b['input_sha256']);self.assertNotEqual(a['truth_table_hex'],b['truth_table_hex'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/data/wushangge/eda-gradient-m2/tests/m0_5/test_generic_pipeline.py:12: ResourceWarning: unclosed file <_io.TextIOWrapper name='/data/wushangge/eda-gradient-m2/tmp/m2-31193/tmpgshaop2u/b/topology/novel-id.json' mode='r' encoding='utf-8'>
+  a=json.load(open(d/'a/topology/novel-id.json'));b=json.load(open(d/'b/topology/novel-id.json'));self.assertNotEqual(a['input_sha256'],b['input_sha256']);self.assertNotEqual(a['truth_table_hex'],b['truth_table_hex'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_bad_arity (test_match_verify.TestMatch.test_bad_arity) ... ok
+test_bad_function (test_match_verify.TestMatch.test_bad_function) ... ok
+test_bad_input_phase (test_match_verify.TestMatch.test_bad_input_phase) ... ok
+test_bad_output_phase (test_match_verify.TestMatch.test_bad_output_phase) ... ok
+test_bad_permutation (test_match_verify.TestMatch.test_bad_permutation) ... ok
+test_legal (test_match_verify.TestMatch.test_legal) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.119s
+
+OK

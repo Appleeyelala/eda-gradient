@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/artifacts/abc/build-src/abc -c cec\ -n\ /data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g000/g000_c00.v\ /data/wushangge/eda-gradient-m2/tests/m2/fixtures/inequivalent_4input.v 

@@ -1,0 +1,25 @@
+module g029_c03_m0 ( pi0, pi1, pi2, pi3, pi4, pi5, pi6, pi7, y );
+  input pi0, pi1, pi2, pi3, pi4, pi5, pi6, pi7;
+  output y;
+  wire w_21_0;
+  wire w_9_0;
+  assign w_9_0 = (pi0&pi1);
+  wire w_20_1;
+  wire w_19_1;
+  wire w_4_1;
+  assign w_4_1 = ~(pi3);
+  wire w_18_1;
+  wire w_5_1;
+  assign w_5_1 = ~(pi4);
+  wire w_17_1;
+  wire w_6_1;
+  assign w_6_1 = ~(pi5);
+  wire w_16_1;
+  assign w_16_1 = ((pi6|pi7)&pi0);
+  assign w_17_1 = ((pi0&w_6_1)|w_16_1);
+  assign w_18_1 = ((pi0&w_5_1)|w_17_1);
+  assign w_19_1 = ((pi0&w_4_1)|w_18_1);
+  assign w_20_1 = ((pi0&pi2)|w_19_1);
+  assign w_21_0 = ~(w_9_0|w_20_1);
+  assign y = w_21_0;
+endmodule

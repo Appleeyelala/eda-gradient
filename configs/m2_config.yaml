@@ -1,0 +1,25 @@
+schema_version: 1
+base_commit: 2cafd062692720ee8737adc949b15aca947543a3
+groups: 50
+candidates_per_group: 6
+input_min: 4
+input_max: 8
+generator_seed: 0
+library: configs/m0_asap7_subset.genlib
+library_manifest: configs/m0_library_manifest.csv
+cut_size: 3
+cut_limit: 16
+phase_policy: np_configurations
+inverter_area: 0.04
+mockturtle_commit: 25beb0e294e4613bb9fe62319b91d9f2ab764e88
+abc_commit: e76768b9d34f9dc67cb6608efecd55db271ff849
+abc_fixed_script: "strash; map -a"
+abc_reference_script: "strash; balance; rewrite; refactor; balance; rewrite -z; refactor -z; balance; map -a"
+parallel_jobs: 8
+m1_validation_groups: 10
+m1_validation_candidates_per_group: 2
+m1_seeds: [0, 1, 2]
+minimum_cell_area_unit: 0.04
+nonzero_tolerance: 1.0e-9
+relative_gap_threshold: 0.05
+m3_min_gap_group_fraction: 0.25

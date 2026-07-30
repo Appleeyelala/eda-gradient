@@ -1,0 +1,2 @@
+======== ABC command line "read_library /data/wushangge/eda-gradient-m2/configs/m0_asap7_subset.genlib; cec -n /data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g049/g049_c00.v /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g049_c02/aiger/g049_c02.aig"
+Networks are equivalent.  Time =     0.00 sec

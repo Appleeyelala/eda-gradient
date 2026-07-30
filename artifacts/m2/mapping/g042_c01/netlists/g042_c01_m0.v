@@ -1,0 +1,23 @@
+module g042_c01_m0 ( pi0, pi1, pi2, pi3, pi4, pi5, pi6, pi7, y );
+  input pi0, pi1, pi2, pi3, pi4, pi5, pi6, pi7;
+  output y;
+  wire w_16_1;
+  wire w_1_1;
+  assign w_1_1 = ~(pi0);
+  wire w_14_0;
+  wire w_13_1;
+  wire w_12_0;
+  wire w_8_1;
+  assign w_8_1 = ~(pi7);
+  assign w_12_0 = (pi6&w_8_1);
+  assign w_13_1 = ~(pi5&w_12_0);
+  assign w_14_0 = ~(pi4|w_13_1);
+  wire w_11_0;
+  wire w_4_1;
+  assign w_4_1 = ~(pi3);
+  wire w_9_1;
+  assign w_9_1 = ~(pi1&pi2);
+  assign w_11_0 = ((w_4_1|w_9_1)&pi0);
+  assign w_16_1 = ((w_1_1&w_14_0)|w_11_0);
+  assign y = w_16_1;
+endmodule

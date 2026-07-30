@@ -1,0 +1,441 @@
+{
+  "circuit": "g009_c01",
+  "cut_size": 3,
+  "cut_limit": 16,
+  "mockturtle_total_cuts": 13,
+  "cuts": [
+    {
+      "cut_id": "g009_c01:n0:c0",
+      "root": 0,
+      "ordered_leaves": [],
+      "num_leaves": 0,
+      "truth_table_hex": "0",
+      "internal_nodes": [],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n1:c0",
+      "root": 1,
+      "ordered_leaves": [
+        1
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n2:c0",
+      "root": 2,
+      "ordered_leaves": [
+        2
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n3:c0",
+      "root": 3,
+      "ordered_leaves": [
+        3
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n4:c0",
+      "root": 4,
+      "ordered_leaves": [
+        4
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n5:c0",
+      "root": 5,
+      "ordered_leaves": [
+        5
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n6:c0",
+      "root": 6,
+      "ordered_leaves": [
+        6
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n7:c0",
+      "root": 7,
+      "ordered_leaves": [
+        7
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n8:c0",
+      "root": 8,
+      "ordered_leaves": [
+        8
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g009_c01:n9:c0",
+      "root": 9,
+      "ordered_leaves": [
+        7,
+        8
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "8",
+      "internal_nodes": [
+        9
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n9:c1",
+      "root": 9,
+      "ordered_leaves": [
+        9
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n10:c0",
+      "root": 10,
+      "ordered_leaves": [
+        6,
+        9
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        10
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n10:c1",
+      "root": 10,
+      "ordered_leaves": [
+        6,
+        7,
+        8
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "40",
+      "internal_nodes": [
+        9,
+        10
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n10:c2",
+      "root": 10,
+      "ordered_leaves": [
+        10
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n11:c0",
+      "root": 11,
+      "ordered_leaves": [
+        5,
+        10
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        11
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n11:c1",
+      "root": 11,
+      "ordered_leaves": [
+        5,
+        6,
+        9
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "10",
+      "internal_nodes": [
+        10,
+        11
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n11:c2",
+      "root": 11,
+      "ordered_leaves": [
+        11
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n12:c0",
+      "root": 12,
+      "ordered_leaves": [
+        4,
+        11
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        12
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n12:c1",
+      "root": 12,
+      "ordered_leaves": [
+        4,
+        5,
+        10
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "10",
+      "internal_nodes": [
+        11,
+        12
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n12:c2",
+      "root": 12,
+      "ordered_leaves": [
+        12
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n13:c0",
+      "root": 13,
+      "ordered_leaves": [
+        3,
+        12
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        13
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n13:c1",
+      "root": 13,
+      "ordered_leaves": [
+        3,
+        4,
+        11
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "10",
+      "internal_nodes": [
+        12,
+        13
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n13:c2",
+      "root": 13,
+      "ordered_leaves": [
+        13
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n14:c0",
+      "root": 14,
+      "ordered_leaves": [
+        2,
+        13
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        14
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n14:c1",
+      "root": 14,
+      "ordered_leaves": [
+        2,
+        3,
+        12
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "10",
+      "internal_nodes": [
+        13,
+        14
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n14:c2",
+      "root": 14,
+      "ordered_leaves": [
+        14
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n15:c0",
+      "root": 15,
+      "ordered_leaves": [
+        1,
+        14
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "1",
+      "internal_nodes": [
+        15
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n15:c1",
+      "root": 15,
+      "ordered_leaves": [
+        1,
+        2,
+        13
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "45",
+      "internal_nodes": [
+        14,
+        15
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g009_c01:n15:c2",
+      "root": 15,
+      "ordered_leaves": [
+        15
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    }
+  ],
+  "all_cut_records": 29,
+  "trivial_cuts": 15,
+  "pi_cuts": 8,
+  "constant_cuts": 0,
+  "pruned_cuts": 0,
+  "nontrivial_cuts": 18446744073709539661,
+  "mapping_candidate_cuts": 18446744073709539661
+}

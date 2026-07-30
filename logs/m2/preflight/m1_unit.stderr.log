@@ -1,0 +1,17 @@
+test_all_case_oracles (test_soft_dp.T.test_all_case_oracles) ... ok
+test_all_reachable_logits_have_finite_gradients (test_soft_dp.T.test_all_reachable_logits_have_finite_gradients) ... ok
+test_case6_rejected (test_soft_dp.T.test_case6_rejected) ... ok
+test_finite_difference (test_soft_dp.T.test_finite_difference) ... ok
+test_graph (test_soft_dp.T.test_graph) ... ok
+test_invalid_action_graph_rejected (test_soft_dp.T.test_invalid_action_graph_rejected) ... ok
+test_nan_rejected_by_finite_check (test_soft_dp.T.test_nan_rejected_by_finite_check) ... ok
+test_one_hot_consistency (test_soft_dp.T.test_one_hot_consistency) ... ok
+test_oracle (test_soft_dp.T.test_oracle) ... ok
+test_phase_actions_have_no_internal_self_recursion (test_soft_dp.T.test_phase_actions_have_no_internal_self_recursion) ... ok
+test_probability_and_gradient (test_soft_dp.T.test_probability_and_gradient) ... ok
+test_training_rejects_ineligible_graph (test_soft_dp.T.test_training_rejects_ineligible_graph) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.022s
+
+OK

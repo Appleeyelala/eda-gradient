@@ -1,0 +1,11 @@
+{
+  "circuit": "g028_c02",
+  "area": 0.57,
+  "stats_area": 0.5700000077486038,
+  "cells": {
+    "INVx1_ASAP7_75t_R": 2,
+    "AO21x1_ASAP7_75t_R": 1,
+    "OA21x2_ASAP7_75t_R": 4
+  },
+  "mapping_error": false
+}

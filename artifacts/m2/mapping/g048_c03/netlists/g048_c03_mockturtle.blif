@@ -1,0 +1,13 @@
+# Benchmark "top" written by ABC on Thu Jul 30 16:28:14 2026
+.model top
+.inputs x0 x1 x2 x3 x4 x5 x6 x7
+.outputs y0
+.gate INVx1_ASAP7_75t_R   A=x4 Y=new_n11
+.gate NAND2x1_ASAP7_75t_R A=x5 B=new_n11 Y=new_n14
+.gate OR2x4_ASAP7_75t_R   A=x6 B=new_n14 Y=new_n15
+.gate NOR2x1_ASAP7_75t_R  A=x7 B=new_n15 Y=new_n16
+.gate INVx1_ASAP7_75t_R   A=x0 Y=new_n10
+.gate NAND2x1_ASAP7_75t_R A=x2 B=x3 Y=new_n12
+.gate OA21x2_ASAP7_75t_R  A1=new_n12 A2=x1 B=x0 Y=new_n13
+.gate AO21x1_ASAP7_75t_R  A1=new_n16 A2=new_n10 B=new_n13 Y=y0
+.end

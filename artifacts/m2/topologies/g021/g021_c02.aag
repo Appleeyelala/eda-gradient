@@ -1,0 +1,22 @@
+aag 12 5 0 1 7
+2
+4
+6
+8
+10
+24
+12 4 2
+14 6 2
+16 15 13
+18 8 2
+20 19 16
+22 10 2
+24 23 20
+i0 pi0
+i1 pi1
+i2 pi2
+i3 pi3
+i4 pi4
+o0 y
+c
+M2 deterministic AST-to-AAG

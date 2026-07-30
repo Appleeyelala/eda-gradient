@@ -1,0 +1,18 @@
+{
+  "candidates": 300,
+  "gap_group_fraction": 0.98,
+  "gap_groups": 49,
+  "global_spearman": 0.8311382490036838,
+  "groups": 50,
+  "m3_gate_met": true,
+  "maximum_gap": 0.24,
+  "median_gap": 0.08000000000000002,
+  "median_within_group_spearman": 0.75,
+  "node_order_error_fraction": 0.22,
+  "node_order_errors": 11,
+  "reference_gap_groups": 0,
+  "relative_gap_fraction": 0.84,
+  "relative_gap_groups": 42,
+  "unit_gap_fraction": 0.8,
+  "unit_gap_groups": 40
+}

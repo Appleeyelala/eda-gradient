@@ -1,0 +1,51 @@
+{
+  "abc_fixed_area": 0.31,
+  "abc_fixed_cec": true,
+  "abc_fixed_cells": {
+    "AO21x1_ASAP7_75t_R": 1,
+    "INVx1_ASAP7_75t_R": 1,
+    "NAND2x1_ASAP7_75t_R": 1,
+    "NOR2x1_ASAP7_75t_R": 1
+  },
+  "abc_reference_area": 0.35,
+  "abc_reference_cec": true,
+  "abc_reference_cells": {
+    "AND2x2_ASAP7_75t_R": 2,
+    "AO21x1_ASAP7_75t_R": 1,
+    "INVx1_ASAP7_75t_R": 2
+  },
+  "aig_nodes": 5,
+  "aiger_sha256": "a144c348c765700374530b5299ef39769582b103ab79ce71169406f1db6506b4",
+  "candidate_id": "g036_c05",
+  "config_sha256": "e0e890c5e83a6e2c95e5dc972562a6481d5e88255bfb6212af8aa2a5ab9c709a",
+  "cut_count": 18446744073709540710,
+  "depth": 4,
+  "edge_count": 10,
+  "failure_reason": "",
+  "group_id": "g036",
+  "m0_area": 0.31,
+  "m0_cec": true,
+  "match_count": 56,
+  "mockturtle_area": 0.31,
+  "mockturtle_cec": true,
+  "mockturtle_cells": {
+    "AO21x1_ASAP7_75t_R": 1,
+    "INVx1_ASAP7_75t_R": 1,
+    "NAND2x1_ASAP7_75t_R": 1,
+    "NOR2x1_ASAP7_75t_R": 1
+  },
+  "pi_count": 5,
+  "po_count": 1,
+  "reference_cec": true,
+  "runtime_seconds": 0.6171909300610423,
+  "selected_cells": {
+    "AO21x1_ASAP7_75t_R": 1,
+    "INVx1_ASAP7_75t_R": 1,
+    "NAND2x1_ASAP7_75t_R": 1,
+    "NOR2x1_ASAP7_75t_R": 1
+  },
+  "status": "ok",
+  "structural_signature": "23a1cd51025e131b5b5414af7154d96d7370a465b766f92f03cc28ca9159a926",
+  "tree_like": true,
+  "truth_table_hex": "aabaaaaa"
+}

@@ -1,0 +1,324 @@
+{
+  "circuit": "g019_c03",
+  "input_aiger": "/data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g019/g019_c03.aag",
+  "input_sha256": "15d05d5762f89da1c2d78aa683d3f7889f1b8bd2b91327d172f1b13c9d185999",
+  "input_format": "AIGER",
+  "reader_commit": "25beb0e294e4613bb9fe62319b91d9f2ab764e88",
+  "pis": 8,
+  "pos": 1,
+  "aig_nodes": 13,
+  "ordered_pis": [
+    {
+      "node": 1,
+      "name": "pi0"
+    },
+    {
+      "node": 2,
+      "name": "pi1"
+    },
+    {
+      "node": 3,
+      "name": "pi2"
+    },
+    {
+      "node": 4,
+      "name": "pi3"
+    },
+    {
+      "node": 5,
+      "name": "pi4"
+    },
+    {
+      "node": 6,
+      "name": "pi5"
+    },
+    {
+      "node": 7,
+      "name": "pi6"
+    },
+    {
+      "node": 8,
+      "name": "pi7"
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "is_pi": false,
+      "is_constant": true,
+      "fanout": 0,
+      "fanins": []
+    },
+    {
+      "id": 1,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 7,
+      "fanins": []
+    },
+    {
+      "id": 2,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 3,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 4,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 5,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 6,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 7,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 8,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 9,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 2,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 3,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 4,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 5,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 6,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 7,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 8,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 14,
+          "complemented": true
+        },
+        {
+          "node": 15,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 13,
+          "complemented": true
+        },
+        {
+          "node": 16,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 12,
+          "complemented": true
+        },
+        {
+          "node": 17,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 11,
+          "complemented": true
+        },
+        {
+          "node": 18,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 10,
+          "complemented": true
+        },
+        {
+          "node": 19,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 9,
+          "complemented": true
+        },
+        {
+          "node": 20,
+          "complemented": false
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "node": 21,
+      "complemented": true
+    }
+  ],
+  "truth_table_hex": "5555555555555555555555555555555555555555555555555551555555555555"
+}

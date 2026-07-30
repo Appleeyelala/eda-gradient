@@ -1,0 +1,13 @@
+{
+  "circuit": "g037_c04",
+  "area": 0.4799999999999999,
+  "stats_area": 0.48000000417232513,
+  "cells": {
+    "INVx1_ASAP7_75t_R": 2,
+    "NAND2x1_ASAP7_75t_R": 1,
+    "OR2x4_ASAP7_75t_R": 1,
+    "OA21x2_ASAP7_75t_R": 1,
+    "AO21x1_ASAP7_75t_R": 1
+  },
+  "mapping_error": false
+}

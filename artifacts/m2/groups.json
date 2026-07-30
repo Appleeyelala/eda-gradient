@@ -1,0 +1,752 @@
+[
+  {
+    "candidate_ids": [
+      "g000_c00",
+      "g000_c01",
+      "g000_c02",
+      "g000_c03",
+      "g000_c04",
+      "g000_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g000",
+    "pi_count": 4,
+    "reference_candidate": "g000_c00",
+    "truth_table_hex": "aa8a"
+  },
+  {
+    "candidate_ids": [
+      "g001_c00",
+      "g001_c01",
+      "g001_c02",
+      "g001_c03",
+      "g001_c04",
+      "g001_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g001",
+    "pi_count": 5,
+    "reference_candidate": "g001_c00",
+    "truth_table_hex": "54555555"
+  },
+  {
+    "candidate_ids": [
+      "g002_c00",
+      "g002_c01",
+      "g002_c02",
+      "g002_c03",
+      "g002_c04",
+      "g002_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g002",
+    "pi_count": 6,
+    "reference_candidate": "g002_c00",
+    "truth_table_hex": "2aaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g003_c00",
+      "g003_c01",
+      "g003_c02",
+      "g003_c03",
+      "g003_c04",
+      "g003_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g003",
+    "pi_count": 7,
+    "reference_candidate": "g003_c00",
+    "truth_table_hex": "55555551555555555555555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g004_c00",
+      "g004_c01",
+      "g004_c02",
+      "g004_c03",
+      "g004_c04",
+      "g004_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g004",
+    "pi_count": 8,
+    "reference_candidate": "g004_c00",
+    "truth_table_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa8aa"
+  },
+  {
+    "candidate_ids": [
+      "g005_c00",
+      "g005_c01",
+      "g005_c02",
+      "g005_c03",
+      "g005_c04",
+      "g005_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g005",
+    "pi_count": 4,
+    "reference_candidate": "g005_c00",
+    "truth_table_hex": "4555"
+  },
+  {
+    "candidate_ids": [
+      "g006_c00",
+      "g006_c01",
+      "g006_c02",
+      "g006_c03",
+      "g006_c04",
+      "g006_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g006",
+    "pi_count": 5,
+    "reference_candidate": "g006_c00",
+    "truth_table_hex": "aaa2aaaa"
+  },
+  {
+    "candidate_ids": [
+      "g007_c00",
+      "g007_c01",
+      "g007_c02",
+      "g007_c03",
+      "g007_c04",
+      "g007_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g007",
+    "pi_count": 6,
+    "reference_candidate": "g007_c00",
+    "truth_table_hex": "5515555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g008_c00",
+      "g008_c01",
+      "g008_c02",
+      "g008_c03",
+      "g008_c04",
+      "g008_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g008",
+    "pi_count": 7,
+    "reference_candidate": "g008_c00",
+    "truth_table_hex": "aaaaaaaaaaaaaaaaaaaaaaaa8aaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g009_c00",
+      "g009_c01",
+      "g009_c02",
+      "g009_c03",
+      "g009_c04",
+      "g009_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g009",
+    "pi_count": 8,
+    "reference_candidate": "g009_c00",
+    "truth_table_hex": "5555555555555554555555555555555555555555555555555555555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g010_c00",
+      "g010_c01",
+      "g010_c02",
+      "g010_c03",
+      "g010_c04",
+      "g010_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g010",
+    "pi_count": 4,
+    "reference_candidate": "g010_c00",
+    "truth_table_hex": "aa2a"
+  },
+  {
+    "candidate_ids": [
+      "g011_c00",
+      "g011_c01",
+      "g011_c02",
+      "g011_c03",
+      "g011_c04",
+      "g011_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g011",
+    "pi_count": 5,
+    "reference_candidate": "g011_c00",
+    "truth_table_hex": "55555155"
+  },
+  {
+    "candidate_ids": [
+      "g012_c00",
+      "g012_c01",
+      "g012_c02",
+      "g012_c03",
+      "g012_c04",
+      "g012_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g012",
+    "pi_count": 6,
+    "reference_candidate": "g012_c00",
+    "truth_table_hex": "aaa8aaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g013_c00",
+      "g013_c01",
+      "g013_c02",
+      "g013_c03",
+      "g013_c04",
+      "g013_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g013",
+    "pi_count": 7,
+    "reference_candidate": "g013_c00",
+    "truth_table_hex": "55555555554555555555555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g014_c00",
+      "g014_c01",
+      "g014_c02",
+      "g014_c03",
+      "g014_c04",
+      "g014_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g014",
+    "pi_count": 8,
+    "reference_candidate": "g014_c00",
+    "truth_table_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa2aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g015_c00",
+      "g015_c01",
+      "g015_c02",
+      "g015_c03",
+      "g015_c04",
+      "g015_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g015",
+    "pi_count": 4,
+    "reference_candidate": "g015_c00",
+    "truth_table_hex": "1555"
+  },
+  {
+    "candidate_ids": [
+      "g016_c00",
+      "g016_c01",
+      "g016_c02",
+      "g016_c03",
+      "g016_c04",
+      "g016_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g016",
+    "pi_count": 5,
+    "reference_candidate": "g016_c00",
+    "truth_table_hex": "aaaaaa8a"
+  },
+  {
+    "candidate_ids": [
+      "g017_c00",
+      "g017_c01",
+      "g017_c02",
+      "g017_c03",
+      "g017_c04",
+      "g017_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g017",
+    "pi_count": 6,
+    "reference_candidate": "g017_c00",
+    "truth_table_hex": "5555545555555555"
+  },
+  {
+    "candidate_ids": [
+      "g018_c00",
+      "g018_c01",
+      "g018_c02",
+      "g018_c03",
+      "g018_c04",
+      "g018_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g018",
+    "pi_count": 7,
+    "reference_candidate": "g018_c00",
+    "truth_table_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaa2aaa"
+  },
+  {
+    "candidate_ids": [
+      "g019_c00",
+      "g019_c01",
+      "g019_c02",
+      "g019_c03",
+      "g019_c04",
+      "g019_c05"
+    ],
+    "family": "and_over_or",
+    "group_id": "g019",
+    "pi_count": 8,
+    "reference_candidate": "g019_c00",
+    "truth_table_hex": "5555555555555555555555555555555555555555555555555551555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g020_c00",
+      "g020_c01",
+      "g020_c02",
+      "g020_c03",
+      "g020_c04",
+      "g020_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g020",
+    "pi_count": 4,
+    "reference_candidate": "g020_c00",
+    "truth_table_hex": "aaba"
+  },
+  {
+    "candidate_ids": [
+      "g021_c00",
+      "g021_c01",
+      "g021_c02",
+      "g021_c03",
+      "g021_c04",
+      "g021_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g021",
+    "pi_count": 5,
+    "reference_candidate": "g021_c00",
+    "truth_table_hex": "55555557"
+  },
+  {
+    "candidate_ids": [
+      "g022_c00",
+      "g022_c01",
+      "g022_c02",
+      "g022_c03",
+      "g022_c04",
+      "g022_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g022",
+    "pi_count": 6,
+    "reference_candidate": "g022_c00",
+    "truth_table_hex": "aeaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g023_c00",
+      "g023_c01",
+      "g023_c02",
+      "g023_c03",
+      "g023_c04",
+      "g023_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g023",
+    "pi_count": 7,
+    "reference_candidate": "g023_c00",
+    "truth_table_hex": "55555555555555555555555555d55555"
+  },
+  {
+    "candidate_ids": [
+      "g024_c00",
+      "g024_c01",
+      "g024_c02",
+      "g024_c03",
+      "g024_c04",
+      "g024_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g024",
+    "pi_count": 8,
+    "reference_candidate": "g024_c00",
+    "truth_table_hex": "aaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g025_c00",
+      "g025_c01",
+      "g025_c02",
+      "g025_c03",
+      "g025_c04",
+      "g025_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g025",
+    "pi_count": 4,
+    "reference_candidate": "g025_c00",
+    "truth_table_hex": "7555"
+  },
+  {
+    "candidate_ids": [
+      "g026_c00",
+      "g026_c01",
+      "g026_c02",
+      "g026_c03",
+      "g026_c04",
+      "g026_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g026",
+    "pi_count": 5,
+    "reference_candidate": "g026_c00",
+    "truth_table_hex": "aaaaaaea"
+  },
+  {
+    "candidate_ids": [
+      "g027_c00",
+      "g027_c01",
+      "g027_c02",
+      "g027_c03",
+      "g027_c04",
+      "g027_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g027",
+    "pi_count": 6,
+    "reference_candidate": "g027_c00",
+    "truth_table_hex": "555555555555555d"
+  },
+  {
+    "candidate_ids": [
+      "g028_c00",
+      "g028_c01",
+      "g028_c02",
+      "g028_c03",
+      "g028_c04",
+      "g028_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g028",
+    "pi_count": 7,
+    "reference_candidate": "g028_c00",
+    "truth_table_hex": "aaaaaaaabaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g029_c00",
+      "g029_c01",
+      "g029_c02",
+      "g029_c03",
+      "g029_c04",
+      "g029_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g029",
+    "pi_count": 8,
+    "reference_candidate": "g029_c00",
+    "truth_table_hex": "5555555555555555555555555555555555555555555555555755555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g030_c00",
+      "g030_c01",
+      "g030_c02",
+      "g030_c03",
+      "g030_c04",
+      "g030_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g030",
+    "pi_count": 4,
+    "reference_candidate": "g030_c00",
+    "truth_table_hex": "aaae"
+  },
+  {
+    "candidate_ids": [
+      "g031_c00",
+      "g031_c01",
+      "g031_c02",
+      "g031_c03",
+      "g031_c04",
+      "g031_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g031",
+    "pi_count": 5,
+    "reference_candidate": "g031_c00",
+    "truth_table_hex": "5555d555"
+  },
+  {
+    "candidate_ids": [
+      "g032_c00",
+      "g032_c01",
+      "g032_c02",
+      "g032_c03",
+      "g032_c04",
+      "g032_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g032",
+    "pi_count": 6,
+    "reference_candidate": "g032_c00",
+    "truth_table_hex": "aaaaaaaaaaaaabaa"
+  },
+  {
+    "candidate_ids": [
+      "g033_c00",
+      "g033_c01",
+      "g033_c02",
+      "g033_c03",
+      "g033_c04",
+      "g033_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g033",
+    "pi_count": 7,
+    "reference_candidate": "g033_c00",
+    "truth_table_hex": "55555555555555555555557555555555"
+  },
+  {
+    "candidate_ids": [
+      "g034_c00",
+      "g034_c01",
+      "g034_c02",
+      "g034_c03",
+      "g034_c04",
+      "g034_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g034",
+    "pi_count": 8,
+    "reference_candidate": "g034_c00",
+    "truth_table_hex": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g035_c00",
+      "g035_c01",
+      "g035_c02",
+      "g035_c03",
+      "g035_c04",
+      "g035_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g035",
+    "pi_count": 4,
+    "reference_candidate": "g035_c00",
+    "truth_table_hex": "5d55"
+  },
+  {
+    "candidate_ids": [
+      "g036_c00",
+      "g036_c01",
+      "g036_c02",
+      "g036_c03",
+      "g036_c04",
+      "g036_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g036",
+    "pi_count": 5,
+    "reference_candidate": "g036_c00",
+    "truth_table_hex": "aabaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g037_c00",
+      "g037_c01",
+      "g037_c02",
+      "g037_c03",
+      "g037_c04",
+      "g037_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g037",
+    "pi_count": 6,
+    "reference_candidate": "g037_c00",
+    "truth_table_hex": "5555555555575555"
+  },
+  {
+    "candidate_ids": [
+      "g038_c00",
+      "g038_c01",
+      "g038_c02",
+      "g038_c03",
+      "g038_c04",
+      "g038_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g038",
+    "pi_count": 7,
+    "reference_candidate": "g038_c00",
+    "truth_table_hex": "aaaaaeaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "candidate_ids": [
+      "g039_c00",
+      "g039_c01",
+      "g039_c02",
+      "g039_c03",
+      "g039_c04",
+      "g039_c05"
+    ],
+    "family": "or_over_and",
+    "group_id": "g039",
+    "pi_count": 8,
+    "reference_candidate": "g039_c00",
+    "truth_table_hex": "55555555555555d5555555555555555555555555555555555555555555555555"
+  },
+  {
+    "candidate_ids": [
+      "g040_c00",
+      "g040_c01",
+      "g040_c02",
+      "g040_c03",
+      "g040_c04",
+      "g040_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g040",
+    "pi_count": 8,
+    "reference_candidate": "g040_c00",
+    "truth_table_hex": "aa8aaa8aaa8affdfaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8a"
+  },
+  {
+    "candidate_ids": [
+      "g041_c00",
+      "g041_c01",
+      "g041_c02",
+      "g041_c03",
+      "g041_c04",
+      "g041_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g041",
+    "pi_count": 8,
+    "reference_candidate": "g041_c00",
+    "truth_table_hex": "515551555155515551555155fbff515551555155515551555155515551555155"
+  },
+  {
+    "candidate_ids": [
+      "g042_c00",
+      "g042_c01",
+      "g042_c02",
+      "g042_c03",
+      "g042_c04",
+      "g042_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g042",
+    "pi_count": 8,
+    "reference_candidate": "g042_c00",
+    "truth_table_hex": "2aaa2aaa2aaa2aaa2aaa2aaa2aaa2aaa2aaa7fff2aaa2aaa2aaa2aaa2aaa2aaa"
+  },
+  {
+    "candidate_ids": [
+      "g043_c00",
+      "g043_c01",
+      "g043_c02",
+      "g043_c03",
+      "g043_c04",
+      "g043_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g043",
+    "pi_count": 8,
+    "reference_candidate": "g043_c00",
+    "truth_table_hex": "5545554555455545554555455545554555455545554555455545ffef55455545"
+  },
+  {
+    "candidate_ids": [
+      "g044_c00",
+      "g044_c01",
+      "g044_c02",
+      "g044_c03",
+      "g044_c04",
+      "g044_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g044",
+    "pi_count": 8,
+    "reference_candidate": "g044_c00",
+    "truth_table_hex": "fdffa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aa"
+  },
+  {
+    "candidate_ids": [
+      "g045_c00",
+      "g045_c01",
+      "g045_c02",
+      "g045_c03",
+      "g045_c04",
+      "g045_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g045",
+    "pi_count": 8,
+    "reference_candidate": "g045_c00",
+    "truth_table_hex": "155515551555bfff155515551555155515551555155515551555155515551555"
+  },
+  {
+    "candidate_ids": [
+      "g046_c00",
+      "g046_c01",
+      "g046_c02",
+      "g046_c03",
+      "g046_c04",
+      "g046_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g046",
+    "pi_count": 8,
+    "reference_candidate": "g046_c00",
+    "truth_table_hex": "aaa2aaa2aaa2aaa2aaa2aaa2aaa2fff7aaa2aaa2aaa2aaa2aaa2aaa2aaa2aaa2"
+  },
+  {
+    "candidate_ids": [
+      "g047_c00",
+      "g047_c01",
+      "g047_c02",
+      "g047_c03",
+      "g047_c04",
+      "g047_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g047",
+    "pi_count": 8,
+    "reference_candidate": "g047_c00",
+    "truth_table_hex": "5455545554555455545554555455545554555455feff54555455545554555455"
+  },
+  {
+    "candidate_ids": [
+      "g048_c00",
+      "g048_c01",
+      "g048_c02",
+      "g048_c03",
+      "g048_c04",
+      "g048_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g048",
+    "pi_count": 8,
+    "reference_candidate": "g048_c00",
+    "truth_table_hex": "8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaa8aaadfff8aaa8aaa"
+  },
+  {
+    "candidate_ids": [
+      "g049_c00",
+      "g049_c01",
+      "g049_c02",
+      "g049_c03",
+      "g049_c04",
+      "g049_c05"
+    ],
+    "family": "mux_sop_pos",
+    "group_id": "g049",
+    "pi_count": 8,
+    "reference_candidate": "g049_c00",
+    "truth_table_hex": "5551fffb55515551555155515551555155515551555155515551555155515551"
+  }
+]

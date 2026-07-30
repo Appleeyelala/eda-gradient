@@ -1,0 +1,37 @@
+{
+  "candidate_ids": [
+    "g009_c04",
+    "g009_c02",
+    "g019_c05",
+    "g019_c03",
+    "g014_c00",
+    "g014_c03",
+    "g004_c02",
+    "g004_c03",
+    "g008_c01",
+    "g008_c02",
+    "g013_c01",
+    "g013_c02",
+    "g029_c00",
+    "g029_c02",
+    "g023_c01",
+    "g023_c02",
+    "g032_c00",
+    "g032_c02",
+    "g048_c04",
+    "g048_c00"
+  ],
+  "group_ids": [
+    "g009",
+    "g019",
+    "g014",
+    "g004",
+    "g008",
+    "g013",
+    "g029",
+    "g023",
+    "g032",
+    "g048"
+  ],
+  "selection_rule": "top absolute ABC fixed gap; best/worst IDs with lexical tie-break"
+}
