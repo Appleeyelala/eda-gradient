@@ -1,0 +1,3 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+/var/spool/slurmd/job31359/slurm_script: line 4: 49719 Killed                  "$M3_PYTHON" scripts/m3_harden.py --root "$M3_ROOT" --groups "$M3_ROOT/artifacts/m3/groups.json" --training "$M3_ROOT/artifacts/m3/training" --abc "$ABC_BIN" --library "$M3_ROOT/configs/m0_asap7_subset.genlib" --manifest "$M3_ROOT/configs/m0_library_manifest.csv" --output "$M3_ROOT/artifacts/m3/hardening" --logs "$M3_ROOT/logs/m3/hardening"
+slurmstepd: error: Detected 1 oom_kill event in StepId=31359.batch. Some of the step tasks have been OOM Killed.

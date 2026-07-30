@@ -1,0 +1,10 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+bash: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+Traceback (most recent call last):
+  File "/data/wushangge/eda-gradient-m3/scripts/m3_harden.py", line 16, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data/wushangge/eda-gradient-m3/scripts/m3_harden.py", line 13, in main
+    if not decision['equivalent']:raise RuntimeError(f'CEC failed {r["group_id"]} seed {r["seed"]}')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CEC failed g000 seed 0

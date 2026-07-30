@@ -1,0 +1,1040 @@
+{
+  "candidates": [
+    {
+      "abc_fixed_area": 0.36,
+      "action_graph_path": "artifacts/m3/m1_cost/action_graphs/g001_c00.json",
+      "aig_nodes": 4,
+      "aiger_path": "artifacts/m2/topologies/g001/g001_c00.aag",
+      "aiger_sha256": "20b5948de7ffc05561f6780dddbbc2648e80e91932109b206fafa21abc0f5cf4",
+      "cec_status": true,
+      "group_id": "g001",
+      "m0_area": 0.36,
+      "m1_hard_area": 0.31,
+      "m1_netlist_path": "artifacts/m3/m1_cost/netlists/g001_c00/seed_0.v",
+      "m1_soft_area": 0.31,
+      "m1_summary_path": "artifacts/m3/m1_cost/training/g001_c00/seed_0.json",
+      "structural_signature": "60ab9f1bf9db329d6753ea801c892e4c2179ae0b429dc0015735daf91052db63",
+      "topology_id": "g001_c00",
+      "tree_like": true,
+      "verification_aig_path": "artifacts/m2/mapping/g001_c00/aiger/g001_c00.aig"
+    },
+    {
+      "abc_fixed_area": 0.35,
+      "action_graph_path": "artifacts/m3/m1_cost/action_graphs/g001_c01.json",
+      "aig_nodes": 4,
+      "aiger_path": "artifacts/m2/topologies/g001/g001_c01.aag",
+      "aiger_sha256": "ed0ff5d869ff07959a8a6b64a6b0cf483bc45953e6d97144f7ebf06d189d5712",
+      "cec_status": true,
+      "group_id": "g001",
+      "m0_area": 0.35,
+      "m1_hard_area": 0.35,
+      "m1_netlist_path": "artifacts/m3/m1_cost/netlists/g001_c01/seed_0.v",
+      "m1_soft_area": 0.35,
+      "m1_summary_path": "artifacts/m3/m1_cost/training/g001_c01/seed_0.json",
+      "structural_signature": "2155672af12e4abd439ebd45beb23d30466b8b53905256f63422c73b0182946f",
+      "topology_id": "g001_c01",
+      "tree_like": true,
+      "verification_aig_path": "artifacts/m2/mapping/g001_c01/aiger/g001_c01.aig"
+    },
+    {
+      "abc_fixed_area": 0.4,
+      "action_graph_path": "artifacts/m3/m1_cost/action_graphs/g001_c02.json",
+      "aig_nodes": 7,
+      "aiger_path": "artifacts/m2/topologies/g001/g001_c02.aag",
+      "aiger_sha256": "394a9d04de4b7ecca48a337dbc93ceaec3fb15bc7d8ef868c29f42f144e71596",
+      "cec_status": true,
+      "group_id": "g001",
+      "m0_area": 0.41,
+      "m1_hard_area": 0.41,
+      "m1_netlist_path": "artifacts/m3/m1_cost/netlists/g001_c02/seed_0.v",
+      "m1_soft_area": 0.41000000000000003,
+      "m1_summary_path": "artifacts/m3/m1_cost/training/g001_c02/seed_0.json",
+      "structural_signature": "234e43bad5f861d8d4047e8e1cc641a0014e37b2c31c8e5e6f9706908a745734",
+      "topology_id": "g001_c02",
+      "tree_like": true,
+      "verification_aig_path": "artifacts/m2/mapping/g001_c02/aiger/g001_c02.aig"
+    },
+    {
+      "abc_fixed_area": 0.4,
+      "action_graph_path": "artifacts/m3/m1_cost/action_graphs/g001_c03.json",
+      "aig_nodes": 7,
+      "aiger_path": "artifacts/m2/topologies/g001/g001_c03.aag",
+      "aiger_sha256": "648133277890f556a485d26eaf4e0bdff98a6e476b7de2e656fae340ec287970",
+      "cec_status": true,
+      "group_id": "g001",
+      "m0_area": 0.39,
+      "m1_hard_area": 0.39,
+      "m1_netlist_path": "artifacts/m3/m1_cost/netlists/g001_c03/seed_0.v",
+      "m1_soft_area": 0.39,
+      "m1_summary_path": "artifacts/m3/m1_cost/training/g001_c03/seed_0.json",
+      "structural_signature": "cd6286da1d3c44ec27d316b505ab48afe2637f940649b9e33d1603aae7b83065",
+      "topology_id": "g001_c03",
+      "tree_like": true,
+      "verification_aig_path": "artifacts/m2/mapping/g001_c03/aiger/g001_c03.aig"
+    },
+    {
+      "abc_fixed_area": 0.32,
+      "action_graph_path": "artifacts/m3/m1_cost/action_graphs/g001_c04.json",
+      "aig_nodes": 5,
+      "aiger_path": "artifacts/m2/topologies/g001/g001_c04.aag",
+      "aiger_sha256": "ccc4c48152a5f9e0a62f4338c8b4217ee65e5a16c0602402c1f1f99a3aef0304",
+      "cec_status": true,
+      "group_id": "g001",
+      "m0_area": 0.35,
+      "m1_hard_area": 0.35,
+      "m1_netlist_path": "artifacts/m3/m1_cost/netlists/g001_c04/seed_0.v",
+      "m1_soft_area": 0.3499999999999999,
+      "m1_summary_path": "artifacts/m3/m1_cost/training/g001_c04/seed_0.json",
+      "structural_signature": "220158019989925144e787a94a602a6a1f953cf743fc852a1b9a30348a50ea00",
+      "topology_id": "g001_c04",
+      "tree_like": true,
+      "verification_aig_path": "artifacts/m2/mapping/g001_c04/aiger/g001_c04.aig"
+    },
+    {
+      "abc_fixed_area": 0.36,
+      "action_graph_path": "artifacts/m3/m1_cost/action_graphs/g001_c05.json",
+      "aig_nodes": 5,
+      "aiger_path": "artifacts/m2/topologies/g001/g001_c05.aag",
+      "aiger_sha256": "84c572b000493b8cc53e87009fad41a33a51ed95a2e94fda1ceb1edd830c572e",
+      "cec_status": true,
+      "group_id": "g001",
+      "m0_area": 0.31,
+      "m1_hard_area": 0.31,
+      "m1_netlist_path": "artifacts/m3/m1_cost/netlists/g001_c05/seed_0.v",
+      "m1_soft_area": 0.31,
+      "m1_summary_path": "artifacts/m3/m1_cost/training/g001_c05/seed_0.json",
+      "structural_signature": "d50667feecd91b64d07d0b8f041305b3872644572b68e871c5f19c6e1c9d20b9",
+      "topology_id": "g001_c05",
+      "tree_like": true,
+      "verification_aig_path": "artifacts/m2/mapping/g001_c05/aiger/g001_c05.aig"
+    }
+  ],
+  "final_entropy": 0.6931471805599453,
+  "final_max_probability": 0.5,
+  "final_probabilities": [
+    0.5,
+    3.4892929362110624e-44,
+    4.950265416413688e-43,
+    1.087503271239873e-43,
+    3.489292936211311e-44,
+    0.5
+  ],
+  "final_soft_cost": 0.31,
+  "group_id": "g001",
+  "logs": [
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 1.7917594692280547,
+      "gradient_norm": 0.01521451548625462,
+      "max_probability": 0.16666666666666666,
+      "soft_loss": 0.35333333333333333,
+      "step": 0,
+      "temperature": 1.0
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 1.709137364997164,
+      "gradient_norm": 0.013789847554816227,
+      "max_probability": 0.2560769106454449,
+      "soft_loss": 0.3387023405291748,
+      "step": 10,
+      "temperature": 0.9704869503929601
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 1.413138063966659,
+      "gradient_norm": 0.010254446792464872,
+      "max_probability": 0.3775048747891256,
+      "soft_loss": 0.3245172851148377,
+      "step": 20,
+      "temperature": 0.9418449208830277
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 1.0889240033189964,
+      "gradient_norm": 0.005322323777893812,
+      "max_probability": 0.4495207886016783,
+      "soft_loss": 0.3161529386778582,
+      "step": 30,
+      "temperature": 0.9140482050108684
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.9079169010605973,
+      "gradient_norm": 0.00268942551749243,
+      "max_probability": 0.4774646605063296,
+      "soft_loss": 0.31282860314000466,
+      "step": 40,
+      "temperature": 0.8870718549931568
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.823650605525764,
+      "gradient_norm": 0.0015571223142436961,
+      "max_probability": 0.4879233939807985,
+      "soft_loss": 0.3115482820514409,
+      "step": 50,
+      "temperature": 0.8608916593317348
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7813993424976493,
+      "gradient_norm": 0.0010225236365049538,
+      "max_probability": 0.49250220138105566,
+      "soft_loss": 0.3109742960941886,
+      "step": 60,
+      "temperature": 0.8354841210835904
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7571716536769827,
+      "gradient_norm": 0.000728500877709579,
+      "max_probability": 0.49489608576445226,
+      "soft_loss": 0.3106688873494964,
+      "step": 70,
+      "temperature": 0.8108264367721562
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7415413119587414,
+      "gradient_norm": 0.0005442939473071383,
+      "max_probability": 0.49633642152803514,
+      "soft_loss": 0.31048284204840526,
+      "step": 80,
+      "temperature": 0.7868964759210001
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7305821098128581,
+      "gradient_norm": 0.0004178235407835704,
+      "max_probability": 0.49729000704436926,
+      "soft_loss": 0.3103586067896254,
+      "step": 90,
+      "temperature": 0.7636727611915388
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7224816816798325,
+      "gradient_norm": 0.00032576513877911596,
+      "max_probability": 0.4979604280578807,
+      "soft_loss": 0.3102707300430519,
+      "step": 100,
+      "temperature": 0.7411344491069477
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7162995509646948,
+      "gradient_norm": 0.00025629602835387924,
+      "max_probability": 0.4984493888238635,
+      "soft_loss": 0.31020634877118575,
+      "step": 110,
+      "temperature": 0.7192613113449682
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7114890188781946,
+      "gradient_norm": 0.00020268644016701478,
+      "max_probability": 0.4988141765959181,
+      "soft_loss": 0.31015814729909513,
+      "step": 120,
+      "temperature": 0.6980337165828195
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7077006585900798,
+      "gradient_norm": 0.00016071996443422807,
+      "max_probability": 0.4990902698146758,
+      "soft_loss": 0.31012155941118813,
+      "step": 130,
+      "temperature": 0.6774326128779243
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7046948426653953,
+      "gradient_norm": 0.00012755916153582052,
+      "max_probability": 0.4993011965234749,
+      "soft_loss": 0.31009353795562716,
+      "step": 140,
+      "temperature": 0.6574395105686315
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.7022989927444341,
+      "gradient_norm": 0.00010119575776801034,
+      "max_probability": 0.49946331578904885,
+      "soft_loss": 0.3100719534998041,
+      "step": 150,
+      "temperature": 0.6380364656795914
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.700384542900516,
+      "gradient_norm": 8.015682738718795e-05,
+      "max_probability": 0.49958838283146284,
+      "soft_loss": 0.3100552694572641,
+      "step": 160,
+      "temperature": 0.6192060638168891
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6988533773232802,
+      "gradient_norm": 6.333358080641182e-05,
+      "max_probability": 0.4996850475528548,
+      "soft_loss": 0.31004235111352435,
+      "step": 170,
+      "temperature": 0.6009314045384814
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6976292594066974,
+      "gradient_norm": 4.9874504569358155e-05,
+      "max_probability": 0.49975978938242543,
+      "soft_loss": 0.3100323458397126,
+      "step": 180,
+      "temperature": 0.583196086185909
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6966521226530042,
+      "gradient_norm": 3.9115174747194485e-05,
+      "max_probability": 0.4998175294136088,
+      "soft_loss": 0.3100246042861752,
+      "step": 190,
+      "temperature": 0.5659841911636727
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.695874119400237,
+      "gradient_norm": 3.0530403112880886e-05,
+      "max_probability": 0.49986204588280936,
+      "soft_loss": 0.31001862667337166,
+      "step": 200,
+      "temperature": 0.5492802716530588
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.695256806568073,
+      "gradient_norm": 2.370067780469583e-05,
+      "max_probability": 0.4998962640842263,
+      "soft_loss": 0.3100140251778064,
+      "step": 210,
+      "temperature": 0.5330693357475937
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6947690949989757,
+      "gradient_norm": 1.8288092650433002e-05,
+      "max_probability": 0.4999224632772509,
+      "soft_loss": 0.3100104969997469,
+      "step": 220,
+      "temperature": 0.5173368339976833
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6943857258657172,
+      "gradient_norm": 1.4018745797737513e-05,
+      "max_probability": 0.49994242723170806,
+      "soft_loss": 0.31000780470929434,
+      "step": 230,
+      "temperature": 0.5020686463523606
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6940861184930298,
+      "gradient_norm": 1.0669638929580265e-05,
+      "max_probability": 0.49995755566690137,
+      "soft_loss": 0.3100057616583638,
+      "step": 240,
+      "temperature": 0.487251069486424
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6938534842627373,
+      "gradient_norm": 8.058757439477058e-06,
+      "max_probability": 0.4999689480516959,
+      "soft_loss": 0.3100042209833068,
+      "step": 250,
+      "temperature": 0.4728708045015879
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6936741338658979,
+      "gradient_norm": 6.037428808774914e-06,
+      "max_probability": 0.49997746754165767,
+      "soft_loss": 0.31000306719469395,
+      "step": 260,
+      "temperature": 0.45891494499061164
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6935369269487552,
+      "gradient_norm": 4.484332570169863e-06,
+      "max_probability": 0.4999837904129208,
+      "soft_loss": 0.3100022096606658,
+      "step": 270,
+      "temperature": 0.4453709654536917
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6934328281151472,
+      "gradient_norm": 3.300722751383538e-06,
+      "max_probability": 0.4999884447378546,
+      "soft_loss": 0.3100015774979893,
+      "step": 280,
+      "temperature": 0.43222671005672164
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6933545436462373,
+      "gradient_norm": 2.406553465383754e-06,
+      "max_probability": 0.4999918409515222,
+      "soft_loss": 0.3100011155263808,
+      "step": 290,
+      "temperature": 0.41947038172133
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6932962206304661,
+      "gradient_norm": 1.737289288091709e-06,
+      "max_probability": 0.4999942962051618,
+      "soft_loss": 0.31000078103904116,
+      "step": 300,
+      "temperature": 0.4070905315369044
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6932531953894718,
+      "gradient_norm": 1.2412462328528756e-06,
+      "max_probability": 0.49999605388181495,
+      "soft_loss": 0.31000054120993353,
+      "step": 310,
+      "temperature": 0.3950760484850995
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6932217817524666,
+      "gradient_norm": 8.773543015347074e-07,
+      "max_probability": 0.4999972992866407,
+      "soft_loss": 0.3100003710054526,
+      "step": 320,
+      "temperature": 0.38341614946760544
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931990922939876,
+      "gradient_norm": 6.132640660438115e-07,
+      "max_probability": 0.4999981722712378,
+      "soft_loss": 0.31000025150109717,
+      "step": 330,
+      "temperature": 0.37210036962822773
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931828874101802,
+      "gradient_norm": 4.237412870063533e-07,
+      "max_probability": 0.4999987773737085,
+      "soft_loss": 0.3100001685269064,
+      "step": 340,
+      "temperature": 0.3611185529605919
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931714482915021,
+      "gradient_norm": 2.893079295139023e-07,
+      "max_probability": 0.4999991919306507,
+      "soft_loss": 0.31000011158179736,
+      "step": 350,
+      "temperature": 0.35046084319304355
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931634706260303,
+      "gradient_norm": 1.9509722443182235e-07,
+      "max_probability": 0.49999947252720356,
+      "soft_loss": 0.3100000729686892,
+      "step": 360,
+      "temperature": 0.34011767494256223
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931579763688139,
+      "gradient_norm": 1.2989622121971865e-07,
+      "max_probability": 0.4999996600850695,
+      "soft_loss": 0.31000004711093776,
+      "step": 370,
+      "temperature": 0.3300797651297513
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931542412385828,
+      "gradient_norm": 8.535282963224236e-08,
+      "max_probability": 0.4999997838380648,
+      "soft_loss": 0.3100000300171685,
+      "step": 380,
+      "temperature": 0.3203381046471968
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931517358268265,
+      "gradient_norm": 5.532657430443324e-08,
+      "max_probability": 0.49999986440482647,
+      "soft_loss": 0.31000001886680584,
+      "step": 390,
+      "temperature": 0.31088395027371896
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931500783768169,
+      "gradient_norm": 3.536381561477163e-08,
+      "max_probability": 0.4999999161353273,
+      "soft_loss": 0.3100000116928985,
+      "step": 400,
+      "temperature": 0.30170881682725814
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931489974442611,
+      "gradient_norm": 2.227947651303494e-08,
+      "max_probability": 0.4999999488796898,
+      "soft_loss": 0.3100000071425219,
+      "step": 410,
+      "temperature": 0.29280446954935396
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931483028052057,
+      "gradient_norm": 1.3828592072550819e-08,
+      "max_probability": 0.49999996930322144,
+      "soft_loss": 0.3100000042982591,
+      "step": 420,
+      "temperature": 0.2841629167143809
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931478631381446,
+      "gradient_norm": 8.452394641673537e-09,
+      "max_probability": 0.49999998184996763,
+      "soft_loss": 0.3100000025471016,
+      "step": 430,
+      "temperature": 0.2757764024569082
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931475891763534,
+      "gradient_norm": 5.08518532523925e-09,
+      "max_probability": 0.4999999894380922,
+      "soft_loss": 0.31000000148562223,
+      "step": 440,
+      "temperature": 0.26763739981074647
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.693147421199438,
+      "gradient_norm": 3.0098843817283947e-09,
+      "max_probability": 0.4999999939538747,
+      "soft_loss": 0.3100000008524502,
+      "step": 450,
+      "temperature": 0.2597386039534327
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931473199040831,
+      "gradient_norm": 1.7518376091610723e-09,
+      "max_probability": 0.4999999965969747,
+      "soft_loss": 0.3100000004809641,
+      "step": 460,
+      "temperature": 0.25207292565009176
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931472598571613,
+      "gradient_norm": 1.0021142910221157e-09,
+      "max_probability": 0.499999998117722,
+      "soft_loss": 0.3100000002666961,
+      "step": 470,
+      "temperature": 0.24463348489078893
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931472248845467,
+      "gradient_norm": 5.631090880256115e-10,
+      "max_probability": 0.4999999989774053,
+      "soft_loss": 0.31000000014526236,
+      "step": 480,
+      "temperature": 0.237413604715664
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931472048827061,
+      "gradient_norm": 3.106599135579399e-10,
+      "max_probability": 0.49999999945463347,
+      "soft_loss": 0.310000000077676,
+      "step": 490,
+      "temperature": 0.23040680522230444
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471936553374,
+      "gradient_norm": 1.6817171805343922e-10,
+      "max_probability": 0.49999999971463827,
+      "soft_loss": 0.31000000004075434,
+      "step": 500,
+      "temperature": 0.22360679774997896
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471874736523,
+      "gradient_norm": 8.927867374388003e-11,
+      "max_probability": 0.4999999998535887,
+      "soft_loss": 0.31000000002096845,
+      "step": 510,
+      "temperature": 0.2170074792355125
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471841370532,
+      "gradient_norm": 4.6452946601108364e-11,
+      "max_probability": 0.4999999999263848,
+      "soft_loss": 0.31000000001057315,
+      "step": 520,
+      "temperature": 0.21060292673573613
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.693147182372603,
+      "gradient_norm": 2.3674786822068443e-11,
+      "max_probability": 0.4999999999637499,
+      "soft_loss": 0.31000000000522193,
+      "step": 530,
+      "temperature": 0.20438739211159654
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471814590044,
+      "gradient_norm": 1.1811282892805096e-11,
+      "max_probability": 0.49999999998252864,
+      "soft_loss": 0.3100000000025245,
+      "step": 540,
+      "temperature": 0.19835529686915346
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471809961272,
+      "gradient_norm": 5.7644988156606596e-12,
+      "max_probability": 0.4999999999917636,
+      "soft_loss": 0.3100000000011938,
+      "step": 550,
+      "temperature": 0.192501227152835
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.693147180766799,
+      "gradient_norm": 2.7504007100200237e-12,
+      "max_probability": 0.4999999999962047,
+      "soft_loss": 0.31000000000055183,
+      "step": 560,
+      "temperature": 0.18681992888645732
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471806557697,
+      "gradient_norm": 1.2818978775633192e-12,
+      "max_probability": 0.4999999999982916,
+      "soft_loss": 0.3100000000002492,
+      "step": 570,
+      "temperature": 0.18130630305764767
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471806032761,
+      "gradient_norm": 5.833419351611295e-13,
+      "max_probability": 0.4999999999992494,
+      "soft_loss": 0.31000000000010985,
+      "step": 580,
+      "temperature": 0.1759554011414383
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805790574,
+      "gradient_norm": 2.5912788482290585e-13,
+      "max_probability": 0.49999999999967837,
+      "soft_loss": 0.3100000000000473,
+      "step": 590,
+      "temperature": 0.1707624206589244
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805681618,
+      "gradient_norm": 1.1211187607400064e-13,
+      "max_probability": 0.49999999999986566,
+      "soft_loss": 0.31000000000001987,
+      "step": 600,
+      "temperature": 0.16572270086699936
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805633856,
+      "gradient_norm": 4.7302892086025756e-14,
+      "max_probability": 0.49999999999994527,
+      "soft_loss": 0.3100000000000081,
+      "step": 610,
+      "temperature": 0.16083171857529896
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805613472,
+      "gradient_norm": 1.940440252499283e-14,
+      "max_probability": 0.49999999999997835,
+      "soft_loss": 0.31000000000000316,
+      "step": 620,
+      "temperature": 0.15608508408660068
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805605008,
+      "gradient_norm": 7.471769219268985e-15,
+      "max_probability": 0.49999999999999156,
+      "soft_loss": 0.31000000000000116,
+      "step": 630,
+      "temperature": 0.15147853725703384
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.693147180560159,
+      "gradient_norm": 3.1204311074506756e-15,
+      "max_probability": 0.4999999999999969,
+      "soft_loss": 0.31000000000000044,
+      "step": 640,
+      "temperature": 0.14700794367256514
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805600251,
+      "gradient_norm": 1.332544024576537e-15,
+      "max_probability": 0.4999999999999989,
+      "soft_loss": 0.3100000000000002,
+      "step": 650,
+      "temperature": 0.14266929093832778
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599743,
+      "gradient_norm": 3.9504120462163306e-16,
+      "max_probability": 0.49999999999999956,
+      "soft_loss": 0.31000000000000005,
+      "step": 660,
+      "temperature": 0.1384586850774637
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599555,
+      "gradient_norm": 9.76265299600977e-17,
+      "max_probability": 0.4999999999999999,
+      "soft_loss": 0.31,
+      "step": 670,
+      "temperature": 0.13437234703624698
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599487,
+      "gradient_norm": 3.354274554240687e-17,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 680,
+      "temperature": 0.13040660929235184
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599463,
+      "gradient_norm": 1.1147611869946332e-17,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 690,
+      "temperature": 0.12655791256322083
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599457,
+      "gradient_norm": 3.579974073955299e-18,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 700,
+      "temperature": 0.12282280261157906
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.109792355774695e-18,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 710,
+      "temperature": 0.11919792714522785
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 3.3174365484488316e-19,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 720,
+      "temperature": 0.11568003280833442
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 9.551765105955604e-20,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 730,
+      "temperature": 0.11226596226151803
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 2.64600830062882e-20,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 740,
+      "temperature": 0.10895265134811177
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 7.043957149055441e-21,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 750,
+      "temperature": 0.10573712634405642
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.799848621621092e-21,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 760,
+      "temperature": 0.10261650128895843
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 4.408682691355751e-22,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 770,
+      "temperature": 0.09958797539591652
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.0339001372000075e-22,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 780,
+      "temperature": 0.09664883053779216
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 2.3183099801867652e-23,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 790,
+      "temperature": 0.0937964288076679
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 4.963594522030656e-24,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 800,
+      "temperature": 0.09102821015130401
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.0133129444019537e-24,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 810,
+      "temperature": 0.08834169006946851
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.9696331899279627e-25,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 820,
+      "temperature": 0.08573445738807857
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 3.639773207844249e-26,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 830,
+      "temperature": 0.08320417209415155
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 6.3847429258659805e-27,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 840,
+      "temperature": 0.08074856323562417
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.0614636169601117e-27,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 850,
+      "temperature": 0.07836542688315398
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.669747647861251e-28,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 860,
+      "temperature": 0.0760526241520746
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 2.4811345674610972e-29,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 870,
+      "temperature": 0.07380807928272885
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 3.4765693962248884e-30,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 880,
+      "temperature": 0.07162977777745734
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 4.585396466271819e-31,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 890,
+      "temperature": 0.06951576459257
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 5.682361167557433e-32,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 900,
+      "temperature": 0.06746414238367816
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 6.603630997202261e-33,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 910,
+      "temperature": 0.06547306980281227
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 7.18273146642101e-34,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 920,
+      "temperature": 0.06354075984579667
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 7.297501483508117e-35,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 930,
+      "temperature": 0.061665478248398665
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 6.910899341678698e-36,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 940,
+      "temperature": 0.059845541929811855
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 6.087531985012449e-37,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 950,
+      "temperature": 0.05807931748207713
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 4.976641285149151e-38,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 960,
+      "temperature": 0.05636521970408556
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 3.767320911871626e-39,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 970,
+      "temperature": 0.054701710178847174
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 2.634588147366223e-40,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 980,
+      "temperature": 0.05308729589274894
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 1.6979631628186087e-41,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 990,
+      "temperature": 0.05152052789556263
+    },
+    {
+      "argmax_topology": "g001_c00",
+      "entropy": 0.6931471805599453,
+      "gradient_norm": 0.0,
+      "max_probability": 0.5,
+      "soft_loss": 0.31,
+      "step": 1000,
+      "temperature": 0.05
+    }
+  ],
+  "runtime_seconds": 0.17303474084474146,
+  "seed": 1,
+  "selected_index": 0,
+  "selected_topology": "g001_c00",
+  "training_steps": 1000
+}

@@ -1,0 +1,10 @@
+/bin/sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+test_equal_cost (test_selector.SelectorTests.test_equal_cost) ... ok
+test_finite_difference (test_selector.SelectorTests.test_finite_difference) ... ok
+test_one_hot (test_selector.SelectorTests.test_one_hot) ... ok
+test_toy_gradient (test_selector.SelectorTests.test_toy_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
