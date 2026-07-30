@@ -1,0 +1,14 @@
+test_1_and (test_m0.M0Tests) ... ok
+test_2_recursive (test_m0.M0Tests) ... ok
+test_3_compound (test_m0.M0Tests) ... ok
+test_4_compound_ablation_falls_back (test_m0.M0Tests) ... ok
+test_5_truth_tables (test_m0.M0Tests) ... ok
+test_6_matches_verified (test_m0.M0Tests) ... ok
+test_7_cec (test_m0.M0Tests) ... ok
+test_8_deterministic (test_m0.M0Tests) ... ok
+test_9_sharing_reported (test_m0.M0Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

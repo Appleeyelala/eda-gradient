@@ -1,0 +1,7 @@
+# Benchmark "/data/wushangge/eda-gradient-repro/artifacts/m0_5/aiger/case2_and_tree" written by ABC on Thu Jul 30 14:43:13 2026
+.model /data/wushangge/eda-gradient-repro/artifacts/m0_5/aiger/case2_and_tree
+.inputs pi0 pi1 pi2
+.outputs po0
+.gate AND2x2_ASAP7_75t_R  A=pi0 B=pi1 Y=new_n5
+.gate AND2x2_ASAP7_75t_R  A=new_n5 B=pi2 Y=po0
+.end

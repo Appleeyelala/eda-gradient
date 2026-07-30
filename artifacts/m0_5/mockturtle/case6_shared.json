@@ -1,0 +1,10 @@
+{
+  "circuit": "case6_shared",
+  "area": 0.44999999999999996,
+  "stats_area": 0.45000001788139343,
+  "cells": {
+    "AND2x2_ASAP7_75t_R": 4,
+    "AO21x1_ASAP7_75t_R": 1
+  },
+  "mapping_error": false
+}

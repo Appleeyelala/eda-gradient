@@ -4,9 +4,9 @@ ROOT=Path(__file__).resolve().parents[2]
 class M0Tests(unittest.TestCase):
   @classmethod
   def setUpClass(cls):
-    with open(ROOT/"artifacts/m0/results.json") as f: cls.rows={r["circuit"]:r for r in json.load(f)}
+    with open(ROOT/"artifacts/m0_5/results.json") as f: cls.rows={r["circuit"]:r for r in json.load(f)}
   def cov(self,n):
-    with open(ROOT/f"artifacts/m0/coverings/{n}.json") as f: return json.load(f)
+    with open(ROOT/f"artifacts/m0_5/coverings/{n}.json") as f: return json.load(f)
   def test_1_and(self): self.assertAlmostEqual(self.rows["case1_and2"]["our_dp_area"],.09,9)
   def test_2_recursive(self): self.assertAlmostEqual(self.rows["case2_and_tree"]["our_dp_area"],.18,9)
   def test_3_compound(self):
@@ -24,11 +24,11 @@ class M0Tests(unittest.TestCase):
     for p in (ROOT/"artifacts/m0/matches").glob("*.json"):
       with open(p) as f: self.assertTrue(all(m["truth_verified"] for m in json.load(f)["matches"]))
   def test_7_cec(self):
-    for r in self.rows.values(): self.assertTrue(all(r["cec"].values()),r)
-    self.assertIn("equivalent",(ROOT/"logs/m0/abc/case3_and_or_no_compound_cec.stdout.log").read_text().lower())
+    for p in (ROOT/"artifacts/m0_5/cec").glob("*.json"):
+      with open(p) as f: self.assertTrue(json.load(f)["equivalent"],p)
   def test_8_deterministic(self):
     self.assertEqual(self.cov("case3_and_or"),self.cov("case3_and_or_repeat"))
-    self.assertEqual((ROOT/"artifacts/m0/netlists/case3_and_or_our.v").read_text(),(ROOT/"artifacts/m0/netlists/case3_and_or_repeat.v").read_text())
+    self.assertEqual((ROOT/"artifacts/m0_5/netlists/case3_and_or_our.v").read_text(),(ROOT/"artifacts/m0_5/netlists/case3_and_or_repeat.v").read_text())
   def test_9_sharing_reported(self):
     c=self.cov("case6_shared"); self.assertTrue(c["has_repeated_counting"]); self.assertGreater(c["tree_expanded_area"],c["unique_selected_cell_area"])
 if __name__=="__main__": unittest.main()
