@@ -1,0 +1,152 @@
+{
+  "circuit": "g020_c02",
+  "input_aiger": "/data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g020/g020_c02.aag",
+  "input_sha256": "9d92a505e9e3ae93ddf7ff4e8e3fb70c9c80a73faad8597c42388f0851c6018e",
+  "input_format": "AIGER",
+  "reader_commit": "25beb0e294e4613bb9fe62319b91d9f2ab764e88",
+  "pis": 4,
+  "pos": 1,
+  "aig_nodes": 5,
+  "ordered_pis": [
+    {
+      "node": 1,
+      "name": "pi0"
+    },
+    {
+      "node": 2,
+      "name": "pi1"
+    },
+    {
+      "node": 3,
+      "name": "pi2"
+    },
+    {
+      "node": 4,
+      "name": "pi3"
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "is_pi": false,
+      "is_constant": true,
+      "fanout": 0,
+      "fanins": []
+    },
+    {
+      "id": 1,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 3,
+      "fanins": []
+    },
+    {
+      "id": 2,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 3,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 4,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 5,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 2,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 3,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 5,
+          "complemented": true
+        },
+        {
+          "node": 6,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": true
+        },
+        {
+          "node": 4,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 7,
+          "complemented": false
+        },
+        {
+          "node": 8,
+          "complemented": true
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "node": 9,
+      "complemented": false
+    }
+  ],
+  "truth_table_hex": "aaba"
+}

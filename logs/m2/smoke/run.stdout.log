@@ -1,0 +1,12 @@
+{"candidate": "g001_c03", "reason": "", "status": "ok"}
+{"candidate": "g009_c03", "reason": "", "status": "ok"}
+{"candidate": "g017_c03", "reason": "", "status": "ok"}
+{"candidate": "g019_c02", "reason": "", "status": "ok"}
+{"candidate": "g025_c02", "reason": "", "status": "ok"}
+{"candidate": "g031_c02", "reason": "", "status": "ok"}
+{"candidate": "g031_c03", "reason": "", "status": "ok"}
+{"candidate": "g035_c02", "reason": "", "status": "ok"}
+{"candidate": "g035_c03", "reason": "", "status": "ok"}
+{"candidate": "g045_c04", "reason": "", "status": "ok"}
+{"candidate": "g045_c05", "reason": "", "status": "ok"}
+{"candidates": 11, "config_sha256": "e0e890c5e83a6e2c95e5dc972562a6481d5e88255bfb6212af8aa2a5ab9c709a", "failed": 0, "successful": 11}

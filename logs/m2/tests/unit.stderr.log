@@ -1,0 +1,15 @@
+test_all_rewrite_recipes_are_equivalent (test_unit.M2UnitTests.test_all_rewrite_recipes_are_equivalent) ... ok
+test_average_rank_ties_and_spearman (test_unit.M2UnitTests.test_average_rank_ties_and_spearman) ... ok
+test_generated_topologies_are_unique_and_tree_like (test_unit.M2UnitTests.test_generated_topologies_are_unique_and_tree_like) ... ok
+test_group_area_statistics_and_node_error (test_unit.M2UnitTests.test_group_area_statistics_and_node_error) ... ok
+test_group_functions_are_unique (test_unit.M2UnitTests.test_group_functions_are_unique) ... ok
+test_m1_selection_uses_best_and_worst (test_unit.M2UnitTests.test_m1_selection_uses_best_and_worst) ... ok
+test_repeated_primary_input_is_tree_like (test_unit.M2UnitTests.test_repeated_primary_input_is_tree_like) ... ok
+test_result_schema_contains_required_fields (test_unit.M2UnitTests.test_result_schema_contains_required_fields) ... ok
+test_signature_ignores_node_ids_and_and_order (test_unit.M2UnitTests.test_signature_ignores_node_ids_and_and_order) ... ok
+test_tree_filter_rejects_internal_sharing (test_unit.M2UnitTests.test_tree_filter_rejects_internal_sharing) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.138s
+
+OK

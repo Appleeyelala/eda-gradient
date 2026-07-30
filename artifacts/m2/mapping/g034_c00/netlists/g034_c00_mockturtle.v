@@ -1,0 +1,12 @@
+module top( x0 , x1 , x2 , x3 , x4 , x5 , x6 , x7 , y0 );
+  input x0 , x1 , x2 , x3 , x4 , x5 , x6 , x7 ;
+  output y0 ;
+  wire n10 , n11 , n12 , n13 , n14 , n15 ;
+  AND2x2_ASAP7_75t_R  g0( .A (x1), .B (x2), .Y (n11) );
+  AND2x2_ASAP7_75t_R  g1( .A (n11), .B (x3), .Y (n12) );
+  AND2x2_ASAP7_75t_R  g2( .A (n12), .B (x4), .Y (n13) );
+  AND2x2_ASAP7_75t_R  g3( .A (n13), .B (x5), .Y (n14) );
+  AND2x2_ASAP7_75t_R  g4( .A (n14), .B (x6), .Y (n15) );
+  INVx1_ASAP7_75t_R   g5( .A (x7), .Y (n10) );
+  AO21x1_ASAP7_75t_R  g6( .A1 (n15), .A2 (n10), .B (x0), .Y (y0) );
+endmodule

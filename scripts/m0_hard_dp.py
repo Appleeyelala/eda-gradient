@@ -71,11 +71,17 @@ def main():
             for x in c["child_states"]: walk(tuple(x))
     walk(root_state)
     unique_area=sum((c.get("cell_area",INV_AREA) if c["kind"] in ("match","inv") else 0) for c in unique.values())
-    repeated=any(n>1 and dp[s]["kind"] not in ('pi','constant') for s,n in visits.items())
+    # Reusing a primary input (including its complemented phase) does not make
+    # the logic DAG shared.  The M0.5 tree-only contract rejects repeated
+    # internal/nonconstant mapping states only.
+    repeated=any(n>1 and not nodes[s[0]]["is_pi"] and not nodes[s[0]]["is_constant"]
+                 for s,n in visits.items())
     result={"circuit":a.case,"root_state":list(root_state),"tree_expanded_area":dp[root_state]["cost"] if not(repeated and a.sharing_policy=='reject') else None,
             "unique_selected_cell_area":unique_area,"expanded_selections":expanded,
             "unique_selections":[{"state":list(s),"selection":c} for s,c in sorted(unique.items())],
-            "repeated_states":[{"state":list(s),"visits":n} for s,n in visits.items() if n>1],
+            "repeated_states":[{"state":list(s),"visits":n,
+                                "is_internal":not nodes[s[0]]["is_pi"] and not nodes[s[0]]["is_constant"]}
+                               for s,n in visits.items() if n>1],
             "has_repeated_counting":repeated,"sharing_policy":a.sharing_policy,"tree_like":not repeated,"m1_eligible":not repeated,"dp_states":candidates,
             "tie_break":"cost,cell_count,-covered_nodes,cell_name,cut_id,match_id"}
     result["excluded_cell_substrings"]=a.exclude_cell_substring

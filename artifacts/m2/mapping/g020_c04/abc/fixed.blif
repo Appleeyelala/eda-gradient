@@ -1,0 +1,9 @@
+# Benchmark "/data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g020_c04/aiger/g020_c04" written by ABC on Thu Jul 30 16:28:02 2026
+.model /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g020_c04/aiger/g020_c04
+.inputs pi0 pi1 pi2 pi3
+.outputs po0
+.gate INVx1_ASAP7_75t_R   A=pi1 Y=new_n6
+.gate INVx1_ASAP7_75t_R   A=pi3 Y=new_n7
+.gate AND2x2_ASAP7_75t_R  A=new_n7 B=pi2 Y=new_n8
+.gate AO21x1_ASAP7_75t_R  A1=new_n8 A2=new_n6 B=pi0 Y=po0
+.end

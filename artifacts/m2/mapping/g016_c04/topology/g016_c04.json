@@ -1,0 +1,163 @@
+{
+  "circuit": "g016_c04",
+  "input_aiger": "/data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g016/g016_c04.aag",
+  "input_sha256": "7281a1e553adf7617821e0463f0cbefe237134e674cd2ca31888d690a38235db",
+  "input_format": "AIGER",
+  "reader_commit": "25beb0e294e4613bb9fe62319b91d9f2ab764e88",
+  "pis": 5,
+  "pos": 1,
+  "aig_nodes": 5,
+  "ordered_pis": [
+    {
+      "node": 1,
+      "name": "pi0"
+    },
+    {
+      "node": 2,
+      "name": "pi1"
+    },
+    {
+      "node": 3,
+      "name": "pi2"
+    },
+    {
+      "node": 4,
+      "name": "pi3"
+    },
+    {
+      "node": 5,
+      "name": "pi4"
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "is_pi": false,
+      "is_constant": true,
+      "fanout": 0,
+      "fanins": []
+    },
+    {
+      "id": 1,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 2,
+      "fanins": []
+    },
+    {
+      "id": 2,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 3,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 4,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 5,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 6,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": false
+        },
+        {
+          "node": 2,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 4,
+          "complemented": true
+        },
+        {
+          "node": 5,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 3,
+          "complemented": false
+        },
+        {
+          "node": 7,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": false
+        },
+        {
+          "node": 8,
+          "complemented": true
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 6,
+          "complemented": true
+        },
+        {
+          "node": 9,
+          "complemented": true
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "node": 10,
+      "complemented": true
+    }
+  ],
+  "truth_table_hex": "aaaaaa8a"
+}

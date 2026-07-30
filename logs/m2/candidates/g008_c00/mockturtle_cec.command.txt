@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/artifacts/abc/build-src/abc -c 'read_library /data/wushangge/eda-gradient-m2/configs/m0_asap7_subset.genlib; cec -n /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g008_c00/aiger/g008_c00.aig /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g008_c00/netlists/g008_c00_mockturtle.blif'

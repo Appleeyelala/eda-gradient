@@ -1,0 +1,261 @@
+{
+  "circuit": "g026_c00",
+  "cut_size": 3,
+  "cut_limit": 16,
+  "mockturtle_total_cuts": 7,
+  "cuts": [
+    {
+      "cut_id": "g026_c00:n0:c0",
+      "root": 0,
+      "ordered_leaves": [],
+      "num_leaves": 0,
+      "truth_table_hex": "0",
+      "internal_nodes": [],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n1:c0",
+      "root": 1,
+      "ordered_leaves": [
+        1
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g026_c00:n2:c0",
+      "root": 2,
+      "ordered_leaves": [
+        2
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g026_c00:n3:c0",
+      "root": 3,
+      "ordered_leaves": [
+        3
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g026_c00:n4:c0",
+      "root": 4,
+      "ordered_leaves": [
+        4
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g026_c00:n5:c0",
+      "root": 5,
+      "ordered_leaves": [
+        5
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "g026_c00:n6:c0",
+      "root": 6,
+      "ordered_leaves": [
+        2,
+        3
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "8",
+      "internal_nodes": [
+        6
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n6:c1",
+      "root": 6,
+      "ordered_leaves": [
+        6
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n7:c0",
+      "root": 7,
+      "ordered_leaves": [
+        4,
+        6
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        7
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n7:c1",
+      "root": 7,
+      "ordered_leaves": [
+        2,
+        3,
+        4
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "08",
+      "internal_nodes": [
+        6,
+        7
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n7:c2",
+      "root": 7,
+      "ordered_leaves": [
+        7
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n8:c0",
+      "root": 8,
+      "ordered_leaves": [
+        5,
+        7
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "4",
+      "internal_nodes": [
+        8
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n8:c1",
+      "root": 8,
+      "ordered_leaves": [
+        4,
+        5,
+        6
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "10",
+      "internal_nodes": [
+        7,
+        8
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n8:c2",
+      "root": 8,
+      "ordered_leaves": [
+        8
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n9:c0",
+      "root": 9,
+      "ordered_leaves": [
+        1,
+        8
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "1",
+      "internal_nodes": [
+        9
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n9:c1",
+      "root": 9,
+      "ordered_leaves": [
+        1,
+        5,
+        7
+      ],
+      "num_leaves": 3,
+      "truth_table_hex": "45",
+      "internal_nodes": [
+        8,
+        9
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "g026_c00:n9:c2",
+      "root": 9,
+      "ordered_leaves": [
+        9
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    }
+  ],
+  "all_cut_records": 17,
+  "trivial_cuts": 9,
+  "pi_cuts": 5,
+  "constant_cuts": 0,
+  "pruned_cuts": 0,
+  "nontrivial_cuts": 18446744073709540890,
+  "mapping_candidate_cuts": 18446744073709540890
+}

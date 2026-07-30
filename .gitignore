@@ -16,6 +16,8 @@
 !/artifacts/m0_5/**
 !/artifacts/m1/
 !/artifacts/m1/**
+!/artifacts/m2/
+!/artifacts/m2/**
 /logs/*
 !/logs/m0/
 !/logs/m0/**
@@ -23,11 +25,14 @@
 !/logs/m0_5/**
 !/logs/m1/
 !/logs/m1/**
+!/logs/m2/
+!/logs/m2/**
 
 # Earlier reproduction-phase reports are intentionally outside this M0 repo
 /reports/*
 !/reports/m0_*.md
 !/reports/m1_*.md
+!/reports/m2_*.md
 
 # Python and editor noise
 __pycache__/

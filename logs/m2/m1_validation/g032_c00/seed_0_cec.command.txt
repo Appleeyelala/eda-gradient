@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/artifacts/abc/build-src/abc -c 'cec -n /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g032_c00/aiger/g032_c00.aig /data/wushangge/eda-gradient-m2/artifacts/m2/m1_validation/netlists/g032_c00/seed_0.v'

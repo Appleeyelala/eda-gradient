@@ -1,0 +1,5714 @@
+{
+  "circuit": "g041_c05",
+  "dp_states": {
+    "10:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 3,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              2,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cost": 0.22,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m8",
+          "output_phase": 0,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 3,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              9,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "cost": 0.22,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m9",
+          "output_phase": 0,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 4,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              2,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "cost": 0.26,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m10",
+          "output_phase": 0,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 4,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              9,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "cost": 0.26,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m11",
+          "output_phase": 0,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 4,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                2,
+                1
+              ],
+              [
+                9,
+                1
+              ]
+            ],
+            "cost": 0.29000000000000004,
+            "covered_internal_nodes": [
+              10
+            ],
+            "cut_id": "g041_c05:n10:c0",
+            "cut_leaves": [
+              2,
+              9
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              1,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m12",
+            "output_phase": 1,
+            "root": 10,
+            "truth_verified": true
+          },
+          "cell_count": 5,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.33,
+          "covered_internal_nodes": [
+            10
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            2,
+            0
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10
+        ],
+        "cut_id": "g041_c05:n10:c0",
+        "cut_leaves": [
+          2,
+          9
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m8",
+        "output_phase": 0,
+        "root": 10,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            9,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10
+        ],
+        "cut_id": "g041_c05:n10:c0",
+        "cut_leaves": [
+          2,
+          9
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m9",
+        "output_phase": 0,
+        "root": 10,
+        "truth_verified": true
+      }
+    },
+    "10:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 3,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              2,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "cost": 0.22,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m14",
+          "output_phase": 1,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 3,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              9,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "cost": 0.22,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m15",
+          "output_phase": 1,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 3,
+            "cell_name": "AND2x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                2,
+                0
+              ],
+              [
+                9,
+                0
+              ]
+            ],
+            "cost": 0.22,
+            "covered_internal_nodes": [
+              10
+            ],
+            "cut_id": "g041_c05:n10:c0",
+            "cut_leaves": [
+              2,
+              9
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m8",
+            "output_phase": 0,
+            "root": 10,
+            "truth_verified": true
+          },
+          "cell_count": 4,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.26,
+          "covered_internal_nodes": [
+            10
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 4,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              2,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "cost": 0.29000000000000004,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m12",
+          "output_phase": 1,
+          "root": 10,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 4,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              9,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "cost": 0.29000000000000004,
+          "covered_internal_nodes": [
+            10
+          ],
+          "cut_id": "g041_c05:n10:c0",
+          "cut_leaves": [
+            2,
+            9
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m13",
+          "output_phase": 1,
+          "root": 10,
+          "truth_verified": true
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            2,
+            0
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10
+        ],
+        "cut_id": "g041_c05:n10:c0",
+        "cut_leaves": [
+          2,
+          9
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m14",
+        "output_phase": 1,
+        "root": 10,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            9,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10
+        ],
+        "cut_id": "g041_c05:n10:c0",
+        "cut_leaves": [
+          2,
+          9
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m15",
+        "output_phase": 1,
+        "root": 10,
+        "truth_verified": true
+      }
+    },
+    "11:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 4,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "cost": 0.31,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m18",
+          "output_phase": 0,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 4,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              10,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "cost": 0.31,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m19",
+          "output_phase": 0,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.1,
+          "cell_count": 5,
+          "cell_name": "OA21x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              2,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "cost": 0.31000000000000005,
+          "covered_internal_nodes": [
+            10,
+            11
+          ],
+          "cut_id": "g041_c05:n11:c1",
+          "cut_leaves": [
+            1,
+            2,
+            9
+          ],
+          "input_permutation": [
+            1,
+            2,
+            0
+          ],
+          "input_phases": [
+            1,
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m24",
+          "output_phase": 0,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.1,
+          "cell_count": 5,
+          "cell_name": "OA21x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              9,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "cost": 0.31000000000000005,
+          "covered_internal_nodes": [
+            10,
+            11
+          ],
+          "cut_id": "g041_c05:n11:c1",
+          "cut_leaves": [
+            1,
+            2,
+            9
+          ],
+          "input_permutation": [
+            2,
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m25",
+          "output_phase": 0,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m16",
+          "output_phase": 0,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              10,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m17",
+          "output_phase": 0,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 4,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                1,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "cost": 0.33999999999999997,
+            "covered_internal_nodes": [
+              11
+            ],
+            "cut_id": "g041_c05:n11:c0",
+            "cut_leaves": [
+              1,
+              10
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m20",
+            "output_phase": 1,
+            "root": 11,
+            "truth_verified": true
+          },
+          "cell_count": 5,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.37999999999999995,
+          "covered_internal_nodes": [
+            11
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 4,
+        "cell_name": "NOR2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "cost": 0.31,
+        "covered_internal_nodes": [
+          11
+        ],
+        "cut_id": "g041_c05:n11:c0",
+        "cut_leaves": [
+          1,
+          10
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m18",
+        "output_phase": 0,
+        "root": 11,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 4,
+        "cell_name": "NOR2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            10,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "cost": 0.31,
+        "covered_internal_nodes": [
+          11
+        ],
+        "cut_id": "g041_c05:n11:c0",
+        "cut_leaves": [
+          1,
+          10
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m19",
+        "output_phase": 0,
+        "root": 11,
+        "truth_verified": true
+      }
+    },
+    "11:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 3,
+          "cell_name": "AO21x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              2,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "cost": 0.22,
+          "covered_internal_nodes": [
+            10,
+            11
+          ],
+          "cut_id": "g041_c05:n11:c1",
+          "cut_leaves": [
+            1,
+            2,
+            9
+          ],
+          "input_permutation": [
+            1,
+            2,
+            0
+          ],
+          "input_phases": [
+            0,
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m26",
+          "output_phase": 1,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 3,
+          "cell_name": "AO21x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              9,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "cost": 0.22,
+          "covered_internal_nodes": [
+            10,
+            11
+          ],
+          "cut_id": "g041_c05:n11:c1",
+          "cut_leaves": [
+            1,
+            2,
+            9
+          ],
+          "input_permutation": [
+            2,
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m27",
+          "output_phase": 1,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 4,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "cost": 0.33999999999999997,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m20",
+          "output_phase": 1,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 4,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              10,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "cost": 0.33999999999999997,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m21",
+          "output_phase": 1,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 4,
+            "cell_name": "NOR2x1_ASAP7_75t_R",
+            "child_states": [
+              [
+                1,
+                0
+              ],
+              [
+                10,
+                0
+              ]
+            ],
+            "cost": 0.31,
+            "covered_internal_nodes": [
+              11
+            ],
+            "cut_id": "g041_c05:n11:c0",
+            "cut_leaves": [
+              1,
+              10
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m18",
+            "output_phase": 0,
+            "root": 11,
+            "truth_verified": true
+          },
+          "cell_count": 5,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            11
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m22",
+          "output_phase": 1,
+          "root": 11,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              10,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            11
+          ],
+          "cut_id": "g041_c05:n11:c0",
+          "cut_leaves": [
+            1,
+            10
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m23",
+          "output_phase": 1,
+          "root": 11,
+          "truth_verified": true
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "AO21x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            2,
+            0
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10,
+          11
+        ],
+        "cut_id": "g041_c05:n11:c1",
+        "cut_leaves": [
+          1,
+          2,
+          9
+        ],
+        "input_permutation": [
+          1,
+          2,
+          0
+        ],
+        "input_phases": [
+          0,
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m26",
+        "output_phase": 1,
+        "root": 11,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "AO21x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            9,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10,
+          11
+        ],
+        "cut_id": "g041_c05:n11:c1",
+        "cut_leaves": [
+          1,
+          2,
+          9
+        ],
+        "input_permutation": [
+          2,
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m27",
+        "output_phase": 1,
+        "root": 11,
+        "truth_verified": true
+      }
+    },
+    "12:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m28",
+          "output_phase": 0,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              6,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m29",
+          "output_phase": 0,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m30",
+          "output_phase": 0,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              6,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m31",
+          "output_phase": 0,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 2,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                5,
+                1
+              ],
+              [
+                6,
+                0
+              ]
+            ],
+            "cost": 0.16,
+            "covered_internal_nodes": [
+              12
+            ],
+            "cut_id": "g041_c05:n12:c0",
+            "cut_leaves": [
+              5,
+              6
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              1,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m32",
+            "output_phase": 1,
+            "root": 12,
+            "truth_verified": true
+          },
+          "cell_count": 3,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.2,
+          "covered_internal_nodes": [
+            12
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          12
+        ],
+        "cut_id": "g041_c05:n12:c0",
+        "cut_leaves": [
+          5,
+          6
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m28",
+        "output_phase": 0,
+        "root": 12,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          12
+        ],
+        "cut_id": "g041_c05:n12:c0",
+        "cut_leaves": [
+          5,
+          6
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m29",
+        "output_phase": 0,
+        "root": 12,
+        "truth_verified": true
+      }
+    },
+    "12:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m34",
+          "output_phase": 1,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              6,
+              1
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m35",
+          "output_phase": 1,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 2,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "cost": 0.16,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m32",
+          "output_phase": 1,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 2,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              6,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "cost": 0.16,
+          "covered_internal_nodes": [
+            12
+          ],
+          "cut_id": "g041_c05:n12:c0",
+          "cut_leaves": [
+            5,
+            6
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m33",
+          "output_phase": 1,
+          "root": 12,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 2,
+            "cell_name": "AND2x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                5,
+                0
+              ],
+              [
+                6,
+                1
+              ]
+            ],
+            "cost": 0.13,
+            "covered_internal_nodes": [
+              12
+            ],
+            "cut_id": "g041_c05:n12:c0",
+            "cut_leaves": [
+              5,
+              6
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m28",
+            "output_phase": 0,
+            "root": 12,
+            "truth_verified": true
+          },
+          "cell_count": 3,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.17,
+          "covered_internal_nodes": [
+            12
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          12
+        ],
+        "cut_id": "g041_c05:n12:c0",
+        "cut_leaves": [
+          5,
+          6
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m34",
+        "output_phase": 1,
+        "root": 12,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            6,
+            1
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          12
+        ],
+        "cut_id": "g041_c05:n12:c0",
+        "cut_leaves": [
+          5,
+          6
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m35",
+        "output_phase": 1,
+        "root": 12,
+        "truth_verified": true
+      }
+    },
+    "13:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m36",
+          "output_phase": 0,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              8,
+              0
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m37",
+          "output_phase": 0,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m38",
+          "output_phase": 0,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              8,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m39",
+          "output_phase": 0,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 2,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                7,
+                0
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            "cost": 0.16,
+            "covered_internal_nodes": [
+              13
+            ],
+            "cut_id": "g041_c05:n13:c0",
+            "cut_leaves": [
+              7,
+              8
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m40",
+            "output_phase": 1,
+            "root": 13,
+            "truth_verified": true
+          },
+          "cell_count": 3,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.2,
+          "covered_internal_nodes": [
+            13
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          13
+        ],
+        "cut_id": "g041_c05:n13:c0",
+        "cut_leaves": [
+          7,
+          8
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m36",
+        "output_phase": 0,
+        "root": 13,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            8,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          13
+        ],
+        "cut_id": "g041_c05:n13:c0",
+        "cut_leaves": [
+          7,
+          8
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m37",
+        "output_phase": 0,
+        "root": 13,
+        "truth_verified": true
+      }
+    },
+    "13:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m42",
+          "output_phase": 1,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              8,
+              0
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m43",
+          "output_phase": 1,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 2,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          "cost": 0.16,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m40",
+          "output_phase": 1,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 2,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              8,
+              1
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "cost": 0.16,
+          "covered_internal_nodes": [
+            13
+          ],
+          "cut_id": "g041_c05:n13:c0",
+          "cut_leaves": [
+            7,
+            8
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m41",
+          "output_phase": 1,
+          "root": 13,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 2,
+            "cell_name": "AND2x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                7,
+                1
+              ],
+              [
+                8,
+                0
+              ]
+            ],
+            "cost": 0.13,
+            "covered_internal_nodes": [
+              13
+            ],
+            "cut_id": "g041_c05:n13:c0",
+            "cut_leaves": [
+              7,
+              8
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              1,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m36",
+            "output_phase": 0,
+            "root": 13,
+            "truth_verified": true
+          },
+          "cell_count": 3,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.17,
+          "covered_internal_nodes": [
+            13
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          13
+        ],
+        "cut_id": "g041_c05:n13:c0",
+        "cut_leaves": [
+          7,
+          8
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m42",
+        "output_phase": 1,
+        "root": 13,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            8,
+            0
+          ],
+          [
+            7,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          13
+        ],
+        "cut_id": "g041_c05:n13:c0",
+        "cut_leaves": [
+          7,
+          8
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m43",
+        "output_phase": 1,
+        "root": 13,
+        "truth_verified": true
+      }
+    },
+    "14:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              12,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m44",
+          "output_phase": 0,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              13,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m45",
+          "output_phase": 0,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m46",
+          "output_phase": 0,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              13,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m47",
+          "output_phase": 0,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 5,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                12,
+                1
+              ],
+              [
+                13,
+                1
+              ]
+            ],
+            "cost": 0.38,
+            "covered_internal_nodes": [
+              14
+            ],
+            "cut_id": "g041_c05:n14:c0",
+            "cut_leaves": [
+              12,
+              13
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              1,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m48",
+            "output_phase": 1,
+            "root": 14,
+            "truth_verified": true
+          },
+          "cell_count": 6,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.42,
+          "covered_internal_nodes": [
+            14
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 5,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ]
+        ],
+        "cost": 0.35,
+        "covered_internal_nodes": [
+          14
+        ],
+        "cut_id": "g041_c05:n14:c0",
+        "cut_leaves": [
+          12,
+          13
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m44",
+        "output_phase": 0,
+        "root": 14,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 5,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            13,
+            0
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "cost": 0.35,
+        "covered_internal_nodes": [
+          14
+        ],
+        "cut_id": "g041_c05:n14:c0",
+        "cut_leaves": [
+          12,
+          13
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m45",
+        "output_phase": 0,
+        "root": 14,
+        "truth_verified": true
+      }
+    },
+    "14:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              12,
+              0
+            ],
+            [
+              13,
+              0
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m50",
+          "output_phase": 1,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 5,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              13,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "cost": 0.35,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m51",
+          "output_phase": 1,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 5,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              1
+            ]
+          ],
+          "cost": 0.38,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m48",
+          "output_phase": 1,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 5,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              13,
+              1
+            ],
+            [
+              12,
+              1
+            ]
+          ],
+          "cost": 0.38,
+          "covered_internal_nodes": [
+            14
+          ],
+          "cut_id": "g041_c05:n14:c0",
+          "cut_leaves": [
+            12,
+            13
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m49",
+          "output_phase": 1,
+          "root": 14,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 5,
+            "cell_name": "AND2x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                12,
+                0
+              ],
+              [
+                13,
+                0
+              ]
+            ],
+            "cost": 0.35,
+            "covered_internal_nodes": [
+              14
+            ],
+            "cut_id": "g041_c05:n14:c0",
+            "cut_leaves": [
+              12,
+              13
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m44",
+            "output_phase": 0,
+            "root": 14,
+            "truth_verified": true
+          },
+          "cell_count": 6,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.38999999999999996,
+          "covered_internal_nodes": [
+            14
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 5,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ]
+        ],
+        "cost": 0.35,
+        "covered_internal_nodes": [
+          14
+        ],
+        "cut_id": "g041_c05:n14:c0",
+        "cut_leaves": [
+          12,
+          13
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m50",
+        "output_phase": 1,
+        "root": 14,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 5,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            13,
+            0
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "cost": 0.35,
+        "covered_internal_nodes": [
+          14
+        ],
+        "cut_id": "g041_c05:n14:c0",
+        "cut_leaves": [
+          12,
+          13
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m51",
+        "output_phase": 1,
+        "root": 14,
+        "truth_verified": true
+      }
+    },
+    "15:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 6,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              0
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          "cost": 0.43999999999999995,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m52",
+          "output_phase": 0,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 6,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              14,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "cost": 0.43999999999999995,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m53",
+          "output_phase": 0,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 7,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              1
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          "cost": 0.48,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m54",
+          "output_phase": 0,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 7,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              14,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "cost": 0.48,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m55",
+          "output_phase": 0,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 7,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                1,
+                1
+              ],
+              [
+                14,
+                1
+              ]
+            ],
+            "cost": 0.51,
+            "covered_internal_nodes": [
+              15
+            ],
+            "cut_id": "g041_c05:n15:c0",
+            "cut_leaves": [
+              1,
+              14
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              1,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m56",
+            "output_phase": 1,
+            "root": 15,
+            "truth_verified": true
+          },
+          "cell_count": 8,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.55,
+          "covered_internal_nodes": [
+            15
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 6,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            14,
+            0
+          ]
+        ],
+        "cost": 0.43999999999999995,
+        "covered_internal_nodes": [
+          15
+        ],
+        "cut_id": "g041_c05:n15:c0",
+        "cut_leaves": [
+          1,
+          14
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m52",
+        "output_phase": 0,
+        "root": 15,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 6,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            14,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "cost": 0.43999999999999995,
+        "covered_internal_nodes": [
+          15
+        ],
+        "cut_id": "g041_c05:n15:c0",
+        "cut_leaves": [
+          1,
+          14
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m53",
+        "output_phase": 0,
+        "root": 15,
+        "truth_verified": true
+      }
+    },
+    "15:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 6,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              0
+            ],
+            [
+              14,
+              0
+            ]
+          ],
+          "cost": 0.43999999999999995,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m58",
+          "output_phase": 1,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 6,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              14,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "cost": 0.43999999999999995,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m59",
+          "output_phase": 1,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 6,
+            "cell_name": "AND2x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                1,
+                0
+              ],
+              [
+                14,
+                0
+              ]
+            ],
+            "cost": 0.43999999999999995,
+            "covered_internal_nodes": [
+              15
+            ],
+            "cut_id": "g041_c05:n15:c0",
+            "cut_leaves": [
+              1,
+              14
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m52",
+            "output_phase": 0,
+            "root": 15,
+            "truth_verified": true
+          },
+          "cell_count": 7,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.4799999999999999,
+          "covered_internal_nodes": [
+            15
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 7,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              1
+            ],
+            [
+              14,
+              1
+            ]
+          ],
+          "cost": 0.51,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m56",
+          "output_phase": 1,
+          "root": 15,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 7,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              14,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "cost": 0.51,
+          "covered_internal_nodes": [
+            15
+          ],
+          "cut_id": "g041_c05:n15:c0",
+          "cut_leaves": [
+            1,
+            14
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m57",
+          "output_phase": 1,
+          "root": 15,
+          "truth_verified": true
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 6,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            14,
+            0
+          ]
+        ],
+        "cost": 0.43999999999999995,
+        "covered_internal_nodes": [
+          15
+        ],
+        "cut_id": "g041_c05:n15:c0",
+        "cut_leaves": [
+          1,
+          14
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m58",
+        "output_phase": 1,
+        "root": 15,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 6,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            14,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "cost": 0.43999999999999995,
+        "covered_internal_nodes": [
+          15
+        ],
+        "cut_id": "g041_c05:n15:c0",
+        "cut_leaves": [
+          1,
+          14
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m59",
+        "output_phase": 1,
+        "root": 15,
+        "truth_verified": true
+      }
+    },
+    "16:0": {
+      "all": [
+        {
+          "cell_area": 0.1,
+          "cell_count": 10,
+          "cell_name": "OA21x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              1
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "cost": 0.71,
+          "covered_internal_nodes": [
+            15,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c1",
+          "cut_leaves": [
+            1,
+            11,
+            14
+          ],
+          "input_permutation": [
+            0,
+            2,
+            1
+          ],
+          "input_phases": [
+            1,
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m68",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.1,
+          "cell_count": 10,
+          "cell_name": "OA21x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              14,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "cost": 0.71,
+          "covered_internal_nodes": [
+            15,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c1",
+          "cut_leaves": [
+            1,
+            11,
+            14
+          ],
+          "input_permutation": [
+            2,
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m69",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 10,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          "cost": 0.7499999999999999,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m60",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 10,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              15,
+              1
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "cost": 0.7499999999999999,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m61",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.1,
+          "cell_count": 10,
+          "cell_name": "OA21x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              0
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          "cost": 0.7599999999999999,
+          "covered_internal_nodes": [
+            11,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c2",
+          "cut_leaves": [
+            1,
+            10,
+            15
+          ],
+          "input_permutation": [
+            0,
+            1,
+            2
+          ],
+          "input_phases": [
+            0,
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m72",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.1,
+          "cell_count": 10,
+          "cell_name": "OA21x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              10,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          "cost": 0.7599999999999999,
+          "covered_internal_nodes": [
+            11,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c2",
+          "cut_leaves": [
+            1,
+            10,
+            15
+          ],
+          "input_permutation": [
+            1,
+            0,
+            2
+          ],
+          "input_phases": [
+            0,
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m73",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 11,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              11,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "cost": 0.84,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m62",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 11,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              15,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "cost": 0.84,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m63",
+          "output_phase": 0,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 11,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                11,
+                0
+              ],
+              [
+                15,
+                0
+              ]
+            ],
+            "cost": 0.87,
+            "covered_internal_nodes": [
+              16
+            ],
+            "cut_id": "g041_c05:n16:c0",
+            "cut_leaves": [
+              11,
+              15
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m64",
+            "output_phase": 1,
+            "root": 16,
+            "truth_verified": true
+          },
+          "cell_count": 12,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.91,
+          "covered_internal_nodes": [
+            16
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.1,
+        "cell_count": 10,
+        "cell_name": "OA21x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            1
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "cost": 0.71,
+        "covered_internal_nodes": [
+          15,
+          16
+        ],
+        "cut_id": "g041_c05:n16:c1",
+        "cut_leaves": [
+          1,
+          11,
+          14
+        ],
+        "input_permutation": [
+          0,
+          2,
+          1
+        ],
+        "input_phases": [
+          1,
+          1,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m68",
+        "output_phase": 0,
+        "root": 16,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.1,
+        "cell_count": 10,
+        "cell_name": "OA21x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            14,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ],
+        "cost": 0.71,
+        "covered_internal_nodes": [
+          15,
+          16
+        ],
+        "cut_id": "g041_c05:n16:c1",
+        "cut_leaves": [
+          1,
+          11,
+          14
+        ],
+        "input_permutation": [
+          2,
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          1,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m69",
+        "output_phase": 0,
+        "root": 16,
+        "truth_verified": true
+      }
+    },
+    "16:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 10,
+          "cell_name": "AO21x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "cost": 0.7499999999999999,
+          "covered_internal_nodes": [
+            15,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c1",
+          "cut_leaves": [
+            1,
+            11,
+            14
+          ],
+          "input_permutation": [
+            0,
+            2,
+            1
+          ],
+          "input_phases": [
+            0,
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m70",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 10,
+          "cell_name": "AO21x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              14,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "cost": 0.7499999999999999,
+          "covered_internal_nodes": [
+            15,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c1",
+          "cut_leaves": [
+            1,
+            11,
+            14
+          ],
+          "input_permutation": [
+            2,
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m71",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 10,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              11,
+              1
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          "cost": 0.7499999999999999,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m66",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 10,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              15,
+              1
+            ],
+            [
+              11,
+              1
+            ]
+          ],
+          "cost": 0.7499999999999999,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m67",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.1,
+            "cell_count": 10,
+            "cell_name": "OA21x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                1,
+                1
+              ],
+              [
+                14,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "cost": 0.71,
+            "covered_internal_nodes": [
+              15,
+              16
+            ],
+            "cut_id": "g041_c05:n16:c1",
+            "cut_leaves": [
+              1,
+              11,
+              14
+            ],
+            "input_permutation": [
+              0,
+              2,
+              1
+            ],
+            "input_phases": [
+              1,
+              1,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m68",
+            "output_phase": 0,
+            "root": 16,
+            "truth_verified": true
+          },
+          "cell_count": 11,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.75,
+          "covered_internal_nodes": [
+            15,
+            16
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 11,
+          "cell_name": "AO21x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "cost": 0.7899999999999999,
+          "covered_internal_nodes": [
+            11,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c2",
+          "cut_leaves": [
+            1,
+            10,
+            15
+          ],
+          "input_permutation": [
+            0,
+            1,
+            2
+          ],
+          "input_phases": [
+            1,
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m74",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 11,
+          "cell_name": "AO21x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              10,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "cost": 0.7899999999999999,
+          "covered_internal_nodes": [
+            11,
+            16
+          ],
+          "cut_id": "g041_c05:n16:c2",
+          "cut_leaves": [
+            1,
+            10,
+            15
+          ],
+          "input_permutation": [
+            1,
+            0,
+            2
+          ],
+          "input_phases": [
+            1,
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m75",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 11,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              11,
+              0
+            ],
+            [
+              15,
+              0
+            ]
+          ],
+          "cost": 0.87,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m64",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 11,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              15,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "cost": 0.87,
+          "covered_internal_nodes": [
+            16
+          ],
+          "cut_id": "g041_c05:n16:c0",
+          "cut_leaves": [
+            11,
+            15
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m65",
+          "output_phase": 1,
+          "root": 16,
+          "truth_verified": true
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 10,
+        "cell_name": "AO21x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "cost": 0.7499999999999999,
+        "covered_internal_nodes": [
+          15,
+          16
+        ],
+        "cut_id": "g041_c05:n16:c1",
+        "cut_leaves": [
+          1,
+          11,
+          14
+        ],
+        "input_permutation": [
+          0,
+          2,
+          1
+        ],
+        "input_phases": [
+          0,
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m70",
+        "output_phase": 1,
+        "root": 16,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 10,
+        "cell_name": "AO21x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            14,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "cost": 0.7499999999999999,
+        "covered_internal_nodes": [
+          15,
+          16
+        ],
+        "cut_id": "g041_c05:n16:c1",
+        "cut_leaves": [
+          1,
+          11,
+          14
+        ],
+        "input_permutation": [
+          2,
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m71",
+        "output_phase": 1,
+        "root": 16,
+        "truth_verified": true
+      }
+    },
+    "9:0": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m0",
+          "output_phase": 0,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "AND2x2_ASAP7_75t_R",
+          "child_states": [
+            [
+              4,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m1",
+          "output_phase": 0,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m2",
+          "output_phase": 0,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NOR2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m3",
+          "output_phase": 0,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.12,
+            "cell_count": 2,
+            "cell_name": "OR2x4_ASAP7_75t_R",
+            "child_states": [
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "cost": 0.16,
+            "covered_internal_nodes": [
+              9
+            ],
+            "cut_id": "g041_c05:n9:c0",
+            "cut_leaves": [
+              3,
+              4
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              0,
+              1
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m4",
+            "output_phase": 1,
+            "root": 9,
+            "truth_verified": true
+          },
+          "cell_count": 3,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.2,
+          "covered_internal_nodes": [
+            9
+          ],
+          "kind": "inv",
+          "phase": 0,
+          "source_phase": 1
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          9
+        ],
+        "cut_id": "g041_c05:n9:c0",
+        "cut_leaves": [
+          3,
+          4
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m0",
+        "output_phase": 0,
+        "root": 9,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          9
+        ],
+        "cut_id": "g041_c05:n9:c0",
+        "cut_leaves": [
+          3,
+          4
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m1",
+        "output_phase": 0,
+        "root": 9,
+        "truth_verified": true
+      }
+    },
+    "9:1": {
+      "all": [
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m6",
+          "output_phase": 1,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.09,
+          "cell_count": 2,
+          "cell_name": "NAND2x1_ASAP7_75t_R",
+          "child_states": [
+            [
+              4,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "cost": 0.13,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m7",
+          "output_phase": 1,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 2,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "cost": 0.16,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            0,
+            1
+          ],
+          "input_phases": [
+            0,
+            1
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m4",
+          "output_phase": 1,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "cell_area": 0.12,
+          "cell_count": 2,
+          "cell_name": "OR2x4_ASAP7_75t_R",
+          "child_states": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "cost": 0.16,
+          "covered_internal_nodes": [
+            9
+          ],
+          "cut_id": "g041_c05:n9:c0",
+          "cut_leaves": [
+            3,
+            4
+          ],
+          "input_permutation": [
+            1,
+            0
+          ],
+          "input_phases": [
+            1,
+            0
+          ],
+          "kind": "match",
+          "match_id": "g041_c05:m5",
+          "output_phase": 1,
+          "root": 9,
+          "truth_verified": true
+        },
+        {
+          "base": {
+            "cell_area": 0.09,
+            "cell_count": 2,
+            "cell_name": "AND2x2_ASAP7_75t_R",
+            "child_states": [
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "cost": 0.13,
+            "covered_internal_nodes": [
+              9
+            ],
+            "cut_id": "g041_c05:n9:c0",
+            "cut_leaves": [
+              3,
+              4
+            ],
+            "input_permutation": [
+              0,
+              1
+            ],
+            "input_phases": [
+              1,
+              0
+            ],
+            "kind": "match",
+            "match_id": "g041_c05:m0",
+            "output_phase": 0,
+            "root": 9,
+            "truth_verified": true
+          },
+          "cell_count": 3,
+          "cell_name": "INVx1_ASAP7_75t_R",
+          "cost": 0.17,
+          "covered_internal_nodes": [
+            9
+          ],
+          "kind": "inv",
+          "phase": 1,
+          "source_phase": 0
+        }
+      ],
+      "best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          9
+        ],
+        "cut_id": "g041_c05:n9:c0",
+        "cut_leaves": [
+          3,
+          4
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m6",
+        "output_phase": 1,
+        "root": 9,
+        "truth_verified": true
+      },
+      "second_best": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "NAND2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            4,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          9
+        ],
+        "cut_id": "g041_c05:n9:c0",
+        "cut_leaves": [
+          3,
+          4
+        ],
+        "input_permutation": [
+          1,
+          0
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m7",
+        "output_phase": 1,
+        "root": 9,
+        "truth_verified": true
+      }
+    }
+  },
+  "excluded_cell_substrings": [],
+  "expanded_selections": [
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 10,
+        "cell_name": "AO21x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "cost": 0.7499999999999999,
+        "covered_internal_nodes": [
+          15,
+          16
+        ],
+        "cut_id": "g041_c05:n16:c1",
+        "cut_leaves": [
+          1,
+          11,
+          14
+        ],
+        "input_permutation": [
+          0,
+          2,
+          1
+        ],
+        "input_phases": [
+          0,
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m70",
+        "output_phase": 1,
+        "root": 16,
+        "truth_verified": true
+      },
+      "state": [
+        16,
+        1
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 5,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ]
+        ],
+        "cost": 0.35,
+        "covered_internal_nodes": [
+          14
+        ],
+        "cut_id": "g041_c05:n14:c0",
+        "cut_leaves": [
+          12,
+          13
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m44",
+        "output_phase": 0,
+        "root": 14,
+        "truth_verified": true
+      },
+      "state": [
+        14,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          12
+        ],
+        "cut_id": "g041_c05:n12:c0",
+        "cut_leaves": [
+          5,
+          6
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m28",
+        "output_phase": 0,
+        "root": 12,
+        "truth_verified": true
+      },
+      "state": [
+        12,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_count": 1,
+        "cell_name": "INVx1_ASAP7_75t_R",
+        "cost": 0.04,
+        "kind": "inv",
+        "phase": 1,
+        "source_phase": 0
+      },
+      "state": [
+        6,
+        1
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          13
+        ],
+        "cut_id": "g041_c05:n13:c0",
+        "cut_leaves": [
+          7,
+          8
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m36",
+        "output_phase": 0,
+        "root": 13,
+        "truth_verified": true
+      },
+      "state": [
+        13,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_count": 1,
+        "cell_name": "INVx1_ASAP7_75t_R",
+        "cost": 0.04,
+        "kind": "inv",
+        "phase": 1,
+        "source_phase": 0
+      },
+      "state": [
+        7,
+        1
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 4,
+        "cell_name": "NOR2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "cost": 0.31,
+        "covered_internal_nodes": [
+          11
+        ],
+        "cut_id": "g041_c05:n11:c0",
+        "cut_leaves": [
+          1,
+          10
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m18",
+        "output_phase": 0,
+        "root": 11,
+        "truth_verified": true
+      },
+      "state": [
+        11,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            2,
+            0
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10
+        ],
+        "cut_id": "g041_c05:n10:c0",
+        "cut_leaves": [
+          2,
+          9
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m8",
+        "output_phase": 0,
+        "root": 10,
+        "truth_verified": true
+      },
+      "state": [
+        10,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          9
+        ],
+        "cut_id": "g041_c05:n9:c0",
+        "cut_leaves": [
+          3,
+          4
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m0",
+        "output_phase": 0,
+        "root": 9,
+        "truth_verified": true
+      },
+      "state": [
+        9,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_count": 1,
+        "cell_name": "INVx1_ASAP7_75t_R",
+        "cost": 0.04,
+        "kind": "inv",
+        "phase": 1,
+        "source_phase": 0
+      },
+      "state": [
+        3,
+        1
+      ]
+    }
+  ],
+  "has_repeated_counting": false,
+  "m1_eligible": true,
+  "repeated_states": [
+    {
+      "is_internal": false,
+      "state": [
+        1,
+        0
+      ],
+      "visits": 2
+    }
+  ],
+  "root_state": [
+    16,
+    1
+  ],
+  "sharing_policy": "reject",
+  "tie_break": "cost,cell_count,-covered_nodes,cell_name,cut_id,match_id",
+  "tree_expanded_area": 0.7499999999999999,
+  "tree_like": true,
+  "unique_selected_cell_area": 0.75,
+  "unique_selections": [
+    {
+      "selection": {
+        "cell_count": 1,
+        "cell_name": "INVx1_ASAP7_75t_R",
+        "cost": 0.04,
+        "kind": "inv",
+        "phase": 1,
+        "source_phase": 0
+      },
+      "state": [
+        3,
+        1
+      ]
+    },
+    {
+      "selection": {
+        "cell_count": 1,
+        "cell_name": "INVx1_ASAP7_75t_R",
+        "cost": 0.04,
+        "kind": "inv",
+        "phase": 1,
+        "source_phase": 0
+      },
+      "state": [
+        6,
+        1
+      ]
+    },
+    {
+      "selection": {
+        "cell_count": 1,
+        "cell_name": "INVx1_ASAP7_75t_R",
+        "cost": 0.04,
+        "kind": "inv",
+        "phase": 1,
+        "source_phase": 0
+      },
+      "state": [
+        7,
+        1
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          9
+        ],
+        "cut_id": "g041_c05:n9:c0",
+        "cut_leaves": [
+          3,
+          4
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m0",
+        "output_phase": 0,
+        "root": 9,
+        "truth_verified": true
+      },
+      "state": [
+        9,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 3,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            2,
+            0
+          ],
+          [
+            9,
+            0
+          ]
+        ],
+        "cost": 0.22,
+        "covered_internal_nodes": [
+          10
+        ],
+        "cut_id": "g041_c05:n10:c0",
+        "cut_leaves": [
+          2,
+          9
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m8",
+        "output_phase": 0,
+        "root": 10,
+        "truth_verified": true
+      },
+      "state": [
+        10,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 4,
+        "cell_name": "NOR2x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            10,
+            0
+          ]
+        ],
+        "cost": 0.31,
+        "covered_internal_nodes": [
+          11
+        ],
+        "cut_id": "g041_c05:n11:c0",
+        "cut_leaves": [
+          1,
+          10
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m18",
+        "output_phase": 0,
+        "root": 11,
+        "truth_verified": true
+      },
+      "state": [
+        11,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          12
+        ],
+        "cut_id": "g041_c05:n12:c0",
+        "cut_leaves": [
+          5,
+          6
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          1
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m28",
+        "output_phase": 0,
+        "root": 12,
+        "truth_verified": true
+      },
+      "state": [
+        12,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 2,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "cost": 0.13,
+        "covered_internal_nodes": [
+          13
+        ],
+        "cut_id": "g041_c05:n13:c0",
+        "cut_leaves": [
+          7,
+          8
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          1,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m36",
+        "output_phase": 0,
+        "root": 13,
+        "truth_verified": true
+      },
+      "state": [
+        13,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 5,
+        "cell_name": "AND2x2_ASAP7_75t_R",
+        "child_states": [
+          [
+            12,
+            0
+          ],
+          [
+            13,
+            0
+          ]
+        ],
+        "cost": 0.35,
+        "covered_internal_nodes": [
+          14
+        ],
+        "cut_id": "g041_c05:n14:c0",
+        "cut_leaves": [
+          12,
+          13
+        ],
+        "input_permutation": [
+          0,
+          1
+        ],
+        "input_phases": [
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m44",
+        "output_phase": 0,
+        "root": 14,
+        "truth_verified": true
+      },
+      "state": [
+        14,
+        0
+      ]
+    },
+    {
+      "selection": {
+        "cell_area": 0.09,
+        "cell_count": 10,
+        "cell_name": "AO21x1_ASAP7_75t_R",
+        "child_states": [
+          [
+            1,
+            0
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "cost": 0.7499999999999999,
+        "covered_internal_nodes": [
+          15,
+          16
+        ],
+        "cut_id": "g041_c05:n16:c1",
+        "cut_leaves": [
+          1,
+          11,
+          14
+        ],
+        "input_permutation": [
+          0,
+          2,
+          1
+        ],
+        "input_phases": [
+          0,
+          0,
+          0
+        ],
+        "kind": "match",
+        "match_id": "g041_c05:m70",
+        "output_phase": 1,
+        "root": 16,
+        "truth_verified": true
+      },
+      "state": [
+        16,
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+module g030_c01_m0 ( pi0, pi1, pi2, pi3, y );
+  input pi0, pi1, pi2, pi3;
+  output y;
+  wire w_7_1;
+  wire w_5_0;
+  assign w_5_0 = ~(pi2|pi3);
+  assign w_7_1 = ((pi1&w_5_0)|pi0);
+  assign y = w_7_1;
+endmodule

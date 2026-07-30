@@ -84,7 +84,11 @@ int main(int argc, char** argv) {
   if(!std::filesystem::exists(input)){std::cerr<<"input AIGER does not exist\n";return 3;}
 
   aig_network aig;
-  if(lorina::read_aiger(input.string(),aiger_reader(aig))!=lorina::return_code::success){std::cerr<<"failed to read AIGER\n";return 3;}
+  std::ifstream probe(input, std::ios::binary); char magic[3]{}; probe.read(magic, 3);
+  auto read_result = std::string(magic, 3) == "aag"
+    ? lorina::read_ascii_aiger(input.string(), aiger_reader(aig))
+    : lorina::read_aiger(input.string(), aiger_reader(aig));
+  if(read_result!=lorina::return_code::success){std::cerr<<"failed to read AIGER\n";return 3;}
   if(aig.num_pos()!=1){std::cerr<<"tree-only mode requires exactly one PO\n";return 3;}
   write_aiger(aig, (out / "aiger" / (name + ".aig")).string());
   write_dot(aig, (out / "topology" / (name + ".dot")).string());

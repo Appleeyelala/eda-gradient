@@ -1,0 +1,2 @@
+sh: warning: setlocale: LC_ALL: cannot change locale (C.UTF-8)
+m0_mapper: /data/wushangge/eda-gradient-repro/repos/mockturtle/include/mockturtle/algorithms/emap.hpp:1664: bool mockturtle::detail::emap_impl<Ntk, CutSize, NInputs, Configuration>::compute_mapping() [with bool DO_AREA = true; Ntk = mockturtle::aig_network; unsigned int CutSize = 3; unsigned int NInputs = 3; mockturtle::classification_type Configuration = mockturtle::classification_type::np_configurations]: Assertion `node_match[index].arrival[0] < node_match[index].required[0] + epsilon' failed.

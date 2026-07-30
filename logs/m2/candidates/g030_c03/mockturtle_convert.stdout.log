@@ -1,0 +1,1 @@
+======== ABC command line "read_library /data/wushangge/eda-gradient-m2/configs/m0_asap7_subset.genlib; read_verilog -m /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g030_c03/netlists/g030_c03_mockturtle.v; write_blif /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g030_c03/netlists/g030_c03_mockturtle.blif"

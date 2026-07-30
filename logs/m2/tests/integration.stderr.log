@@ -1,0 +1,24 @@
+test_actual_topologies_unique_and_tree_like (test_integration.M2IntegrationTests.test_actual_topologies_unique_and_tree_like) ... ok
+test_all_candidates_succeeded_and_have_complete_results (test_integration.M2IntegrationTests.test_all_candidates_succeeded_and_have_complete_results) ... ok
+test_all_cec_results_passed (test_integration.M2IntegrationTests.test_all_cec_results_passed) ... ok
+test_analysis_is_complete (test_integration.M2IntegrationTests.test_analysis_is_complete) ... ok
+test_candidate_scale (test_integration.M2IntegrationTests.test_candidate_scale) ... ok
+test_configuration_is_identical (test_integration.M2IntegrationTests.test_configuration_is_identical) ... ok
+test_consecutive_full_runs_are_deterministic (test_integration.M2IntegrationTests.test_consecutive_full_runs_are_deterministic) ... ok
+test_m1_validation_recovered_all_runs (test_integration.M2IntegrationTests.test_m1_validation_recovered_all_runs) ... ok
+test_negative_cec_was_rejected (test_integration.M2IntegrationTests.test_negative_cec_was_rejected) ... ok
+test_all_rewrite_recipes_are_equivalent (test_unit.M2UnitTests.test_all_rewrite_recipes_are_equivalent) ... ok
+test_average_rank_ties_and_spearman (test_unit.M2UnitTests.test_average_rank_ties_and_spearman) ... ok
+test_generated_topologies_are_unique_and_tree_like (test_unit.M2UnitTests.test_generated_topologies_are_unique_and_tree_like) ... ok
+test_group_area_statistics_and_node_error (test_unit.M2UnitTests.test_group_area_statistics_and_node_error) ... ok
+test_group_functions_are_unique (test_unit.M2UnitTests.test_group_functions_are_unique) ... ok
+test_m1_selection_uses_best_and_worst (test_unit.M2UnitTests.test_m1_selection_uses_best_and_worst) ... ok
+test_repeated_primary_input_is_tree_like (test_unit.M2UnitTests.test_repeated_primary_input_is_tree_like) ... ok
+test_result_schema_contains_required_fields (test_unit.M2UnitTests.test_result_schema_contains_required_fields) ... ok
+test_signature_ignores_node_ids_and_and_order (test_unit.M2UnitTests.test_signature_ignores_node_ids_and_and_order) ... ok
+test_tree_filter_rejects_internal_sharing (test_unit.M2UnitTests.test_tree_filter_rejects_internal_sharing) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.188s
+
+OK

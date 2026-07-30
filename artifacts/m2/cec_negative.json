@@ -1,0 +1,7 @@
+{
+  "status": "inequivalent",
+  "equivalent": false,
+  "abc_exit_code": 0,
+  "matched_success_pattern": null,
+  "matched_failure_pattern": "are NOT EQUIVALENT"
+}

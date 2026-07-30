@@ -1,0 +1,8 @@
+======== ABC command line "read_library /data/wushangge/eda-gradient-m2/configs/m0_asap7_subset.genlib; read /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g023_c00/aiger/g023_c00.aig; print_stats; strash; map -a; print_stats; print_gates; write_verilog /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g023_c00/abc/fixed.v; write_blif /data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g023_c00/abc/fixed.blif"
+[1;37m/data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g023_c00/aiger/g023_c00:[0m i/o =    7/    1  lat =    0  and =      6  lev =  6
+[1;37m/data/wushangge/eda-gradient-m2/artifacts/m2/mapping/g023_c00/aiger/g023_c00:[0m i/o =    7/    1  lat =    0  nd =     7  edge =     13  area = 0.53  delay =113.27  lev = 5
+AO21x1_ASAP7_75t_R    Fanin =  3   Instance =        1   Area =       0.09    16.98 %          0         0   (A1*A2)+B
+INVx1_ASAP7_75t_R     Fanin =  1   Instance =        2   Area =       0.08    15.09 %          0         0   !A
+NAND2x1_ASAP7_75t_R   Fanin =  2   Instance =        2   Area =       0.18    33.96 %          0         0   !A+!B
+NOR2x1_ASAP7_75t_R    Fanin =  2   Instance =        2   Area =       0.18    33.96 %          0         0   !A*!B
+TOTAL                              Instance =        7   Area =       0.53   100.00 %   AbsDiff = 0
