@@ -1,0 +1,160 @@
+{
+  "circuit": "case6_shared",
+  "pis": 6,
+  "pos": 1,
+  "aig_nodes": 6,
+  "nodes": [
+    {
+      "id": 0,
+      "is_pi": false,
+      "is_constant": true,
+      "fanout": 0,
+      "fanins": []
+    },
+    {
+      "id": 1,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 2,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 3,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 4,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 5,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 6,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 7,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 2,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": false
+        },
+        {
+          "node": 2,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 3,
+          "complemented": false
+        },
+        {
+          "node": 7,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 4,
+          "complemented": false
+        },
+        {
+          "node": 7,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 5,
+          "complemented": false
+        },
+        {
+          "node": 8,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 6,
+          "complemented": false
+        },
+        {
+          "node": 9,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 10,
+          "complemented": true
+        },
+        {
+          "node": 11,
+          "complemented": true
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "node": 12,
+      "complemented": true
+    }
+  ],
+  "truth_table_hex": "8880880080800000"
+}

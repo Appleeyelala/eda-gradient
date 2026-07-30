@@ -1,0 +1,74 @@
+{
+  "circuit": "case1_and2",
+  "cut_size": 3,
+  "cut_limit": 16,
+  "total_cuts": 1,
+  "cuts": [
+    {
+      "cut_id": "case1_and2:n0:c0",
+      "root": 0,
+      "ordered_leaves": [],
+      "num_leaves": 0,
+      "truth_table_hex": "0",
+      "internal_nodes": [],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "case1_and2:n1:c0",
+      "root": 1,
+      "ordered_leaves": [
+        1
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "case1_and2:n2:c0",
+      "root": 2,
+      "ordered_leaves": [
+        2
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": true
+    },
+    {
+      "cut_id": "case1_and2:n3:c0",
+      "root": 3,
+      "ordered_leaves": [
+        1,
+        2
+      ],
+      "num_leaves": 2,
+      "truth_table_hex": "8",
+      "internal_nodes": [
+        3
+      ],
+      "trivial": false,
+      "pruned": false,
+      "root_is_pi": false
+    },
+    {
+      "cut_id": "case1_and2:n3:c1",
+      "root": 3,
+      "ordered_leaves": [
+        3
+      ],
+      "num_leaves": 1,
+      "truth_table_hex": "2",
+      "internal_nodes": [],
+      "trivial": true,
+      "pruned": false,
+      "root_is_pi": false
+    }
+  ]
+}

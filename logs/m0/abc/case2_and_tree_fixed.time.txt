@@ -1,0 +1,23 @@
+	Command being timed: "/data/wushangge/eda-gradient-repro/artifacts/abc/build-src/abc -c read_library /data/wushangge/eda-gradient-repro/configs/m0_asap7_subset.genlib; read /data/wushangge/eda-gradient-repro/artifacts/m0/aiger/case2_and_tree.aig; strash; print_stats;  map -a; print_stats; print_gates; write_verilog /data/wushangge/eda-gradient-repro/artifacts/m0/abc/case2_and_tree_fixed.v; write_blif /data/wushangge/eda-gradient-repro/artifacts/m0/abc/case2_and_tree_fixed.blif"
+	User time (seconds): 0.03
+	System time (seconds): 0.00
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2393
+	Voluntary context switches: 1
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

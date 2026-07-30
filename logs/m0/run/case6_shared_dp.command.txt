@@ -1,0 +1,1 @@
+python3 /data/wushangge/eda-gradient-repro/scripts/m0_hard_dp.py case6_shared /data/wushangge/eda-gradient-repro/artifacts/m0/topology/case6_shared.json /data/wushangge/eda-gradient-repro/artifacts/m0/matches/case6_shared.json /data/wushangge/eda-gradient-repro/artifacts/m0/coverings/case6_shared.json /data/wushangge/eda-gradient-repro/artifacts/m0/netlists/case6_shared_our.v 

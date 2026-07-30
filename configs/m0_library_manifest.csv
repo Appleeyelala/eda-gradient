@@ -1,0 +1,11 @@
+cell_name,function,num_inputs,area,source_library,notes
+_const0_,CONST0,0,0.00,mockturtle/asap7.genlib,M0 test subset
+_const1_,CONST1,0,0.00,mockturtle/asap7.genlib,M0 test subset
+BUFx2_ASAP7_75t_R,A,1,0.07,mockturtle/asap7.genlib,not forced at PO
+INVx1_ASAP7_75t_R,!A,1,0.04,mockturtle/asap7.genlib,explicit phase transition
+AND2x2_ASAP7_75t_R,A*B,2,0.09,mockturtle/asap7.genlib,positive output
+OR2x4_ASAP7_75t_R,A+B,2,0.12,mockturtle/asap7.genlib,positive output
+NAND2x1_ASAP7_75t_R,!(A*B),2,0.09,mockturtle/asap7.genlib,inverting output
+NOR2x1_ASAP7_75t_R,!(A+B),2,0.09,mockturtle/asap7.genlib,inverting output
+AO21x1_ASAP7_75t_R,(A1*A2)+B,3,0.09,mockturtle/asap7.genlib,compound cell
+OA21x2_ASAP7_75t_R,(A1+A2)*B,3,0.10,mockturtle/asap7.genlib,compound cell

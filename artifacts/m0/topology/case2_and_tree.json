@@ -1,0 +1,75 @@
+{
+  "circuit": "case2_and_tree",
+  "pis": 3,
+  "pos": 1,
+  "aig_nodes": 2,
+  "nodes": [
+    {
+      "id": 0,
+      "is_pi": false,
+      "is_constant": true,
+      "fanout": 0,
+      "fanins": []
+    },
+    {
+      "id": 1,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 2,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 3,
+      "is_pi": true,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": []
+    },
+    {
+      "id": 4,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 1,
+          "complemented": false
+        },
+        {
+          "node": 2,
+          "complemented": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "is_pi": false,
+      "is_constant": false,
+      "fanout": 1,
+      "fanins": [
+        {
+          "node": 3,
+          "complemented": false
+        },
+        {
+          "node": 4,
+          "complemented": false
+        }
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "node": 5,
+      "complemented": false
+    }
+  ],
+  "truth_table_hex": "80"
+}

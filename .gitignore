@@ -1,0 +1,26 @@
+# Local tool checkouts, environments, builds, and caches
+/repos/
+/envs/
+/build/
+/cache/
+/tools/
+/tmp/
+/abc.history
+
+# Non-M0 artifacts and logs from environment setup
+/artifacts/*
+!/artifacts/m0/
+!/artifacts/m0/**
+/logs/*
+!/logs/m0/
+!/logs/m0/**
+
+# Earlier reproduction-phase reports are intentionally outside this M0 repo
+/reports/*
+!/reports/m0_*.md
+
+# Python and editor noise
+__pycache__/
+*.py[cod]
+*.swp
+.DS_Store

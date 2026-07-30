@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/build/m0/m0_mapper case2_and_tree /data/wushangge/eda-gradient-repro/circuits/m0/case2_and_tree.v /data/wushangge/eda-gradient-repro/configs/m0_asap7_subset.genlib /data/wushangge/eda-gradient-repro/artifacts/m0 /data/wushangge/eda-gradient-repro/artifacts/m0/netlists/case2_and_tree_mockturtle.v 

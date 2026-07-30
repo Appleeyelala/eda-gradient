@@ -1,0 +1,9 @@
+{
+  "circuit": "case3_and_or",
+  "area": 0.09,
+  "stats_area": 0.09000000357627869,
+  "cells": {
+    "AO21x1_ASAP7_75t_R": 1
+  },
+  "mapping_error": false
+}

@@ -1,0 +1,6 @@
+# Benchmark "top" written by ABC on Thu Jul 30 12:18:56 2026
+.model top
+.inputs x0 x1
+.outputs y0
+.gate AND2x2_ASAP7_75t_R  A=x0 B=x1 Y=y0
+.end

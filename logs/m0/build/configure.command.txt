@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/tools/bin/micromamba run -p /data/wushangge/eda-gradient-repro/envs/mockturtle-build cmake -S /data/wushangge/eda-gradient-repro/src/m0 -B /data/wushangge/eda-gradient-repro/build/m0 -G Ninja -DMOCKTURTLE_ROOT=/data/wushangge/eda-gradient-repro/repos/mockturtle 

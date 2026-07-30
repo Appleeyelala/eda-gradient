@@ -1,0 +1,13 @@
+schema_version: 1
+cut_size: 3
+cut_limit: 16
+minimize_truth_table: false
+include_trivial: true
+include_pi_cuts: true
+input_permutation: true
+input_negation: true
+output_negation: true
+epsilon: 1.0e-9
+seed: 0
+library: configs/m0_asap7_subset.genlib
+cases: [case1_and2, case2_and_tree, case3_and_or, case4_distributive_a, case5_distributive_b, case6_shared]
