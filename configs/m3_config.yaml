@@ -1,0 +1,18 @@
+schema_version: 1
+base_commit: 6f9a5a865bf02ba0b51d4aedb65129a1aa4c5052
+m2_config: configs/m2_config.yaml
+m1_config: configs/m1_config.yaml
+m1_cost_seed: 0
+groups: 50
+candidates_per_group: 6
+selector_seeds: [0, 1, 2, 3, 4]
+steps: 1000
+learning_rate: 0.05
+initial_temperature: 1.0
+final_temperature: 0.05
+log_interval: 10
+finite_difference_epsilon: 1.0e-6
+finite_difference_relative_tolerance: 1.0e-5
+random_seed: 0
+abc_fixed_script: "strash; map -a"
+minimum_recovery_rate: 0.5

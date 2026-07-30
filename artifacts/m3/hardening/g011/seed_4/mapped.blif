@@ -1,0 +1,11 @@
+# Benchmark "g011_c01_m1" written by ABC on Thu Jul 30 18:03:58 2026
+.model g011_c01_m1
+.inputs pi0 pi1 pi2 pi3 pi4
+.outputs y
+.gate INVx1_ASAP7_75t_R   A=pi0 Y=new_n7
+.gate INVx1_ASAP7_75t_R   A=pi1 Y=new_n8
+.gate INVx1_ASAP7_75t_R   A=pi4 Y=new_n9
+.gate NAND2x1_ASAP7_75t_R A=pi3 B=new_n9 Y=new_n10
+.gate OR2x4_ASAP7_75t_R   A=pi2 B=new_n10 Y=new_n11
+.gate OA21x2_ASAP7_75t_R  A1=new_n11 A2=new_n8 B=new_n7 Y=y
+.end

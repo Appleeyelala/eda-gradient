@@ -1,0 +1,2 @@
+{"cec": 250, "runs": 250}
+{"all_seed_choices_stable": true, "average_relative_area_gap": 0.006639099367928307, "candidates": 300, "cec_rate": 1.0, "groups": 50, "m1_soft_greedy_recovery_rate": 1.0, "m3_oracle_recovery_rate": 0.76, "median_relative_area_gap": 0.0, "node_count_recovery_rate": 0.46, "random_average_area": 0.5204, "runs": 250, "seeds": 5, "worst_relative_area_gap": 0.22033898305084748}

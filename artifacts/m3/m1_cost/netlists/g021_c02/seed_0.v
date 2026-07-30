@@ -1,0 +1,11 @@
+module g021_c02_m1 ( pi0, pi1, pi2, pi3, pi4, y );
+  input pi0, pi1, pi2, pi3, pi4;
+  output y;
+  wire w_8_1;
+  assign w_8_1 = ((pi1 | pi2) & pi0);
+  wire w_10_1;
+  assign w_10_1 = ((pi0 & pi3) | w_8_1);
+  wire w_12_0;
+  assign w_12_0 = ~(((pi0 & pi4) | w_10_1));
+  assign y = w_12_0;
+endmodule
