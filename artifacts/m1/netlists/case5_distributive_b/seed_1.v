@@ -1,0 +1,7 @@
+module case5_distributive_b_m1 ( pi0, pi1, pi2, y );
+  input pi0, pi1, pi2;
+  output y;
+  wire w_5_0;
+  assign w_5_0 = ((pi1 | pi2) & pi0);
+  assign y = w_5_0;
+endmodule

@@ -1,8 +1,10 @@
-# EDA Gradient Research: M0 Hard Technology Mapping
+# EDA Gradient Research: M0 Hard Mapping and M1 Soft Mapping DP
 
 This repository contains the reproducible M0 baseline for fixed-topology,
-hard/discrete standard-cell technology mapping. It does not contain SmoothE,
-soft selection, gradients, learned QoR models, e-graphs, or M1 work.
+hard/discrete standard-cell technology mapping and M1's differentiable Softmax
+mapping DP for fixed, single-output, tree-like AIGs. It does not contain
+SmoothE, e-graphs, topology selection, shared-DAG differentiable mapping, or
+learned QoR models.
 
 The implementation enumerates 3-feasible cuts with mockturtle, verifies
 phase-aware standard-cell matches by truth table, computes a tree-style minimum
@@ -31,3 +33,6 @@ The verified results and limitations are documented in
 fixture copied from the mockturtle checkout; its values are not presented as
 production process PPA.
 
+M1 adds a CPU/float64 differentiable Softmax mapping DP for Cases 1-5. Run
+`scripts/submit_m1_slurm.sh`; results are under `artifacts/m1` and documented
+in `reports/m1_summary.md`. Shared DAGs, including Case 6, are rejected.

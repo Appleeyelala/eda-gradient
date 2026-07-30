@@ -1,0 +1,1 @@
+/data/wushangge/eda-gradient-repro/artifacts/abc/build-src/abc -c cec\ -n\ /data/wushangge/eda-gradient-m1/circuits/m0/case1_and2.v\ /data/wushangge/eda-gradient-m1/artifacts/m1/netlists/case1_and2/seed_3.v 
