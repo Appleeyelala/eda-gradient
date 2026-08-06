@@ -1,0 +1,20 @@
+[
+  {
+    "group_id": "g001",
+    "topology_a": "g001_c00",
+    "topology_b": "g001_c01",
+    "proxy_a": 0.31,
+    "proxy_b": 0.35,
+    "abc_a": 0.36,
+    "abc_b": 0.35
+  },
+  {
+    "group_id": "g001",
+    "topology_a": "g001_c00",
+    "topology_b": "g001_c04",
+    "proxy_a": 0.31,
+    "proxy_b": 0.3499999999999999,
+    "abc_a": 0.36,
+    "abc_b": 0.32
+  }
+]
