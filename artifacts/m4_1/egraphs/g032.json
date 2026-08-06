@@ -1,0 +1,93 @@
+{
+  "acyclic": true,
+  "baseline_extraction": "0,0",
+  "eclasses": [
+    {
+      "eclass_id": "g032:root",
+      "enodes": [
+        "g032:root_en"
+      ],
+      "parents": [],
+      "root": true,
+      "topological_order": 2
+    },
+    {
+      "eclass_id": "g032:a",
+      "enodes": [
+        "g032:a0",
+        "g032:a1"
+      ],
+      "parents": [
+        "g032:root"
+      ],
+      "root": false,
+      "topological_order": 0
+    },
+    {
+      "eclass_id": "g032:b",
+      "enodes": [
+        "g032:b0",
+        "g032:b1"
+      ],
+      "parents": [
+        "g032:root"
+      ],
+      "root": false,
+      "topological_order": 1
+    }
+  ],
+  "egraph_id": "g032",
+  "enodes": [
+    {
+      "children": [
+        "g032:a",
+        "g032:b"
+      ],
+      "eclass_id": "g032:root",
+      "enode_id": "g032:root_en",
+      "op": "AND",
+      "provenance": "factorized-product-root"
+    },
+    {
+      "children": [],
+      "eclass_id": "g032:a",
+      "enode_id": "g032:a0",
+      "op": "AND",
+      "provenance": "strict-equivalent-decision-alias"
+    },
+    {
+      "children": [],
+      "eclass_id": "g032:a",
+      "enode_id": "g032:a1",
+      "op": "OR",
+      "provenance": "strict-equivalent-decision-alias"
+    },
+    {
+      "children": [],
+      "eclass_id": "g032:b",
+      "enode_id": "g032:b0",
+      "op": "AND",
+      "provenance": "strict-equivalent-decision-alias"
+    },
+    {
+      "children": [],
+      "eclass_id": "g032:b",
+      "enode_id": "g032:b1",
+      "op": "OR",
+      "provenance": "strict-equivalent-decision-alias"
+    }
+  ],
+  "extraction_table": {
+    "0,0": "g032_c00",
+    "0,1": "g032_c01",
+    "1,0": "g032_c02",
+    "1,1": "g032_c03"
+  },
+  "root_eclass": "g032:root",
+  "schema_version": 1,
+  "topological_order": [
+    "g032:a",
+    "g032:b",
+    "g032:root"
+  ]
+}
