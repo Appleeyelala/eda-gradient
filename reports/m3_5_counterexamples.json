@@ -1,0 +1,24 @@
+[
+  {
+    "group_id": "g019",
+    "spearman": 0.8116794499134278,
+    "kendall": 0.7142857142857143,
+    "selected_topology": "g019_c04",
+    "abc_oracle": "g019_c05",
+    "exact": false,
+    "tie_aware": false,
+    "regret": 0.030000000000000027,
+    "relative_regret": 0.04761904761904766
+  },
+  {
+    "group_id": "g027",
+    "spearman": 0.9276336570439175,
+    "kendall": 0.8571428571428571,
+    "selected_topology": "g027_c04",
+    "abc_oracle": "g027_c01",
+    "exact": false,
+    "tie_aware": false,
+    "regret": 0.020000000000000018,
+    "relative_regret": 0.0454545454545455
+  }
+]
