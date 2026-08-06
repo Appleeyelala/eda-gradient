@@ -1,0 +1,1 @@
+{"area_conflicts": {"m0_vs_abc": 93, "m0_vs_m1": 61, "m0_vs_mockturtle": 102}, "candidates": 300, "failed_groups": 10, "groups": 50, "mean_kendall": 0.8827738927738927, "mean_spearman": 0.8687363214882992, "minimum_counterexample_group": "g001", "minimum_counterexample_pair": ["g001_c00", "g001_c01"], "pairwise_inversions": 32}
