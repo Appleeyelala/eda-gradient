@@ -1,0 +1,6 @@
+metric,definition,library,inv_policy,observed_c00,observed_c01
+M0 hard DP,sum of selected cell areas plus recursively selected child-state costs; corrected phase-list ordering,M2 manifest,explicit INV area 0.04,0.31,0.35
+M1 soft area,probability-weighted action recursive costs from M1 action graph,M2 manifest,explicit INV area 0.04,0.31,0.35
+M1 hardened area,argmax M1 action trace before ABC remapping,M2 manifest,explicit INV area 0.04,0.31,0.35
+ABC fixed mapped area,ABC mapping of original AIG with fixed flow,M2 GENLIB,ABC mapped cells,0.36,0.35
+mockturtle area,mockturtle emap result in M2 artifact,M2 tech library,mapper-defined,0.31,0.35

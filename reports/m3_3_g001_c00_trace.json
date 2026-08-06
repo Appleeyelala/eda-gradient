@@ -1,0 +1,318 @@
+{
+  "areas": {
+    "m0": 0.31,
+    "m1_hardened": 0.31,
+    "m1_soft": 0.31
+  },
+  "input_aiger": "/data/wushangge/eda-gradient-m2/artifacts/m2/topologies/g001/g001_c00.aag",
+  "m0": [
+    {
+      "action_id": null,
+      "cell": "INVx1_ASAP7_75t_R",
+      "cell_area": 0.04,
+      "cell_type": "inv",
+      "child_actions": [],
+      "covered_internal_nodes": [
+        8,
+        9
+      ],
+      "cut_id": null,
+      "input_permutation": null,
+      "input_phases": null,
+      "inv_area": 0.04,
+      "inv_count": 1,
+      "leaves": [],
+      "local_cost": 0.04,
+      "method": "m0",
+      "node_id": 9,
+      "output_phase": 0,
+      "phase": 0,
+      "recursive_cost": 0.31,
+      "source": "m0_dp",
+      "topology_id": "g001_c00",
+      "truth_table": null
+    },
+    {
+      "action_id": "g001_c00:m34",
+      "cell": "AO21x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "cell_type": "match",
+      "child_actions": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "covered_internal_nodes": [
+        8,
+        9
+      ],
+      "cut_id": "g001_c00:n9:c1",
+      "input_permutation": [
+        1,
+        2,
+        0
+      ],
+      "input_phases": [
+        0,
+        0,
+        0
+      ],
+      "inv_area": 0.0,
+      "inv_count": 0,
+      "leaves": [
+        1,
+        5,
+        7
+      ],
+      "local_cost": 0.09,
+      "method": "m0",
+      "node_id": 9,
+      "output_phase": 1,
+      "phase": 1,
+      "recursive_cost": 0.27,
+      "source": "m0_dp",
+      "topology_id": "g001_c00",
+      "truth_table": "15"
+    },
+    {
+      "action_id": "g001_c00:m8",
+      "cell": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "cell_type": "match",
+      "child_actions": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "cut_id": "g001_c00:n7:c0",
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "inv_area": 0.0,
+      "inv_count": 0,
+      "leaves": [
+        4,
+        6
+      ],
+      "local_cost": 0.09,
+      "method": "m0",
+      "node_id": 7,
+      "output_phase": 0,
+      "phase": 0,
+      "recursive_cost": 0.18,
+      "source": "m0_dp",
+      "topology_id": "g001_c00",
+      "truth_table": "8"
+    },
+    {
+      "action_id": "g001_c00:m2",
+      "cell": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "cell_type": "match",
+      "child_actions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "covered_internal_nodes": [
+        6
+      ],
+      "cut_id": "g001_c00:n6:c0",
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "inv_area": 0.0,
+      "inv_count": 0,
+      "leaves": [
+        2,
+        3
+      ],
+      "local_cost": 0.09,
+      "method": "m0",
+      "node_id": 6,
+      "output_phase": 0,
+      "phase": 0,
+      "recursive_cost": 0.09,
+      "source": "m0_dp",
+      "topology_id": "g001_c00",
+      "truth_table": "1"
+    }
+  ],
+  "m1": [
+    {
+      "action_id": "n6p0:g001_c00:m2:direct",
+      "cell": "NOR2x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "cell_type": "match",
+      "child_actions": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "covered_internal_nodes": [
+        6
+      ],
+      "cut_id": "g001_c00:n6:c0",
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "inv_area": 0.0,
+      "inv_count": 0,
+      "leaves": [
+        2,
+        3
+      ],
+      "local_cost": 0.09,
+      "method": "m1",
+      "node_id": 6,
+      "output_phase": 0,
+      "phase": 0,
+      "recursive_cost": 0.09,
+      "source": "m1_hardened",
+      "topology_id": "g001_c00",
+      "truth_table": "1"
+    },
+    {
+      "action_id": "n7p0:g001_c00:m8:direct",
+      "cell": "AND2x2_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "cell_type": "match",
+      "child_actions": [
+        [
+          4,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "covered_internal_nodes": [
+        7
+      ],
+      "cut_id": "g001_c00:n7:c0",
+      "input_permutation": [
+        0,
+        1
+      ],
+      "input_phases": [
+        0,
+        0
+      ],
+      "inv_area": 0.0,
+      "inv_count": 0,
+      "leaves": [
+        4,
+        6
+      ],
+      "local_cost": 0.09,
+      "method": "m1",
+      "node_id": 7,
+      "output_phase": 0,
+      "phase": 0,
+      "recursive_cost": 0.18,
+      "source": "m1_hardened",
+      "topology_id": "g001_c00",
+      "truth_table": "8"
+    },
+    {
+      "action_id": "n9p0:g001_c00:m34:inv",
+      "cell": "AO21x1_ASAP7_75t_R",
+      "cell_area": 0.09,
+      "cell_type": "match_inv",
+      "child_actions": [
+        [
+          5,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "covered_internal_nodes": [
+        8,
+        9
+      ],
+      "cut_id": "g001_c00:n9:c1",
+      "input_permutation": [
+        1,
+        2,
+        0
+      ],
+      "input_phases": [
+        0,
+        0,
+        0
+      ],
+      "inv_area": 0.04,
+      "inv_count": 1,
+      "leaves": [
+        1,
+        5,
+        7
+      ],
+      "local_cost": 0.13,
+      "method": "m1",
+      "node_id": 9,
+      "output_phase": 0,
+      "phase": 0,
+      "recursive_cost": 0.31,
+      "source": "m1_hardened",
+      "topology_id": "g001_c00",
+      "truth_table": "15"
+    }
+  ],
+  "netlists": {
+    "m1_behavioral": "artifacts/m3/m1_cost/netlists/g001_c00/seed_0.v",
+    "m2_abc_fixed": "artifacts/m2/mapping/g001_c00/abc/fixed.v"
+  },
+  "schema_version": 1,
+  "topology_id": "g001_c00"
+}
