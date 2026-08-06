@@ -1,0 +1,163 @@
+{
+  "acyclic": true,
+  "eclasses": [
+    {
+      "eclass_id": "g006:root",
+      "enodes": [
+        "g006:en0",
+        "g006:en1",
+        "g006:en2",
+        "g006:en3",
+        "g006:en4",
+        "g006:en5"
+      ]
+    },
+    {
+      "eclass_id": "g006:pi0",
+      "enodes": [
+        "g006:pi0:alias0",
+        "g006:pi0:alias1"
+      ]
+    },
+    {
+      "eclass_id": "g006:pi1",
+      "enodes": [
+        "g006:pi1:alias0",
+        "g006:pi1:alias1"
+      ]
+    }
+  ],
+  "egraph_id": "g006",
+  "enodes": [
+    {
+      "candidate_root": true,
+      "candidate_topology_id": "g006_c00",
+      "children": [
+        "g006:pi0",
+        "g006:pi1"
+      ],
+      "eclass_id": "g006:root",
+      "enode_id": "g006:en0",
+      "op": "AIG_REF",
+      "rewrite_provenance": "M2-equivalent-candidate"
+    },
+    {
+      "candidate_root": true,
+      "candidate_topology_id": "g006_c01",
+      "children": [
+        "g006:pi0",
+        "g006:pi1"
+      ],
+      "eclass_id": "g006:root",
+      "enode_id": "g006:en1",
+      "op": "AIG_REF",
+      "rewrite_provenance": "M2-equivalent-candidate"
+    },
+    {
+      "candidate_root": true,
+      "candidate_topology_id": "g006_c02",
+      "children": [
+        "g006:pi0",
+        "g006:pi1"
+      ],
+      "eclass_id": "g006:root",
+      "enode_id": "g006:en2",
+      "op": "AIG_REF",
+      "rewrite_provenance": "M2-equivalent-candidate"
+    },
+    {
+      "candidate_root": true,
+      "candidate_topology_id": "g006_c03",
+      "children": [
+        "g006:pi0",
+        "g006:pi1"
+      ],
+      "eclass_id": "g006:root",
+      "enode_id": "g006:en3",
+      "op": "AIG_REF",
+      "rewrite_provenance": "M2-equivalent-candidate"
+    },
+    {
+      "candidate_root": true,
+      "candidate_topology_id": "g006_c04",
+      "children": [
+        "g006:pi0",
+        "g006:pi1"
+      ],
+      "eclass_id": "g006:root",
+      "enode_id": "g006:en4",
+      "op": "AIG_REF",
+      "rewrite_provenance": "M2-equivalent-candidate"
+    },
+    {
+      "candidate_root": true,
+      "candidate_topology_id": "g006_c05",
+      "children": [
+        "g006:pi0",
+        "g006:pi1"
+      ],
+      "eclass_id": "g006:root",
+      "enode_id": "g006:en5",
+      "op": "AIG_REF",
+      "rewrite_provenance": "M2-equivalent-candidate"
+    },
+    {
+      "candidate_root": false,
+      "children": [],
+      "eclass_id": "g006:pi0",
+      "enode_id": "g006:pi0:alias0",
+      "input_name": "pi0",
+      "op": "PI",
+      "rewrite_provenance": "identity-alias"
+    },
+    {
+      "candidate_root": false,
+      "children": [],
+      "eclass_id": "g006:pi0",
+      "enode_id": "g006:pi0:alias1",
+      "input_name": "pi0",
+      "op": "PI",
+      "rewrite_provenance": "identity-alias"
+    },
+    {
+      "candidate_root": false,
+      "children": [],
+      "eclass_id": "g006:pi1",
+      "enode_id": "g006:pi1:alias0",
+      "input_name": "pi1",
+      "op": "PI",
+      "rewrite_provenance": "identity-alias"
+    },
+    {
+      "candidate_root": false,
+      "children": [],
+      "eclass_id": "g006:pi1",
+      "enode_id": "g006:pi1:alias1",
+      "input_name": "pi1",
+      "op": "PI",
+      "rewrite_provenance": "identity-alias"
+    }
+  ],
+  "extraction_provenance": {
+    "g006_c00": "artifacts/m2/topologies/g006/g006_c00.aag",
+    "g006_c01": "artifacts/m2/topologies/g006/g006_c01.aag",
+    "g006_c02": "artifacts/m2/topologies/g006/g006_c02.aag",
+    "g006_c03": "artifacts/m2/topologies/g006/g006_c03.aag",
+    "g006_c04": "artifacts/m2/topologies/g006/g006_c04.aag",
+    "g006_c05": "artifacts/m2/topologies/g006/g006_c05.aag"
+  },
+  "primary_inputs": [
+    {
+      "eclass_id": "g006:pi0",
+      "kind": "pi",
+      "name": "pi0"
+    },
+    {
+      "eclass_id": "g006:pi1",
+      "kind": "pi",
+      "name": "pi1"
+    }
+  ],
+  "root_eclass": "g006:root",
+  "schema_version": 1
+}

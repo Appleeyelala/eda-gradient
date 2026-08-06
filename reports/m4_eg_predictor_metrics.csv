@@ -1,0 +1,5 @@
+method,recovery,mean_regret
+random,0.18,0.023400000000000008
+node_count,0.5,0.024
+proxy,0.76,0.007399999999999999
+gradient_predictor,0.76,0.0020000000000000018
