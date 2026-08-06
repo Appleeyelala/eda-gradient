@@ -1,0 +1,5 @@
+ablation,features,test_mae,test_rmse,spearman,spearman_evaluable_groups,pairwise_ranking_accuracy,predictor_greedy_mean_abc_area,predictor_greedy_mean_abc_regret,factorized_gradient_mean_abc_area,factorized_gradient_mean_abc_regret,predictor_tie_aware_recovery,gradient_tie_aware_recovery,cec_pass_rate,legal_extraction_rate,gradient_recovers_predictor_rate
+proxy-only,proxy_action_area;hardened_proxy_area,0.0271158778442795,0.03559602380989631,0.8425908639667462,48,0.888,0.47580000000000006,0.005199999999999999,0.4764000000000001,0.005799999999999997,0.86,0.84,1.0,1.0,0.9
+no-proxy,node_count;depth;cut_count;match_count,5162911845650.713,18253649883639.676,0.29107282540311125,49,0.516,0.4952,0.0246,0.4952,0.0246,0.42,0.42,1.0,1.0,1.0
+structure-only,node_count;depth;cut_count;match_count,5162911845650.713,18253649883639.676,0.29107282540311125,49,0.516,0.4952,0.0246,0.4952,0.0246,0.42,0.42,1.0,1.0,1.0
+full,proxy_action_area;hardened_proxy_area;node_count;depth;cut_count;match_count,1971461798598.884,6970170033197.399,0.8131888742515244,49,0.8946666666666667,0.4764000000000001,0.0058,0.4766,0.006,0.84,0.82,1.0,1.0,0.94

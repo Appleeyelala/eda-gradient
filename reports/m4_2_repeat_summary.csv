@@ -1,0 +1,5 @@
+ablation,seeds,predictor_recovery_mean,predictor_recovery_std,gradient_choice_stability_rate,run_files
+proxy-only,0;1;2,0.9,0.0,1.0,reports/m4_2_repeated_runs.csv
+no-proxy,0;1;2,1.0,0.0,1.0,reports/m4_2_repeated_runs.csv
+structure-only,0;1;2,1.0,0.0,1.0,reports/m4_2_repeated_runs.csv
+full,0;1;2,0.94,0.0,1.0,reports/m4_2_repeated_runs.csv

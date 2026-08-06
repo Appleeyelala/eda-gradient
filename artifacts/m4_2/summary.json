@@ -1,0 +1,132 @@
+{
+  "consistency": {
+    "gradient_correction_rate": 0.0,
+    "gradient_differs_predictor_groups": "g041;g042;g046",
+    "gradient_matches_abc_optimum_exact_rate": 0.7,
+    "gradient_matches_abc_optimum_tie_rate": 0.82,
+    "groups": 50,
+    "num_gradient_wrong": 9,
+    "num_predictor_wrong": 8,
+    "num_proxy_wrong_tie_aware": 7,
+    "predictor_corrected_proxy_groups": "",
+    "predictor_correction_rate": 0.0,
+    "predictor_matches_abc_optimum_exact_rate": 0.76,
+    "predictor_matches_abc_optimum_tie_rate": 0.84,
+    "predictor_vs_gradient_same_rate": 0.94,
+    "proxy_matches_abc_optimum_exact_rate": 0.82,
+    "proxy_matches_abc_optimum_tie_rate": 0.86,
+    "proxy_vs_gradient_same_rate": 0.88,
+    "proxy_vs_predictor_same_rate": 0.94,
+    "proxy_wrong_groups": "g001;g009;g011;g013;g019;g044;g049",
+    "three_selectors_same_groups": 44
+  },
+  "full_metrics": {
+    "cec_pass_rate": 1.0,
+    "factorized_gradient_mean_abc_area": 0.4766,
+    "factorized_gradient_mean_abc_regret": 0.006,
+    "gradient_recovers_predictor_rate": 0.94,
+    "gradient_tie_aware_recovery": 0.82,
+    "legal_extraction_rate": 1.0,
+    "pairwise_ranking_accuracy": 0.8946666666666667,
+    "predictor_greedy_mean_abc_area": 0.4764000000000001,
+    "predictor_greedy_mean_abc_regret": 0.0058,
+    "predictor_tie_aware_recovery": 0.84,
+    "spearman": 0.8131888742515244,
+    "spearman_evaluable_groups": 49,
+    "test_mae": 1971461798598.884,
+    "test_rmse": 6970170033197.399
+  },
+  "max_finite_difference_absolute_error": 20714.59375,
+  "max_finite_difference_relative_error": 1.0546929437114407e-07,
+  "optimizer_summary": [
+    {
+      "configuration": "current_default",
+      "max_relative_fd_error": 5.190596279057163e-09,
+      "mean_relative_fd_error": 5.114234368484869e-10,
+      "predictor_recovery_rate": 0.94,
+      "rows": 50
+    },
+    {
+      "configuration": "long_optimization",
+      "max_relative_fd_error": 5.190596279057163e-09,
+      "mean_relative_fd_error": 5.114234368484869e-10,
+      "predictor_recovery_rate": 0.94,
+      "rows": 50
+    },
+    {
+      "configuration": "multiple_initializations",
+      "max_relative_fd_error": 5.190596279057163e-09,
+      "mean_relative_fd_error": 5.11423436848487e-10,
+      "predictor_recovery_rate": 0.66,
+      "rows": 150
+    },
+    {
+      "configuration": "short_optimization",
+      "max_relative_fd_error": 5.190596279057163e-09,
+      "mean_relative_fd_error": 5.114234368484869e-10,
+      "predictor_recovery_rate": 0.94,
+      "rows": 50
+    },
+    {
+      "configuration": "temperature_high",
+      "max_relative_fd_error": 1.0546929437114407e-07,
+      "mean_relative_fd_error": 1.0095357759608584e-08,
+      "predictor_recovery_rate": 0.94,
+      "rows": 50
+    },
+    {
+      "configuration": "temperature_low",
+      "max_relative_fd_error": 5.174211474282615e-09,
+      "mean_relative_fd_error": 3.799989206366364e-10,
+      "predictor_recovery_rate": 0.92,
+      "rows": 50
+    }
+  ],
+  "repeat_summary": [
+    {
+      "ablation": "proxy-only",
+      "gradient_choice_stability_rate": 1.0,
+      "predictor_recovery_mean": 0.9,
+      "predictor_recovery_std": 0.0,
+      "run_files": "reports/m4_2_repeated_runs.csv",
+      "seeds": "0;1;2"
+    },
+    {
+      "ablation": "no-proxy",
+      "gradient_choice_stability_rate": 1.0,
+      "predictor_recovery_mean": 1.0,
+      "predictor_recovery_std": 0.0,
+      "run_files": "reports/m4_2_repeated_runs.csv",
+      "seeds": "0;1;2"
+    },
+    {
+      "ablation": "structure-only",
+      "gradient_choice_stability_rate": 1.0,
+      "predictor_recovery_mean": 1.0,
+      "predictor_recovery_std": 0.0,
+      "run_files": "reports/m4_2_repeated_runs.csv",
+      "seeds": "0;1;2"
+    },
+    {
+      "ablation": "full",
+      "gradient_choice_stability_rate": 1.0,
+      "predictor_recovery_mean": 0.94,
+      "predictor_recovery_std": 0.0,
+      "run_files": "reports/m4_2_repeated_runs.csv",
+      "seeds": "0;1;2"
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "soft_hard": {
+    "gradient_recovers_predictor_greedy_rate": 0.94,
+    "hardened_tie_aware_abc_recovery": 0.82,
+    "note": "Outer-product one-hot corners reproduce all four hard feature vectors exactly; interior mixtures need not correspond to a netlist.",
+    "one_hot_representation_matches_hard_predictor_rate": 1.0,
+    "pearson_soft_predictor_vs_hardened_abc": 0.6659418376114493,
+    "spearman_soft_predictor_vs_hardened_abc": 0.9654637750708571
+  }
+}
