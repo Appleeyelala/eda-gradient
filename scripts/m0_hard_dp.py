@@ -43,8 +43,11 @@ def main():
                                 cost=m["cell_area"]+sum(dp[x]["cost"] for x in child),
                                 cell_count=1+sum(dp[x]["cell_count"] for x in child))
             direct[m["output_phase"]].append(c)
+        # Both phase lists must be sorted before either phase uses the
+        # opposite list to construct an explicit output-inverter action.
+        for phase_matches in direct.values():
+            phase_matches.sort(key=key)
         for p in (0,1):
-            direct[p].sort(key=key)
             allc=list(direct[p])
             if direct[1-p]:
                 base=direct[1-p][0]

@@ -1,0 +1,8 @@
+topology_id,match_id,m0_cell,m1_cell,m0_local_cost,m1_local_cost,m0_recursive_cost,m1_recursive_cost,same_match,same_local_cost,same_recursive_cost
+g001_c00,m2,NOR2x1_ASAP7_75t_R,NOR2x1_ASAP7_75t_R,0.09,0.09,0.09,0.09,True,True,True
+g001_c00,m8,AND2x2_ASAP7_75t_R,AND2x2_ASAP7_75t_R,0.09,0.09,0.18,0.18,True,True,True
+g001_c00,m34,AO21x1_ASAP7_75t_R,AO21x1_ASAP7_75t_R,0.09,0.13,0.27,0.31,True,False,False
+g001_c01,n2p1,,,,0.04,,0.04,False,False,False
+g001_c01,m6,NAND2x1_ASAP7_75t_R,NAND2x1_ASAP7_75t_R,0.09,0.09,0.09,0.09,True,True,True
+g001_c01,m10,,NOR2x1_ASAP7_75t_R,,0.09,,0.18,False,False,False
+g001_c01,m34,,AO21x1_ASAP7_75t_R,,0.13,,0.35,False,False,False

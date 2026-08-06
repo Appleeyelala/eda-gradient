@@ -1,0 +1,5 @@
+{"circuit": "g001_c00", "area": 0.31, "unique_area": 0.31}
+/data/wushangge/eda-gradient-m3/reports/m3_3_g001_c00_trace.json
+{"circuit": "g001_c01", "area": 0.35, "unique_area": 0.35}
+/data/wushangge/eda-gradient-m3/reports/m3_3_g001_c01_trace.json
+{"cases": ["g001_c00", "g001_c01"], "action_rows": 7, "m0_m1_selected_area_equal": true}
