@@ -1,0 +1,50 @@
+[
+  {
+    "group_id": "g019",
+    "fold": 0,
+    "predictor_topology": "g019_c04",
+    "random_topology": "g019_c01",
+    "node_topology": "g019_c00",
+    "proxy_topology": "g019_c01",
+    "oracle_topology": "g019_c05",
+    "predictor_area": 0.66,
+    "oracle_area": 0.63,
+    "predictor_regret": 0.030000000000000027,
+    "predictor_probability": 0.9995012234376164,
+    "selector_entropy": 0.004826962251188201,
+    "legal_extraction": true,
+    "cec": true
+  },
+  {
+    "group_id": "g039",
+    "fold": 0,
+    "predictor_topology": "g039_c00",
+    "random_topology": "g039_c01",
+    "node_topology": "g039_c00",
+    "proxy_topology": "g039_c00",
+    "oracle_topology": "g039_c04",
+    "predictor_area": 0.64,
+    "oracle_area": 0.62,
+    "predictor_regret": 0.020000000000000018,
+    "predictor_probability": 0.4998679514278049,
+    "selector_entropy": 0.6957479653862217,
+    "legal_extraction": true,
+    "cec": true
+  },
+  {
+    "group_id": "g044",
+    "fold": 0,
+    "predictor_topology": "g044_c02",
+    "random_topology": "g044_c01",
+    "node_topology": "g044_c00",
+    "proxy_topology": "g044_c02",
+    "oracle_topology": "g044_c03",
+    "predictor_area": 0.66,
+    "oracle_area": 0.63,
+    "predictor_regret": 0.030000000000000027,
+    "predictor_probability": 0.4999051104515137,
+    "selector_entropy": 0.6950948269227742,
+    "legal_extraction": true,
+    "cec": true
+  }
+]

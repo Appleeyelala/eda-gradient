@@ -1,0 +1,145 @@
+test_1_and (test_m0.M0Tests.test_1_and) ... ok
+test_2_recursive (test_m0.M0Tests.test_2_recursive) ... ok
+test_3_compound (test_m0.M0Tests.test_3_compound) ... ok
+test_4_compound_ablation_falls_back (test_m0.M0Tests.test_4_compound_ablation_falls_back) ... ok
+test_5_truth_tables (test_m0.M0Tests.test_5_truth_tables) ... ok
+test_6_matches_verified (test_m0.M0Tests.test_6_matches_verified) ... ok
+test_7_cec (test_m0.M0Tests.test_7_cec) ... ok
+test_8_deterministic (test_m0.M0Tests.test_8_deterministic) ... ok
+test_9_sharing_reported (test_m0.M0Tests.test_9_sharing_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+test_exit (test_cec_parser.TestCEC.test_exit) ... ok
+test_failed (test_cec_parser.TestCEC.test_failed) ... ok
+test_negative (test_cec_parser.TestCEC.test_negative) ... ok
+test_success (test_cec_parser.TestCEC.test_success) ... ok
+test_unknown (test_cec_parser.TestCEC.test_unknown) ... ok
+test_missing (test_generic_pipeline.TestGeneric.test_missing) ... ok
+test_same_id_different_input (test_generic_pipeline.TestGeneric.test_same_id_different_input) ... /data/wushangge/eda-gradient-m3/tests/m0_5/test_generic_pipeline.py:12: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg7_uaha5/a/topology/novel-id.json' mode='r' encoding='UTF-8'>
+  a=json.load(open(d/'a/topology/novel-id.json'));b=json.load(open(d/'b/topology/novel-id.json'));self.assertNotEqual(a['input_sha256'],b['input_sha256']);self.assertNotEqual(a['truth_table_hex'],b['truth_table_hex'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/data/wushangge/eda-gradient-m3/tests/m0_5/test_generic_pipeline.py:12: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpg7_uaha5/b/topology/novel-id.json' mode='r' encoding='UTF-8'>
+  a=json.load(open(d/'a/topology/novel-id.json'));b=json.load(open(d/'b/topology/novel-id.json'));self.assertNotEqual(a['input_sha256'],b['input_sha256']);self.assertNotEqual(a['truth_table_hex'],b['truth_table_hex'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_bad_arity (test_match_verify.TestMatch.test_bad_arity) ... ok
+test_bad_function (test_match_verify.TestMatch.test_bad_function) ... ok
+test_bad_input_phase (test_match_verify.TestMatch.test_bad_input_phase) ... ok
+test_bad_output_phase (test_match_verify.TestMatch.test_bad_output_phase) ... ok
+test_bad_permutation (test_match_verify.TestMatch.test_bad_permutation) ... ok
+test_legal (test_match_verify.TestMatch.test_legal) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.046s
+
+OK
+test_all_case_oracles (test_soft_dp.T.test_all_case_oracles) ... ok
+test_all_reachable_logits_have_finite_gradients (test_soft_dp.T.test_all_reachable_logits_have_finite_gradients) ... ok
+test_case6_rejected (test_soft_dp.T.test_case6_rejected) ... ok
+test_finite_difference (test_soft_dp.T.test_finite_difference) ... ok
+test_graph (test_soft_dp.T.test_graph) ... ok
+test_invalid_action_graph_rejected (test_soft_dp.T.test_invalid_action_graph_rejected) ... ok
+test_nan_rejected_by_finite_check (test_soft_dp.T.test_nan_rejected_by_finite_check) ... ok
+test_one_hot_consistency (test_soft_dp.T.test_one_hot_consistency) ... ok
+test_oracle (test_soft_dp.T.test_oracle) ... ok
+test_phase_actions_have_no_internal_self_recursion (test_soft_dp.T.test_phase_actions_have_no_internal_self_recursion) ... ok
+test_probability_and_gradient (test_soft_dp.T.test_probability_and_gradient) ... ok
+test_training_rejects_ineligible_graph (test_soft_dp.T.test_training_rejects_ineligible_graph) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.021s
+
+OK
+test_actual_topologies_unique_and_tree_like (test_integration.M2IntegrationTests.test_actual_topologies_unique_and_tree_like) ... ok
+test_all_candidates_succeeded_and_have_complete_results (test_integration.M2IntegrationTests.test_all_candidates_succeeded_and_have_complete_results) ... ok
+test_all_cec_results_passed (test_integration.M2IntegrationTests.test_all_cec_results_passed) ... ok
+test_analysis_is_complete (test_integration.M2IntegrationTests.test_analysis_is_complete) ... ok
+test_candidate_scale (test_integration.M2IntegrationTests.test_candidate_scale) ... ok
+test_configuration_is_identical (test_integration.M2IntegrationTests.test_configuration_is_identical) ... ok
+test_consecutive_full_runs_are_deterministic (test_integration.M2IntegrationTests.test_consecutive_full_runs_are_deterministic) ... ok
+test_m1_validation_recovered_all_runs (test_integration.M2IntegrationTests.test_m1_validation_recovered_all_runs) ... ok
+test_negative_cec_was_rejected (test_integration.M2IntegrationTests.test_negative_cec_was_rejected) ... ok
+test_all_rewrite_recipes_are_equivalent (test_unit.M2UnitTests.test_all_rewrite_recipes_are_equivalent) ... ok
+test_average_rank_ties_and_spearman (test_unit.M2UnitTests.test_average_rank_ties_and_spearman) ... ok
+test_generated_topologies_are_unique_and_tree_like (test_unit.M2UnitTests.test_generated_topologies_are_unique_and_tree_like) ... ok
+test_group_area_statistics_and_node_error (test_unit.M2UnitTests.test_group_area_statistics_and_node_error) ... ok
+test_group_functions_are_unique (test_unit.M2UnitTests.test_group_functions_are_unique) ... ok
+test_m1_selection_uses_best_and_worst (test_unit.M2UnitTests.test_m1_selection_uses_best_and_worst) ... ok
+test_repeated_primary_input_is_tree_like (test_unit.M2UnitTests.test_repeated_primary_input_is_tree_like) ... ok
+test_result_schema_contains_required_fields (test_unit.M2UnitTests.test_result_schema_contains_required_fields) ... ok
+test_signature_ignores_node_ids_and_and_order (test_unit.M2UnitTests.test_signature_ignores_node_ids_and_and_order) ... ok
+test_tree_filter_rejects_internal_sharing (test_unit.M2UnitTests.test_tree_filter_rejects_internal_sharing) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.156s
+
+OK
+test_group_and_candidate_scale (test_integration.M3IntegrationTests.test_group_and_candidate_scale) ... ok
+test_hardening_cec (test_integration.M3IntegrationTests.test_hardening_cec) ... ok
+test_m1_greedy_and_random_metrics (test_integration.M3IntegrationTests.test_m1_greedy_and_random_metrics) ... ok
+test_selector_scale_and_membership (test_integration.M3IntegrationTests.test_selector_scale_and_membership) ... ok
+test_equal_cost (test_selector.SelectorTests.test_equal_cost) ... ok
+test_finite_difference (test_selector.SelectorTests.test_finite_difference) ... ok
+test_one_hot (test_selector.SelectorTests.test_one_hot) ... ok
+test_toy_gradient (test_selector.SelectorTests.test_toy_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.125s
+
+OK
+test_diagnostic_classification (test_objective_consistency.M31ObjectiveTests.test_diagnostic_classification) ... ok
+test_probability_normalization_and_argmax (test_objective_consistency.M31ObjectiveTests.test_probability_normalization_and_argmax) ... ok
+test_recomputed_objective (test_objective_consistency.M31ObjectiveTests.test_recomputed_objective) ... ok
+test_toy_and_analytic_gradient (test_objective_consistency.M31ObjectiveTests.test_toy_and_analytic_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK
+test_counterexample_reverses_m0_and_abc (test_calibration.CalibrationDiagnostics.test_counterexample_reverses_m0_and_abc) ... ok
+test_failed_groups_and_schema (test_calibration.CalibrationDiagnostics.test_failed_groups_and_schema) ... ok
+test_inversions_are_strict (test_calibration.CalibrationDiagnostics.test_inversions_are_strict) ... ok
+test_negative_cec_remains_rejected (test_calibration.CalibrationDiagnostics.test_negative_cec_remains_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+test_corrected_counterexample_areas (test_alignment.AlignmentTests.test_corrected_counterexample_areas) ... ok
+test_negative_cec_artifact (test_alignment.AlignmentTests.test_negative_cec_artifact) ... ok
+test_selected_action_costs_align (test_alignment.AlignmentTests.test_selected_action_costs_align) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+test_counterexample_stable (test_evaluation.M34Tests.test_counterexample_stable) ... ok
+test_negative_cec (test_evaluation.M34Tests.test_negative_cec) ... ok
+test_proxy_and_abc_fields (test_evaluation.M34Tests.test_proxy_and_abc_fields) ... ok
+test_regret (test_evaluation.M34Tests.test_regret) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+test_counterexample_and_negative_cec (test_calibration.CalibrationTests.test_counterexample_and_negative_cec) ... ok
+test_group_cv_and_ridge_improvement (test_calibration.CalibrationTests.test_group_cv_and_ridge_improvement) ... ok
+test_prediction_schema (test_calibration.CalibrationTests.test_prediction_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+test_eclass_alternatives_and_acyclic (test_m4_loop.M4Tests.test_eclass_alternatives_and_acyclic) ... ok
+test_gradient_finite_difference (test_m4_loop.M4Tests.test_gradient_finite_difference) ... ok
+test_legal_cec_and_selector (test_m4_loop.M4Tests.test_legal_cec_and_selector) ... ok
+test_negative_cec (test_m4_loop.M4Tests.test_negative_cec) ... ok
+test_predictor_baselines (test_m4_loop.M4Tests.test_predictor_baselines) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
