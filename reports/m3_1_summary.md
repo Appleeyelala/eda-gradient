@@ -18,3 +18,5 @@
 - **diagnosis**: B: M3 matches M1 soft greedy, but M1 soft ranking is not equivalent to M0 hard ranking.
 
 The result distinguishes implementation correctness (M3 versus its soft objective) from calibration (M1 soft area versus M0 hard area). No M4 algorithm is introduced.
+
+Slurm validation job `31962` completed successfully and reran the M3 and M3.1 test suites.
