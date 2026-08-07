@@ -1,0 +1,7 @@
+item,value
+benchmark_lock,e6a6cca1ced30c94f8641b2a4cb85a3fa48885c4a8be9f2fe9a8079d0f53034f
+freeze_code_commit,3ff88a3047549e807404f400678282720e54074b
+freeze_record,ec3e3423e551d81f080558c0f0c7fad27d84c44b
+feature_columns,"[""proxy_action_area"", ""inversion_edges"", ""depth""]"
+gradient,"{""initialization"": ""zero logits"", ""learning_rate"": 0.08, ""steps"": 250, ""temperature"": 0.08}"
+candidate_encoding,"encode(a,b)=2*a+b; decode(i)=(i//2,i%2)"
