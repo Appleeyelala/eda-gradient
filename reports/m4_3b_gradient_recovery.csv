@@ -1,0 +1,20 @@
+method,gradient_recovers_predictor_greedy_rate,max_finite_difference_error,seeds_stable,note
+absolute/proxy-only,0.9,7.966553458582659e-11,True,ABC hardening uses existing legal/CEC candidates
+relative_mean/proxy-only,0.92,3.1530102964291706e-12,True,ABC hardening uses existing legal/CEC candidates
+relative_min/proxy-only,0.9,5.220314848800034e-12,True,ABC hardening uses existing legal/CEC candidates
+proxy_residual/proxy-only,0.9,7.635669874161977e-11,True,ABC hardening uses existing legal/CEC candidates
+pairwise/proxy-only,0.92,2.140698729391488e-11,True,ABC hardening uses existing legal/CEC candidates
+absolute/structure-only,1.0,7.750041233767213e-11,True,ABC hardening uses existing legal/CEC candidates
+relative_mean/structure-only,0.8,2.501818197053751e-12,True,ABC hardening uses existing legal/CEC candidates
+relative_min/structure-only,0.96,3.158734883899894e-12,True,ABC hardening uses existing legal/CEC candidates
+pairwise/structure-only,0.8,4.623385008173386e-12,True,ABC hardening uses existing legal/CEC candidates
+absolute/full-single-proxy,0.94,7.380818178859272e-11,True,ABC hardening uses existing legal/CEC candidates
+relative_mean/full-single-proxy,0.82,2.6486937643177555e-12,True,ABC hardening uses existing legal/CEC candidates
+relative_min/full-single-proxy,1.0,7.207665020381171e-12,True,ABC hardening uses existing legal/CEC candidates
+proxy_residual/full-single-proxy,0.94,1.116553099977935e-10,True,ABC hardening uses existing legal/CEC candidates
+pairwise/full-single-proxy,0.9,1.3649456565012485e-11,True,ABC hardening uses existing legal/CEC candidates
+absolute/full-duplicate-proxy-control,0.94,6.225298054829409e-11,True,ABC hardening uses existing legal/CEC candidates
+relative_mean/full-duplicate-proxy-control,0.82,2.0485557694627232e-12,True,ABC hardening uses existing legal/CEC candidates
+relative_min/full-duplicate-proxy-control,1.0,9.850689708379434e-12,True,ABC hardening uses existing legal/CEC candidates
+proxy_residual/full-duplicate-proxy-control,0.94,9.263996514352613e-11,True,ABC hardening uses existing legal/CEC candidates
+pairwise/full-duplicate-proxy-control,0.9,2.1738907549084807e-11,True,ABC hardening uses existing legal/CEC candidates

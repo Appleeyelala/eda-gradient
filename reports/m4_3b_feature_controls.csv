@@ -1,0 +1,3 @@
+method,target,feature_set,features,MAE,RMSE,mean_abc_regret,median_abc_regret,worst_group_regret,exact_recovery,tie_aware_recovery,Spearman,pairwise_accuracy,proxy_error_corrections,proxy_error_correction_rate,new_errors,net_corrections,num_nonfinite,num_abs_prediction_gt_1e6
+absolute/full-single-proxy,absolute,full-single-proxy,proxy_action_area;node_count;depth;cut_count;match_count,0.0272583434501983,0.034972417678397434,0.0058,0.0,0.07,0.76,0.84,0.8248836360530668,0.9046666666666667,0,0.0,1,-1,0,0
+absolute/full-duplicate-proxy-control,absolute,full-duplicate-proxy-control,proxy_action_area;hardened_proxy_area;node_count;depth;cut_count;match_count,0.027260801725904775,0.034981644973690454,0.0058,0.0,0.07,0.76,0.84,0.8152834335147688,0.898,0,0.0,1,-1,0,0
