@@ -1,0 +1,2 @@
+groups,proxy_error_groups,proxy_total_regret,proxy_mean_regret,perfect_correction_mean_regret,per_error_mean_effect
+50,7,0.25999999999999995,0.005199999999999999,0,0.0007428571428571427
