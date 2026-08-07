@@ -1,0 +1,7 @@
+method,mean,ci95_low,ci95_high,seed,iterations
+gradient_seed_0,0.0,0.0,0.0,7444201,5000
+gradient_seed_1,0.0,0.0,0.0,7444201,5000
+gradient_seed_2,0.0,0.0,0.0,7444201,5000
+proxy,0.0,0.0,0.0,7444201,5000
+ridge,0.0,0.0,0.0,7444201,5000
+soft_corner,0.0,0.0,0.0,7444201,5000

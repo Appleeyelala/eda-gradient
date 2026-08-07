@@ -1,0 +1,5 @@
+left,right,exact_candidate_agreement,tie_aware_same_abc_area
+proxy,ridge,1.0,1.0
+ridge,soft_corner,1.0,1.0
+ridge,gradient_seed_0,1.0,1.0
+proxy,gradient_seed_0,1.0,1.0

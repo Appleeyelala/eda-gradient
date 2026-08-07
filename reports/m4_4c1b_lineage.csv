@@ -1,0 +1,4 @@
+item,value
+declaration,Independent confirmation of a newly canonicalized frozen model
+prediction,frozen before ABC; reused after mapping
+canonical_freeze,artifacts/m4_4c1a/canonical_freeze.json

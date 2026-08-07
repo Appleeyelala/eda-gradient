@@ -1,0 +1,2 @@
+attempted,completed,failed,legal_extraction,candidate_reference_cec,mapped_cec,finite_nonnegative_area,retry_policy
+800,800,0,800,800,800,800,no retry required; failures would be retained and abort

@@ -1,0 +1,1201 @@
+group_id,method,selected_candidate_id,proxy_selected_candidate,ridge_selected_candidate,soft_corner_selected_candidate,abc_optimal_candidate,abc_optimal_set,selected_abc_area,minimum_abc_area,regret,exact_recovery,tie_aware_recovery,proxy_hard,corrected_proxy_error,new_error,gradient_recovers_ridge
+replication_g000,proxy,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g000,ridge,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g000,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g000,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g000,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g000,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g001,proxy,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g001,ridge,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g001,soft_corner,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g001,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g001,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g001,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g002,proxy,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g002,ridge,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g002,soft_corner,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g002,gradient_seed_0,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g002,gradient_seed_1,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g002,gradient_seed_2,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g003,proxy,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g003,ridge,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g003,soft_corner,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g003,gradient_seed_0,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g003,gradient_seed_1,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g003,gradient_seed_2,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g004,proxy,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,
+replication_g004,ridge,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,
+replication_g004,soft_corner,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,
+replication_g004,gradient_seed_0,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,True
+replication_g004,gradient_seed_1,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,True
+replication_g004,gradient_seed_2,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,True
+replication_g005,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g005,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g005,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g005,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g005,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g005,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g006,proxy,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g006,ridge,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g006,soft_corner,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g006,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g006,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g006,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g007,proxy,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,
+replication_g007,ridge,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,
+replication_g007,soft_corner,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,
+replication_g007,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,True
+replication_g007,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,True
+replication_g007,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,True
+replication_g008,proxy,0,0,0,0,0,[0],0.81,0.81,0.0,True,True,False,False,False,
+replication_g008,ridge,0,0,0,0,0,[0],0.81,0.81,0.0,True,True,False,False,False,
+replication_g008,soft_corner,0,0,0,0,0,[0],0.81,0.81,0.0,True,True,False,False,False,
+replication_g008,gradient_seed_0,0,0,0,0,0,[0],0.81,0.81,0.0,True,True,False,False,False,True
+replication_g008,gradient_seed_1,0,0,0,0,0,[0],0.81,0.81,0.0,True,True,False,False,False,True
+replication_g008,gradient_seed_2,0,0,0,0,0,[0],0.81,0.81,0.0,True,True,False,False,False,True
+replication_g009,proxy,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g009,ridge,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g009,soft_corner,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g009,gradient_seed_0,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g009,gradient_seed_1,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g009,gradient_seed_2,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g010,proxy,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g010,ridge,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g010,soft_corner,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g010,gradient_seed_0,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g010,gradient_seed_1,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g010,gradient_seed_2,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g011,proxy,0,0,0,0,1,[1],0.92,0.88,0.040000000000000036,False,False,True,False,False,
+replication_g011,ridge,0,0,0,0,1,[1],0.92,0.88,0.040000000000000036,False,False,True,False,False,
+replication_g011,soft_corner,0,0,0,0,1,[1],0.92,0.88,0.040000000000000036,False,False,True,False,False,
+replication_g011,gradient_seed_0,0,0,0,0,1,[1],0.92,0.88,0.040000000000000036,False,False,True,False,False,True
+replication_g011,gradient_seed_1,0,0,0,0,1,[1],0.92,0.88,0.040000000000000036,False,False,True,False,False,True
+replication_g011,gradient_seed_2,0,0,0,0,1,[1],0.92,0.88,0.040000000000000036,False,False,True,False,False,True
+replication_g012,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g012,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g012,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g012,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g012,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g012,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g013,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g013,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g013,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g013,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g013,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g013,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g014,proxy,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g014,ridge,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g014,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g014,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g014,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g014,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g015,proxy,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,
+replication_g015,ridge,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,
+replication_g015,soft_corner,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,
+replication_g015,gradient_seed_0,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,True
+replication_g015,gradient_seed_1,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,True
+replication_g015,gradient_seed_2,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,True
+replication_g016,proxy,0,0,0,0,3,[3],0.8399999999999999,0.7999999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g016,ridge,0,0,0,0,3,[3],0.8399999999999999,0.7999999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g016,soft_corner,0,0,0,0,3,[3],0.8399999999999999,0.7999999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g016,gradient_seed_0,0,0,0,0,3,[3],0.8399999999999999,0.7999999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g016,gradient_seed_1,0,0,0,0,3,[3],0.8399999999999999,0.7999999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g016,gradient_seed_2,0,0,0,0,3,[3],0.8399999999999999,0.7999999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g017,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g017,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g017,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g017,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g017,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g017,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g018,proxy,0,0,0,0,0,"[0, 1]",0.81,0.81,0.0,True,True,False,False,False,
+replication_g018,ridge,0,0,0,0,0,"[0, 1]",0.81,0.81,0.0,True,True,False,False,False,
+replication_g018,soft_corner,0,0,0,0,0,"[0, 1]",0.81,0.81,0.0,True,True,False,False,False,
+replication_g018,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.81,0.81,0.0,True,True,False,False,False,True
+replication_g018,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.81,0.81,0.0,True,True,False,False,False,True
+replication_g018,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.81,0.81,0.0,True,True,False,False,False,True
+replication_g019,proxy,0,0,0,0,1,[1],0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g019,ridge,0,0,0,0,1,[1],0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g019,soft_corner,0,0,0,0,1,[1],0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g019,gradient_seed_0,0,0,0,0,1,[1],0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g019,gradient_seed_1,0,0,0,0,1,[1],0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g019,gradient_seed_2,0,0,0,0,1,[1],0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g020,proxy,0,0,0,0,2,[2],0.9099999999999999,0.8799999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g020,ridge,0,0,0,0,2,[2],0.9099999999999999,0.8799999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g020,soft_corner,0,0,0,0,2,[2],0.9099999999999999,0.8799999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g020,gradient_seed_0,0,0,0,0,2,[2],0.9099999999999999,0.8799999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g020,gradient_seed_1,0,0,0,0,2,[2],0.9099999999999999,0.8799999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g020,gradient_seed_2,0,0,0,0,2,[2],0.9099999999999999,0.8799999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g021,proxy,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,
+replication_g021,ridge,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,
+replication_g021,soft_corner,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,
+replication_g021,gradient_seed_0,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,True
+replication_g021,gradient_seed_1,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,True
+replication_g021,gradient_seed_2,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,True
+replication_g022,proxy,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g022,ridge,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g022,soft_corner,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g022,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g022,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g022,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g023,proxy,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g023,ridge,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g023,soft_corner,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g023,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g023,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g023,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g024,proxy,0,0,0,0,1,"[1, 3]",0.8299999999999998,0.7999999999999998,0.030000000000000027,False,False,True,False,False,
+replication_g024,ridge,0,0,0,0,1,"[1, 3]",0.8299999999999998,0.7999999999999998,0.030000000000000027,False,False,True,False,False,
+replication_g024,soft_corner,0,0,0,0,1,"[1, 3]",0.8299999999999998,0.7999999999999998,0.030000000000000027,False,False,True,False,False,
+replication_g024,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.8299999999999998,0.7999999999999998,0.030000000000000027,False,False,True,False,False,True
+replication_g024,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.8299999999999998,0.7999999999999998,0.030000000000000027,False,False,True,False,False,True
+replication_g024,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.8299999999999998,0.7999999999999998,0.030000000000000027,False,False,True,False,False,True
+replication_g025,proxy,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g025,ridge,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g025,soft_corner,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g025,gradient_seed_0,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g025,gradient_seed_1,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g025,gradient_seed_2,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g026,proxy,0,0,0,0,0,"[0, 2]",0.9099999999999998,0.9099999999999998,0.0,True,True,False,False,False,
+replication_g026,ridge,0,0,0,0,0,"[0, 2]",0.9099999999999998,0.9099999999999998,0.0,True,True,False,False,False,
+replication_g026,soft_corner,0,0,0,0,0,"[0, 2]",0.9099999999999998,0.9099999999999998,0.0,True,True,False,False,False,
+replication_g026,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.9099999999999998,0.9099999999999998,0.0,True,True,False,False,False,True
+replication_g026,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.9099999999999998,0.9099999999999998,0.0,True,True,False,False,False,True
+replication_g026,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.9099999999999998,0.9099999999999998,0.0,True,True,False,False,False,True
+replication_g027,proxy,0,0,0,0,0,"[0, 2]",0.9099999999999999,0.9099999999999999,0.0,True,True,False,False,False,
+replication_g027,ridge,0,0,0,0,0,"[0, 2]",0.9099999999999999,0.9099999999999999,0.0,True,True,False,False,False,
+replication_g027,soft_corner,0,0,0,0,0,"[0, 2]",0.9099999999999999,0.9099999999999999,0.0,True,True,False,False,False,
+replication_g027,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.9099999999999999,0.9099999999999999,0.0,True,True,False,False,False,True
+replication_g027,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.9099999999999999,0.9099999999999999,0.0,True,True,False,False,False,True
+replication_g027,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.9099999999999999,0.9099999999999999,0.0,True,True,False,False,False,True
+replication_g028,proxy,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g028,ridge,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g028,soft_corner,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g028,gradient_seed_0,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g028,gradient_seed_1,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g028,gradient_seed_2,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g029,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g029,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g029,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g029,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g029,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g029,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g030,proxy,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,
+replication_g030,ridge,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,
+replication_g030,soft_corner,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,
+replication_g030,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,True
+replication_g030,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,True
+replication_g030,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,True
+replication_g031,proxy,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g031,ridge,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g031,soft_corner,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g031,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g031,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g031,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g032,proxy,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g032,ridge,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g032,soft_corner,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g032,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g032,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g032,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g033,proxy,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g033,ridge,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g033,soft_corner,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g033,gradient_seed_0,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g033,gradient_seed_1,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g033,gradient_seed_2,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g034,proxy,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g034,ridge,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g034,soft_corner,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g034,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g034,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g034,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g035,proxy,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g035,ridge,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g035,soft_corner,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g035,gradient_seed_0,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g035,gradient_seed_1,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g035,gradient_seed_2,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g036,proxy,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g036,ridge,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g036,soft_corner,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g036,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g036,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g036,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g037,proxy,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g037,ridge,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g037,soft_corner,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g037,gradient_seed_0,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g037,gradient_seed_1,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g037,gradient_seed_2,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g038,proxy,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g038,ridge,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g038,soft_corner,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g038,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g038,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g038,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g039,proxy,0,0,0,0,3,[3],0.9199999999999999,0.8399999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g039,ridge,0,0,0,0,3,[3],0.9199999999999999,0.8399999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g039,soft_corner,0,0,0,0,3,[3],0.9199999999999999,0.8399999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g039,gradient_seed_0,0,0,0,0,3,[3],0.9199999999999999,0.8399999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g039,gradient_seed_1,0,0,0,0,3,[3],0.9199999999999999,0.8399999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g039,gradient_seed_2,0,0,0,0,3,[3],0.9199999999999999,0.8399999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g040,proxy,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g040,ridge,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g040,soft_corner,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g040,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g040,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g040,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g041,proxy,0,0,0,0,2,[2],0.77,0.76,0.010000000000000009,False,False,True,False,False,
+replication_g041,ridge,0,0,0,0,2,[2],0.77,0.76,0.010000000000000009,False,False,True,False,False,
+replication_g041,soft_corner,0,0,0,0,2,[2],0.77,0.76,0.010000000000000009,False,False,True,False,False,
+replication_g041,gradient_seed_0,0,0,0,0,2,[2],0.77,0.76,0.010000000000000009,False,False,True,False,False,True
+replication_g041,gradient_seed_1,0,0,0,0,2,[2],0.77,0.76,0.010000000000000009,False,False,True,False,False,True
+replication_g041,gradient_seed_2,0,0,0,0,2,[2],0.77,0.76,0.010000000000000009,False,False,True,False,False,True
+replication_g042,proxy,0,0,0,0,2,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g042,ridge,0,0,0,0,2,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g042,soft_corner,0,0,0,0,2,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g042,gradient_seed_0,0,0,0,0,2,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g042,gradient_seed_1,0,0,0,0,2,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g042,gradient_seed_2,0,0,0,0,2,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g043,proxy,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g043,ridge,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g043,soft_corner,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g043,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g043,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g043,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g044,proxy,0,0,0,0,0,"[0, 1]",0.85,0.85,0.0,True,True,False,False,False,
+replication_g044,ridge,0,0,0,0,0,"[0, 1]",0.85,0.85,0.0,True,True,False,False,False,
+replication_g044,soft_corner,0,0,0,0,0,"[0, 1]",0.85,0.85,0.0,True,True,False,False,False,
+replication_g044,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.85,0.85,0.0,True,True,False,False,False,True
+replication_g044,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.85,0.85,0.0,True,True,False,False,False,True
+replication_g044,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.85,0.85,0.0,True,True,False,False,False,True
+replication_g045,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.85,0.85,0.0,True,True,False,False,False,
+replication_g045,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.85,0.85,0.0,True,True,False,False,False,
+replication_g045,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.85,0.85,0.0,True,True,False,False,False,
+replication_g045,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.85,0.85,0.0,True,True,False,False,False,True
+replication_g045,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.85,0.85,0.0,True,True,False,False,False,True
+replication_g045,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.85,0.85,0.0,True,True,False,False,False,True
+replication_g046,proxy,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g046,ridge,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g046,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g046,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g046,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g046,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g047,proxy,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g047,ridge,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g047,soft_corner,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g047,gradient_seed_0,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g047,gradient_seed_1,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g047,gradient_seed_2,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g048,proxy,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g048,ridge,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g048,soft_corner,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g048,gradient_seed_0,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g048,gradient_seed_1,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g048,gradient_seed_2,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g049,proxy,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g049,ridge,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g049,soft_corner,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g049,gradient_seed_0,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g049,gradient_seed_1,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g049,gradient_seed_2,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g050,proxy,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g050,ridge,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g050,soft_corner,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g050,gradient_seed_0,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g050,gradient_seed_1,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g050,gradient_seed_2,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g051,proxy,0,0,0,0,3,[3],0.8699999999999999,0.7999999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g051,ridge,0,0,0,0,3,[3],0.8699999999999999,0.7999999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g051,soft_corner,0,0,0,0,3,[3],0.8699999999999999,0.7999999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g051,gradient_seed_0,0,0,0,0,3,[3],0.8699999999999999,0.7999999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g051,gradient_seed_1,0,0,0,0,3,[3],0.8699999999999999,0.7999999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g051,gradient_seed_2,0,0,0,0,3,[3],0.8699999999999999,0.7999999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g052,proxy,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g052,ridge,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g052,soft_corner,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g052,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g052,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g052,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g053,proxy,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g053,ridge,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g053,soft_corner,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g053,gradient_seed_0,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g053,gradient_seed_1,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g053,gradient_seed_2,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g054,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g054,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g054,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g054,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g054,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g054,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g055,proxy,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g055,ridge,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g055,soft_corner,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g055,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g055,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g055,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g056,proxy,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g056,ridge,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g056,soft_corner,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g056,gradient_seed_0,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g056,gradient_seed_1,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g056,gradient_seed_2,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g057,proxy,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g057,ridge,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g057,soft_corner,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g057,gradient_seed_0,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g057,gradient_seed_1,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g057,gradient_seed_2,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g058,proxy,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g058,ridge,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g058,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g058,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g058,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g058,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g059,proxy,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g059,ridge,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g059,soft_corner,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g059,gradient_seed_0,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g059,gradient_seed_1,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g059,gradient_seed_2,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g060,proxy,0,0,0,0,2,"[2, 3]",0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g060,ridge,0,0,0,0,2,"[2, 3]",0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g060,soft_corner,0,0,0,0,2,"[2, 3]",0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g060,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g060,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g060,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g061,proxy,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g061,ridge,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g061,soft_corner,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g061,gradient_seed_0,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g061,gradient_seed_1,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g061,gradient_seed_2,0,0,0,0,0,[0],0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g062,proxy,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g062,ridge,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g062,soft_corner,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g062,gradient_seed_0,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g062,gradient_seed_1,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g062,gradient_seed_2,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g063,proxy,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g063,ridge,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g063,soft_corner,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g063,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g063,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g063,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g064,proxy,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g064,ridge,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g064,soft_corner,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g064,gradient_seed_0,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g064,gradient_seed_1,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g064,gradient_seed_2,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g065,proxy,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,
+replication_g065,ridge,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,
+replication_g065,soft_corner,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,
+replication_g065,gradient_seed_0,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,True
+replication_g065,gradient_seed_1,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,True
+replication_g065,gradient_seed_2,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,True
+replication_g066,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g066,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g066,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g066,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g066,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g066,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g067,proxy,0,0,0,0,0,"[0, 2]",0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,
+replication_g067,ridge,0,0,0,0,0,"[0, 2]",0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,
+replication_g067,soft_corner,0,0,0,0,0,"[0, 2]",0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,
+replication_g067,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,True
+replication_g067,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,True
+replication_g067,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,True
+replication_g068,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g068,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g068,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g068,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g068,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g068,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g069,proxy,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g069,ridge,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g069,soft_corner,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g069,gradient_seed_0,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g069,gradient_seed_1,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g069,gradient_seed_2,0,0,0,0,2,[2],0.85,0.8099999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g070,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g070,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g070,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g070,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g070,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g070,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g071,proxy,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g071,ridge,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g071,soft_corner,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g071,gradient_seed_0,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g071,gradient_seed_1,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g071,gradient_seed_2,0,0,0,0,2,[2],0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g072,proxy,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g072,ridge,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g072,soft_corner,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g072,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g072,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g072,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g073,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g073,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g073,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g073,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g073,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g073,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g074,proxy,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g074,ridge,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g074,soft_corner,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g074,gradient_seed_0,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g074,gradient_seed_1,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g074,gradient_seed_2,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g075,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g075,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g075,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g075,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g075,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g075,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g076,proxy,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g076,ridge,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g076,soft_corner,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g076,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g076,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g076,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g077,proxy,0,0,0,0,0,[0],0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,
+replication_g077,ridge,0,0,0,0,0,[0],0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,
+replication_g077,soft_corner,0,0,0,0,0,[0],0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,
+replication_g077,gradient_seed_0,0,0,0,0,0,[0],0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,True
+replication_g077,gradient_seed_1,0,0,0,0,0,[0],0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,True
+replication_g077,gradient_seed_2,0,0,0,0,0,[0],0.9499999999999998,0.9499999999999998,0.0,True,True,False,False,False,True
+replication_g078,proxy,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g078,ridge,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g078,soft_corner,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g078,gradient_seed_0,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g078,gradient_seed_1,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g078,gradient_seed_2,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g079,proxy,0,0,0,0,3,[3],0.81,0.76,0.050000000000000044,False,False,True,False,False,
+replication_g079,ridge,0,0,0,0,3,[3],0.81,0.76,0.050000000000000044,False,False,True,False,False,
+replication_g079,soft_corner,0,0,0,0,3,[3],0.81,0.76,0.050000000000000044,False,False,True,False,False,
+replication_g079,gradient_seed_0,0,0,0,0,3,[3],0.81,0.76,0.050000000000000044,False,False,True,False,False,True
+replication_g079,gradient_seed_1,0,0,0,0,3,[3],0.81,0.76,0.050000000000000044,False,False,True,False,False,True
+replication_g079,gradient_seed_2,0,0,0,0,3,[3],0.81,0.76,0.050000000000000044,False,False,True,False,False,True
+replication_g080,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g080,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g080,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g080,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g080,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g080,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g081,proxy,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g081,ridge,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g081,soft_corner,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g081,gradient_seed_0,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g081,gradient_seed_1,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g081,gradient_seed_2,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g082,proxy,0,0,0,0,1,[1],0.81,0.77,0.040000000000000036,False,False,True,False,False,
+replication_g082,ridge,0,0,0,0,1,[1],0.81,0.77,0.040000000000000036,False,False,True,False,False,
+replication_g082,soft_corner,0,0,0,0,1,[1],0.81,0.77,0.040000000000000036,False,False,True,False,False,
+replication_g082,gradient_seed_0,0,0,0,0,1,[1],0.81,0.77,0.040000000000000036,False,False,True,False,False,True
+replication_g082,gradient_seed_1,0,0,0,0,1,[1],0.81,0.77,0.040000000000000036,False,False,True,False,False,True
+replication_g082,gradient_seed_2,0,0,0,0,1,[1],0.81,0.77,0.040000000000000036,False,False,True,False,False,True
+replication_g083,proxy,0,0,0,0,2,[2],0.9099999999999998,0.8799999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g083,ridge,0,0,0,0,2,[2],0.9099999999999998,0.8799999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g083,soft_corner,0,0,0,0,2,[2],0.9099999999999998,0.8799999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g083,gradient_seed_0,0,0,0,0,2,[2],0.9099999999999998,0.8799999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g083,gradient_seed_1,0,0,0,0,2,[2],0.9099999999999998,0.8799999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g083,gradient_seed_2,0,0,0,0,2,[2],0.9099999999999998,0.8799999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g084,proxy,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g084,ridge,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g084,soft_corner,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g084,gradient_seed_0,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g084,gradient_seed_1,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g084,gradient_seed_2,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g085,proxy,0,0,0,0,2,[2],0.77,0.73,0.040000000000000036,False,False,True,False,False,
+replication_g085,ridge,0,0,0,0,2,[2],0.77,0.73,0.040000000000000036,False,False,True,False,False,
+replication_g085,soft_corner,0,0,0,0,2,[2],0.77,0.73,0.040000000000000036,False,False,True,False,False,
+replication_g085,gradient_seed_0,0,0,0,0,2,[2],0.77,0.73,0.040000000000000036,False,False,True,False,False,True
+replication_g085,gradient_seed_1,0,0,0,0,2,[2],0.77,0.73,0.040000000000000036,False,False,True,False,False,True
+replication_g085,gradient_seed_2,0,0,0,0,2,[2],0.77,0.73,0.040000000000000036,False,False,True,False,False,True
+replication_g086,proxy,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g086,ridge,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g086,soft_corner,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g086,gradient_seed_0,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g086,gradient_seed_1,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g086,gradient_seed_2,0,0,0,0,1,[1],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g087,proxy,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g087,ridge,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g087,soft_corner,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g087,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g087,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g087,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g088,proxy,0,0,0,0,2,[2],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,
+replication_g088,ridge,0,0,0,0,2,[2],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,
+replication_g088,soft_corner,0,0,0,0,2,[2],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,
+replication_g088,gradient_seed_0,0,0,0,0,2,[2],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,True
+replication_g088,gradient_seed_1,0,0,0,0,2,[2],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,True
+replication_g088,gradient_seed_2,0,0,0,0,2,[2],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,True
+replication_g089,proxy,0,0,0,0,3,[3],0.96,0.8899999999999999,0.07000000000000006,False,False,True,False,False,
+replication_g089,ridge,0,0,0,0,3,[3],0.96,0.8899999999999999,0.07000000000000006,False,False,True,False,False,
+replication_g089,soft_corner,0,0,0,0,3,[3],0.96,0.8899999999999999,0.07000000000000006,False,False,True,False,False,
+replication_g089,gradient_seed_0,0,0,0,0,3,[3],0.96,0.8899999999999999,0.07000000000000006,False,False,True,False,False,True
+replication_g089,gradient_seed_1,0,0,0,0,3,[3],0.96,0.8899999999999999,0.07000000000000006,False,False,True,False,False,True
+replication_g089,gradient_seed_2,0,0,0,0,3,[3],0.96,0.8899999999999999,0.07000000000000006,False,False,True,False,False,True
+replication_g090,proxy,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g090,ridge,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g090,soft_corner,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g090,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g090,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g090,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g091,proxy,0,0,0,0,3,[3],0.8499999999999999,0.77,0.07999999999999985,False,False,True,False,False,
+replication_g091,ridge,0,0,0,0,3,[3],0.8499999999999999,0.77,0.07999999999999985,False,False,True,False,False,
+replication_g091,soft_corner,0,0,0,0,3,[3],0.8499999999999999,0.77,0.07999999999999985,False,False,True,False,False,
+replication_g091,gradient_seed_0,0,0,0,0,3,[3],0.8499999999999999,0.77,0.07999999999999985,False,False,True,False,False,True
+replication_g091,gradient_seed_1,0,0,0,0,3,[3],0.8499999999999999,0.77,0.07999999999999985,False,False,True,False,False,True
+replication_g091,gradient_seed_2,0,0,0,0,3,[3],0.8499999999999999,0.77,0.07999999999999985,False,False,True,False,False,True
+replication_g092,proxy,0,0,0,0,1,"[1, 3]",0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g092,ridge,0,0,0,0,1,"[1, 3]",0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g092,soft_corner,0,0,0,0,1,"[1, 3]",0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g092,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g092,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g092,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.8799999999999999,0.8399999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g093,proxy,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,
+replication_g093,ridge,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,
+replication_g093,soft_corner,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,
+replication_g093,gradient_seed_0,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,True
+replication_g093,gradient_seed_1,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,True
+replication_g093,gradient_seed_2,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,True
+replication_g094,proxy,0,0,0,0,3,[3],0.8699999999999999,0.8099999999999999,0.05999999999999994,False,False,True,False,False,
+replication_g094,ridge,0,0,0,0,3,[3],0.8699999999999999,0.8099999999999999,0.05999999999999994,False,False,True,False,False,
+replication_g094,soft_corner,0,0,0,0,3,[3],0.8699999999999999,0.8099999999999999,0.05999999999999994,False,False,True,False,False,
+replication_g094,gradient_seed_0,0,0,0,0,3,[3],0.8699999999999999,0.8099999999999999,0.05999999999999994,False,False,True,False,False,True
+replication_g094,gradient_seed_1,0,0,0,0,3,[3],0.8699999999999999,0.8099999999999999,0.05999999999999994,False,False,True,False,False,True
+replication_g094,gradient_seed_2,0,0,0,0,3,[3],0.8699999999999999,0.8099999999999999,0.05999999999999994,False,False,True,False,False,True
+replication_g095,proxy,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g095,ridge,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g095,soft_corner,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g095,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g095,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g095,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g096,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g096,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g096,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g096,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g096,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g096,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g097,proxy,0,0,0,0,2,[2],0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g097,ridge,0,0,0,0,2,[2],0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g097,soft_corner,0,0,0,0,2,[2],0.89,0.85,0.040000000000000036,False,False,True,False,False,
+replication_g097,gradient_seed_0,0,0,0,0,2,[2],0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g097,gradient_seed_1,0,0,0,0,2,[2],0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g097,gradient_seed_2,0,0,0,0,2,[2],0.89,0.85,0.040000000000000036,False,False,True,False,False,True
+replication_g098,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g098,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g098,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g098,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g098,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g098,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g099,proxy,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g099,ridge,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g099,soft_corner,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g099,gradient_seed_0,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g099,gradient_seed_1,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g099,gradient_seed_2,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g100,proxy,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,
+replication_g100,ridge,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,
+replication_g100,soft_corner,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,
+replication_g100,gradient_seed_0,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,True
+replication_g100,gradient_seed_1,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,True
+replication_g100,gradient_seed_2,0,0,0,0,3,[3],0.89,0.8399999999999999,0.050000000000000155,False,False,True,False,False,True
+replication_g101,proxy,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,
+replication_g101,ridge,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,
+replication_g101,soft_corner,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,
+replication_g101,gradient_seed_0,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,True
+replication_g101,gradient_seed_1,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,True
+replication_g101,gradient_seed_2,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,True
+replication_g102,proxy,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g102,ridge,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g102,soft_corner,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,
+replication_g102,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g102,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g102,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.84,0.009999999999999898,False,False,True,False,False,True
+replication_g103,proxy,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g103,ridge,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g103,soft_corner,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g103,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g103,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g103,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g104,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g104,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g104,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g104,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g104,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g104,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g105,proxy,0,0,0,0,0,"[0, 1]",0.73,0.73,0.0,True,True,False,False,False,
+replication_g105,ridge,0,0,0,0,0,"[0, 1]",0.73,0.73,0.0,True,True,False,False,False,
+replication_g105,soft_corner,0,0,0,0,0,"[0, 1]",0.73,0.73,0.0,True,True,False,False,False,
+replication_g105,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.73,0.73,0.0,True,True,False,False,False,True
+replication_g105,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.73,0.73,0.0,True,True,False,False,False,True
+replication_g105,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.73,0.73,0.0,True,True,False,False,False,True
+replication_g106,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g106,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g106,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g106,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g106,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g106,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g107,proxy,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,
+replication_g107,ridge,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,
+replication_g107,soft_corner,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,
+replication_g107,gradient_seed_0,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,True
+replication_g107,gradient_seed_1,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,True
+replication_g107,gradient_seed_2,0,0,0,0,0,[0],0.77,0.77,0.0,True,True,False,False,False,True
+replication_g108,proxy,0,0,0,0,2,[2],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g108,ridge,0,0,0,0,2,[2],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g108,soft_corner,0,0,0,0,2,[2],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g108,gradient_seed_0,0,0,0,0,2,[2],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g108,gradient_seed_1,0,0,0,0,2,[2],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g108,gradient_seed_2,0,0,0,0,2,[2],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g109,proxy,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g109,ridge,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g109,soft_corner,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g109,gradient_seed_0,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g109,gradient_seed_1,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g109,gradient_seed_2,0,0,0,0,0,[0],0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g110,proxy,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g110,ridge,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g110,soft_corner,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g110,gradient_seed_0,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g110,gradient_seed_1,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g110,gradient_seed_2,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g111,proxy,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g111,ridge,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g111,soft_corner,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g111,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g111,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g111,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g112,proxy,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g112,ridge,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g112,soft_corner,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g112,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g112,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g112,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g113,proxy,0,0,0,0,2,"[2, 3]",0.9299999999999998,0.8899999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g113,ridge,0,0,0,0,2,"[2, 3]",0.9299999999999998,0.8899999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g113,soft_corner,0,0,0,0,2,"[2, 3]",0.9299999999999998,0.8899999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g113,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.9299999999999998,0.8899999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g113,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.9299999999999998,0.8899999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g113,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.9299999999999998,0.8899999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g114,proxy,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g114,ridge,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g114,soft_corner,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g114,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g114,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g114,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g115,proxy,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g115,ridge,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g115,soft_corner,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g115,gradient_seed_0,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g115,gradient_seed_1,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g115,gradient_seed_2,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g116,proxy,0,0,0,0,3,[3],0.96,0.9199999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g116,ridge,0,0,0,0,3,[3],0.96,0.9199999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g116,soft_corner,0,0,0,0,3,[3],0.96,0.9199999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g116,gradient_seed_0,0,0,0,0,3,[3],0.96,0.9199999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g116,gradient_seed_1,0,0,0,0,3,[3],0.96,0.9199999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g116,gradient_seed_2,0,0,0,0,3,[3],0.96,0.9199999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g117,proxy,0,0,0,0,2,[2],0.8399999999999999,0.8099999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g117,ridge,0,0,0,0,2,[2],0.8399999999999999,0.8099999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g117,soft_corner,0,0,0,0,2,[2],0.8399999999999999,0.8099999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g117,gradient_seed_0,0,0,0,0,2,[2],0.8399999999999999,0.8099999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g117,gradient_seed_1,0,0,0,0,2,[2],0.8399999999999999,0.8099999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g117,gradient_seed_2,0,0,0,0,2,[2],0.8399999999999999,0.8099999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g118,proxy,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,
+replication_g118,ridge,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,
+replication_g118,soft_corner,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,
+replication_g118,gradient_seed_0,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,True
+replication_g118,gradient_seed_1,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,True
+replication_g118,gradient_seed_2,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,True
+replication_g119,proxy,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g119,ridge,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g119,soft_corner,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g119,gradient_seed_0,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g119,gradient_seed_1,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g119,gradient_seed_2,0,0,0,0,2,[2],0.8899999999999999,0.8799999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g120,proxy,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g120,ridge,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g120,soft_corner,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,
+replication_g120,gradient_seed_0,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g120,gradient_seed_1,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g120,gradient_seed_2,0,0,0,0,0,[0],0.76,0.76,0.0,True,True,False,False,False,True
+replication_g121,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g121,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g121,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g121,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g121,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g121,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g122,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g122,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g122,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g122,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g122,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g122,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g123,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g123,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g123,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g123,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g123,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g123,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g124,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g124,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g124,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g124,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g124,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g124,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g125,proxy,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g125,ridge,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g125,soft_corner,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,
+replication_g125,gradient_seed_0,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g125,gradient_seed_1,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g125,gradient_seed_2,0,0,0,0,0,[0],0.8499999999999999,0.8499999999999999,0.0,True,True,False,False,False,True
+replication_g126,proxy,0,0,0,0,0,"[0, 2]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g126,ridge,0,0,0,0,0,"[0, 2]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g126,soft_corner,0,0,0,0,0,"[0, 2]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,
+replication_g126,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g126,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g126,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.9199999999999999,0.9199999999999999,0.0,True,True,False,False,False,True
+replication_g127,proxy,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g127,ridge,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g127,soft_corner,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g127,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g127,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g127,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g128,proxy,0,0,0,0,2,[2],0.8399999999999999,0.83,0.009999999999999898,False,False,True,False,False,
+replication_g128,ridge,0,0,0,0,2,[2],0.8399999999999999,0.83,0.009999999999999898,False,False,True,False,False,
+replication_g128,soft_corner,0,0,0,0,2,[2],0.8399999999999999,0.83,0.009999999999999898,False,False,True,False,False,
+replication_g128,gradient_seed_0,0,0,0,0,2,[2],0.8399999999999999,0.83,0.009999999999999898,False,False,True,False,False,True
+replication_g128,gradient_seed_1,0,0,0,0,2,[2],0.8399999999999999,0.83,0.009999999999999898,False,False,True,False,False,True
+replication_g128,gradient_seed_2,0,0,0,0,2,[2],0.8399999999999999,0.83,0.009999999999999898,False,False,True,False,False,True
+replication_g129,proxy,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g129,ridge,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g129,soft_corner,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g129,gradient_seed_0,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g129,gradient_seed_1,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g129,gradient_seed_2,0,0,0,0,2,[2],0.9199999999999998,0.8799999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g130,proxy,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,
+replication_g130,ridge,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,
+replication_g130,soft_corner,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,
+replication_g130,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,True
+replication_g130,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,True
+replication_g130,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8699999999999999,0.8699999999999999,0.0,True,True,False,False,False,True
+replication_g131,proxy,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g131,ridge,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g131,soft_corner,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g131,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g131,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g131,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g132,proxy,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g132,ridge,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g132,soft_corner,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g132,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g132,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g132,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.9199999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g133,proxy,0,0,0,0,0,[0],0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g133,ridge,0,0,0,0,0,[0],0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g133,soft_corner,0,0,0,0,0,[0],0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,
+replication_g133,gradient_seed_0,0,0,0,0,0,[0],0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g133,gradient_seed_1,0,0,0,0,0,[0],0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g133,gradient_seed_2,0,0,0,0,0,[0],0.7599999999999999,0.7599999999999999,0.0,True,True,False,False,False,True
+replication_g134,proxy,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,
+replication_g134,ridge,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,
+replication_g134,soft_corner,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,
+replication_g134,gradient_seed_0,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,True
+replication_g134,gradient_seed_1,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,True
+replication_g134,gradient_seed_2,0,0,0,0,0,[0],0.85,0.85,0.0,True,True,False,False,False,True
+replication_g135,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g135,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g135,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g135,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g135,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g135,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g136,proxy,0,0,0,0,0,"[0, 2]",0.83,0.83,0.0,True,True,False,False,False,
+replication_g136,ridge,0,0,0,0,0,"[0, 2]",0.83,0.83,0.0,True,True,False,False,False,
+replication_g136,soft_corner,0,0,0,0,0,"[0, 2]",0.83,0.83,0.0,True,True,False,False,False,
+replication_g136,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.83,0.83,0.0,True,True,False,False,False,True
+replication_g136,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.83,0.83,0.0,True,True,False,False,False,True
+replication_g136,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.83,0.83,0.0,True,True,False,False,False,True
+replication_g137,proxy,0,0,0,0,3,"[1, 3]",0.88,0.8399999999999999,0.04000000000000015,False,False,True,False,False,
+replication_g137,ridge,0,0,0,0,3,"[1, 3]",0.88,0.8399999999999999,0.04000000000000015,False,False,True,False,False,
+replication_g137,soft_corner,0,0,0,0,3,"[1, 3]",0.88,0.8399999999999999,0.04000000000000015,False,False,True,False,False,
+replication_g137,gradient_seed_0,0,0,0,0,3,"[1, 3]",0.88,0.8399999999999999,0.04000000000000015,False,False,True,False,False,True
+replication_g137,gradient_seed_1,0,0,0,0,3,"[1, 3]",0.88,0.8399999999999999,0.04000000000000015,False,False,True,False,False,True
+replication_g137,gradient_seed_2,0,0,0,0,3,"[1, 3]",0.88,0.8399999999999999,0.04000000000000015,False,False,True,False,False,True
+replication_g138,proxy,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g138,ridge,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g138,soft_corner,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g138,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g138,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g138,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g139,proxy,0,0,0,0,0,"[0, 1]",0.8899999999999999,0.8899999999999999,0.0,True,True,False,False,False,
+replication_g139,ridge,0,0,0,0,0,"[0, 1]",0.8899999999999999,0.8899999999999999,0.0,True,True,False,False,False,
+replication_g139,soft_corner,0,0,0,0,0,"[0, 1]",0.8899999999999999,0.8899999999999999,0.0,True,True,False,False,False,
+replication_g139,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8899999999999999,0.8899999999999999,0.0,True,True,False,False,False,True
+replication_g139,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8899999999999999,0.8899999999999999,0.0,True,True,False,False,False,True
+replication_g139,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8899999999999999,0.8899999999999999,0.0,True,True,False,False,False,True
+replication_g140,proxy,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,
+replication_g140,ridge,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,
+replication_g140,soft_corner,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,
+replication_g140,gradient_seed_0,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,True
+replication_g140,gradient_seed_1,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,True
+replication_g140,gradient_seed_2,0,0,0,0,0,[0],0.84,0.84,0.0,True,True,False,False,False,True
+replication_g141,proxy,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g141,ridge,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g141,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g141,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g141,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g141,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g142,proxy,0,0,0,0,0,"[0, 1]",0.89,0.89,0.0,True,True,False,False,False,
+replication_g142,ridge,0,0,0,0,0,"[0, 1]",0.89,0.89,0.0,True,True,False,False,False,
+replication_g142,soft_corner,0,0,0,0,0,"[0, 1]",0.89,0.89,0.0,True,True,False,False,False,
+replication_g142,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.89,0.89,0.0,True,True,False,False,False,True
+replication_g142,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.89,0.89,0.0,True,True,False,False,False,True
+replication_g142,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.89,0.89,0.0,True,True,False,False,False,True
+replication_g143,proxy,0,0,0,0,2,[2],0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g143,ridge,0,0,0,0,2,[2],0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g143,soft_corner,0,0,0,0,2,[2],0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,
+replication_g143,gradient_seed_0,0,0,0,0,2,[2],0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g143,gradient_seed_1,0,0,0,0,2,[2],0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g143,gradient_seed_2,0,0,0,0,2,[2],0.8099999999999999,0.7999999999999999,0.010000000000000009,False,False,True,False,False,True
+replication_g144,proxy,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,
+replication_g144,ridge,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,
+replication_g144,soft_corner,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,
+replication_g144,gradient_seed_0,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,True
+replication_g144,gradient_seed_1,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,True
+replication_g144,gradient_seed_2,0,0,0,0,2,[2],0.85,0.8399999999999999,0.01000000000000012,False,False,True,False,False,True
+replication_g145,proxy,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g145,ridge,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g145,soft_corner,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,
+replication_g145,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g145,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g145,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8299999999999998,0.8299999999999998,0.0,True,True,False,False,False,True
+replication_g146,proxy,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g146,ridge,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g146,soft_corner,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g146,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g146,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g146,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g147,proxy,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,
+replication_g147,ridge,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,
+replication_g147,soft_corner,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,
+replication_g147,gradient_seed_0,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,True
+replication_g147,gradient_seed_1,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,True
+replication_g147,gradient_seed_2,0,0,0,0,2,[2],0.85,0.84,0.010000000000000009,False,False,True,False,False,True
+replication_g148,proxy,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g148,ridge,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g148,soft_corner,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g148,gradient_seed_0,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g148,gradient_seed_1,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g148,gradient_seed_2,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g149,proxy,0,0,0,0,3,[3],0.97,0.8899999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g149,ridge,0,0,0,0,3,[3],0.97,0.8899999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g149,soft_corner,0,0,0,0,3,[3],0.97,0.8899999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g149,gradient_seed_0,0,0,0,0,3,[3],0.97,0.8899999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g149,gradient_seed_1,0,0,0,0,3,[3],0.97,0.8899999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g149,gradient_seed_2,0,0,0,0,3,[3],0.97,0.8899999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g150,proxy,0,0,0,0,2,[2],0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g150,ridge,0,0,0,0,2,[2],0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g150,soft_corner,0,0,0,0,2,[2],0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g150,gradient_seed_0,0,0,0,0,2,[2],0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g150,gradient_seed_1,0,0,0,0,2,[2],0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g150,gradient_seed_2,0,0,0,0,2,[2],0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g151,proxy,0,0,0,0,0,"[0, 1]",0.9199999999999998,0.9199999999999998,0.0,True,True,False,False,False,
+replication_g151,ridge,0,0,0,0,0,"[0, 1]",0.9199999999999998,0.9199999999999998,0.0,True,True,False,False,False,
+replication_g151,soft_corner,0,0,0,0,0,"[0, 1]",0.9199999999999998,0.9199999999999998,0.0,True,True,False,False,False,
+replication_g151,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.9199999999999998,0.9199999999999998,0.0,True,True,False,False,False,True
+replication_g151,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.9199999999999998,0.9199999999999998,0.0,True,True,False,False,False,True
+replication_g151,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.9199999999999998,0.9199999999999998,0.0,True,True,False,False,False,True
+replication_g152,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g152,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g152,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g152,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g152,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g152,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g153,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g153,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g153,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g153,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g153,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g153,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g154,proxy,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g154,ridge,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g154,soft_corner,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g154,gradient_seed_0,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g154,gradient_seed_1,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g154,gradient_seed_2,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g155,proxy,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g155,ridge,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g155,soft_corner,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g155,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g155,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g155,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g156,proxy,0,0,0,0,3,[3],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g156,ridge,0,0,0,0,3,[3],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g156,soft_corner,0,0,0,0,3,[3],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g156,gradient_seed_0,0,0,0,0,3,[3],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g156,gradient_seed_1,0,0,0,0,3,[3],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g156,gradient_seed_2,0,0,0,0,3,[3],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g157,proxy,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g157,ridge,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g157,soft_corner,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g157,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g157,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g157,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8099999999999999,0.7699999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g158,proxy,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g158,ridge,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g158,soft_corner,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,
+replication_g158,gradient_seed_0,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g158,gradient_seed_1,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g158,gradient_seed_2,0,0,0,0,2,[2],0.9199999999999999,0.9099999999999998,0.01000000000000012,False,False,True,False,False,True
+replication_g159,proxy,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g159,ridge,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g159,soft_corner,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g159,gradient_seed_0,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g159,gradient_seed_1,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g159,gradient_seed_2,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g160,proxy,0,0,0,0,3,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g160,ridge,0,0,0,0,3,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g160,soft_corner,0,0,0,0,3,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g160,gradient_seed_0,0,0,0,0,3,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g160,gradient_seed_1,0,0,0,0,3,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g160,gradient_seed_2,0,0,0,0,3,"[0, 1, 2, 3]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g161,proxy,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g161,ridge,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g161,soft_corner,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,
+replication_g161,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g161,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g161,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.7699999999999999,0.7699999999999999,0.0,True,True,False,False,False,True
+replication_g162,proxy,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g162,ridge,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g162,soft_corner,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g162,gradient_seed_0,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g162,gradient_seed_1,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g162,gradient_seed_2,0,0,0,0,2,"[0, 2]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g163,proxy,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g163,ridge,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g163,soft_corner,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g163,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g163,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g163,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g164,proxy,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g164,ridge,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g164,soft_corner,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,
+replication_g164,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g164,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g164,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.8799999999999999,0.8799999999999999,0.0,True,True,False,False,False,True
+replication_g165,proxy,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g165,ridge,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g165,soft_corner,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,
+replication_g165,gradient_seed_0,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g165,gradient_seed_1,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g165,gradient_seed_2,0,0,0,0,3,[3],0.8799999999999999,0.8099999999999999,0.06999999999999995,False,False,True,False,False,True
+replication_g166,proxy,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g166,ridge,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g166,soft_corner,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g166,gradient_seed_0,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g166,gradient_seed_1,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g166,gradient_seed_2,0,0,0,0,1,[1],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g167,proxy,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g167,ridge,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g167,soft_corner,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,
+replication_g167,gradient_seed_0,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g167,gradient_seed_1,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g167,gradient_seed_2,0,0,0,0,3,[3],0.9299999999999999,0.8499999999999999,0.08000000000000007,False,False,True,False,False,True
+replication_g168,proxy,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g168,ridge,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g168,soft_corner,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g168,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g168,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g168,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g169,proxy,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g169,ridge,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g169,soft_corner,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g169,gradient_seed_0,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g169,gradient_seed_1,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g169,gradient_seed_2,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g170,proxy,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g170,ridge,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g170,soft_corner,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,
+replication_g170,gradient_seed_0,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g170,gradient_seed_1,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g170,gradient_seed_2,0,0,0,0,3,[3],0.8899999999999999,0.8099999999999999,0.07999999999999996,False,False,True,False,False,True
+replication_g171,proxy,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g171,ridge,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g171,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,
+replication_g171,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g171,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g171,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.84,0.039999999999999925,False,False,True,False,False,True
+replication_g172,proxy,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g172,ridge,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g172,soft_corner,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g172,gradient_seed_0,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g172,gradient_seed_1,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g172,gradient_seed_2,0,0,0,0,2,[2],0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g173,proxy,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g173,ridge,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g173,soft_corner,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g173,gradient_seed_0,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g173,gradient_seed_1,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g173,gradient_seed_2,0,0,0,0,2,[2],0.8899999999999999,0.8499999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g174,proxy,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g174,ridge,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g174,soft_corner,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g174,gradient_seed_0,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g174,gradient_seed_1,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g174,gradient_seed_2,0,0,0,0,0,[0],0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g175,proxy,0,0,0,0,3,"[1, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g175,ridge,0,0,0,0,3,"[1, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g175,soft_corner,0,0,0,0,3,"[1, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g175,gradient_seed_0,0,0,0,0,3,"[1, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g175,gradient_seed_1,0,0,0,0,3,"[1, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g175,gradient_seed_2,0,0,0,0,3,"[1, 3]",0.9299999999999999,0.8899999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g176,proxy,0,0,0,0,2,[2],0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g176,ridge,0,0,0,0,2,[2],0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g176,soft_corner,0,0,0,0,2,[2],0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,
+replication_g176,gradient_seed_0,0,0,0,0,2,[2],0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g176,gradient_seed_1,0,0,0,0,2,[2],0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g176,gradient_seed_2,0,0,0,0,2,[2],0.8699999999999999,0.84,0.029999999999999916,False,False,True,False,False,True
+replication_g177,proxy,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g177,ridge,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g177,soft_corner,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g177,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g177,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g177,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.9199999999999999,0.8799999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g178,proxy,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g178,ridge,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g178,soft_corner,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,
+replication_g178,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g178,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g178,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.85,0.029999999999999916,False,False,True,False,False,True
+replication_g179,proxy,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,
+replication_g179,ridge,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,
+replication_g179,soft_corner,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,
+replication_g179,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,True
+replication_g179,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,True
+replication_g179,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8099999999999998,0.8099999999999998,0.0,True,True,False,False,False,True
+replication_g180,proxy,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g180,ridge,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g180,soft_corner,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,
+replication_g180,gradient_seed_0,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g180,gradient_seed_1,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g180,gradient_seed_2,0,0,0,0,0,"[0, 1]",0.8099999999999999,0.8099999999999999,0.0,True,True,False,False,False,True
+replication_g181,proxy,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g181,ridge,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g181,soft_corner,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,
+replication_g181,gradient_seed_0,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g181,gradient_seed_1,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g181,gradient_seed_2,0,0,0,0,2,[2],0.8499999999999999,0.8099999999999999,0.039999999999999925,False,False,True,False,False,True
+replication_g182,proxy,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,
+replication_g182,ridge,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,
+replication_g182,soft_corner,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,
+replication_g182,gradient_seed_0,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,True
+replication_g182,gradient_seed_1,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,True
+replication_g182,gradient_seed_2,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,True
+replication_g183,proxy,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,
+replication_g183,ridge,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,
+replication_g183,soft_corner,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,
+replication_g183,gradient_seed_0,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,True
+replication_g183,gradient_seed_1,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,True
+replication_g183,gradient_seed_2,0,0,0,0,0,[0],0.88,0.88,0.0,True,True,False,False,False,True
+replication_g184,proxy,0,0,0,0,2,"[2, 3]",0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g184,ridge,0,0,0,0,2,"[2, 3]",0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g184,soft_corner,0,0,0,0,2,"[2, 3]",0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g184,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g184,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g184,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g185,proxy,0,0,0,0,1,[1],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,
+replication_g185,ridge,0,0,0,0,1,[1],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,
+replication_g185,soft_corner,0,0,0,0,1,[1],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,
+replication_g185,gradient_seed_0,0,0,0,0,1,[1],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,True
+replication_g185,gradient_seed_1,0,0,0,0,1,[1],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,True
+replication_g185,gradient_seed_2,0,0,0,0,1,[1],0.8099999999999999,0.77,0.039999999999999925,False,False,True,False,False,True
+replication_g186,proxy,0,0,0,0,2,[2],0.9499999999999998,0.9199999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g186,ridge,0,0,0,0,2,[2],0.9499999999999998,0.9199999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g186,soft_corner,0,0,0,0,2,[2],0.9499999999999998,0.9199999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g186,gradient_seed_0,0,0,0,0,2,[2],0.9499999999999998,0.9199999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g186,gradient_seed_1,0,0,0,0,2,[2],0.9499999999999998,0.9199999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g186,gradient_seed_2,0,0,0,0,2,[2],0.9499999999999998,0.9199999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g187,proxy,0,0,0,0,2,"[2, 3]",0.84,0.8099999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g187,ridge,0,0,0,0,2,"[2, 3]",0.84,0.8099999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g187,soft_corner,0,0,0,0,2,"[2, 3]",0.84,0.8099999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g187,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.84,0.8099999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g187,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.84,0.8099999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g187,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.84,0.8099999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g188,proxy,0,0,0,0,2,"[0, 1, 2, 3]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g188,ridge,0,0,0,0,2,"[0, 1, 2, 3]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g188,soft_corner,0,0,0,0,2,"[0, 1, 2, 3]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g188,gradient_seed_0,0,0,0,0,2,"[0, 1, 2, 3]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g188,gradient_seed_1,0,0,0,0,2,"[0, 1, 2, 3]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g188,gradient_seed_2,0,0,0,0,2,"[0, 1, 2, 3]",0.89,0.8899999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g189,proxy,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g189,ridge,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g189,soft_corner,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,
+replication_g189,gradient_seed_0,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g189,gradient_seed_1,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g189,gradient_seed_2,0,0,0,0,0,"[0, 1, 2, 3]",0.84,0.84,0.0,True,True,False,False,False,True
+replication_g190,proxy,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g190,ridge,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g190,soft_corner,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,
+replication_g190,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g190,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g190,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.7999999999999999,0.7999999999999999,0.0,True,True,False,False,False,True
+replication_g191,proxy,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g191,ridge,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g191,soft_corner,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,
+replication_g191,gradient_seed_0,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g191,gradient_seed_1,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g191,gradient_seed_2,0,0,0,0,2,"[0, 2]",0.85,0.8499999999999999,1.1102230246251565e-16,False,True,False,False,False,True
+replication_g192,proxy,0,0,0,0,1,"[1, 3]",0.84,0.7999999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g192,ridge,0,0,0,0,1,"[1, 3]",0.84,0.7999999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g192,soft_corner,0,0,0,0,1,"[1, 3]",0.84,0.7999999999999999,0.040000000000000036,False,False,True,False,False,
+replication_g192,gradient_seed_0,0,0,0,0,1,"[1, 3]",0.84,0.7999999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g192,gradient_seed_1,0,0,0,0,1,"[1, 3]",0.84,0.7999999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g192,gradient_seed_2,0,0,0,0,1,"[1, 3]",0.84,0.7999999999999999,0.040000000000000036,False,False,True,False,False,True
+replication_g193,proxy,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g193,ridge,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g193,soft_corner,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g193,gradient_seed_0,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g193,gradient_seed_1,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g193,gradient_seed_2,0,0,0,0,1,[1],0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g194,proxy,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g194,ridge,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g194,soft_corner,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g194,gradient_seed_0,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g194,gradient_seed_1,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g194,gradient_seed_2,0,0,0,0,2,"[2, 3]",0.8799999999999999,0.8499999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g195,proxy,0,0,0,0,1,[1],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g195,ridge,0,0,0,0,1,[1],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g195,soft_corner,0,0,0,0,1,[1],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,
+replication_g195,gradient_seed_0,0,0,0,0,1,[1],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g195,gradient_seed_1,0,0,0,0,1,[1],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g195,gradient_seed_2,0,0,0,0,1,[1],0.9199999999999998,0.8899999999999999,0.029999999999999916,False,False,True,False,False,True
+replication_g196,proxy,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,
+replication_g196,ridge,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,
+replication_g196,soft_corner,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,
+replication_g196,gradient_seed_0,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,True
+replication_g196,gradient_seed_1,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,True
+replication_g196,gradient_seed_2,0,0,0,0,0,[0],0.73,0.73,0.0,True,True,False,False,False,True
+replication_g197,proxy,0,0,0,0,0,[0],0.8399999999999999,0.8399999999999999,0.0,True,True,False,False,False,
+replication_g197,ridge,0,0,0,0,0,[0],0.8399999999999999,0.8399999999999999,0.0,True,True,False,False,False,
+replication_g197,soft_corner,0,0,0,0,0,[0],0.8399999999999999,0.8399999999999999,0.0,True,True,False,False,False,
+replication_g197,gradient_seed_0,0,0,0,0,0,[0],0.8399999999999999,0.8399999999999999,0.0,True,True,False,False,False,True
+replication_g197,gradient_seed_1,0,0,0,0,0,[0],0.8399999999999999,0.8399999999999999,0.0,True,True,False,False,False,True
+replication_g197,gradient_seed_2,0,0,0,0,0,[0],0.8399999999999999,0.8399999999999999,0.0,True,True,False,False,False,True
+replication_g198,proxy,0,0,0,0,0,"[0, 2]",0.7899999999999999,0.7899999999999999,0.0,True,True,False,False,False,
+replication_g198,ridge,0,0,0,0,0,"[0, 2]",0.7899999999999999,0.7899999999999999,0.0,True,True,False,False,False,
+replication_g198,soft_corner,0,0,0,0,0,"[0, 2]",0.7899999999999999,0.7899999999999999,0.0,True,True,False,False,False,
+replication_g198,gradient_seed_0,0,0,0,0,0,"[0, 2]",0.7899999999999999,0.7899999999999999,0.0,True,True,False,False,False,True
+replication_g198,gradient_seed_1,0,0,0,0,0,"[0, 2]",0.7899999999999999,0.7899999999999999,0.0,True,True,False,False,False,True
+replication_g198,gradient_seed_2,0,0,0,0,0,"[0, 2]",0.7899999999999999,0.7899999999999999,0.0,True,True,False,False,False,True
+replication_g199,proxy,0,0,0,0,1,[1],0.7999999999999999,0.7699999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g199,ridge,0,0,0,0,1,[1],0.7999999999999999,0.7699999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g199,soft_corner,0,0,0,0,1,[1],0.7999999999999999,0.7699999999999999,0.030000000000000027,False,False,True,False,False,
+replication_g199,gradient_seed_0,0,0,0,0,1,[1],0.7999999999999999,0.7699999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g199,gradient_seed_1,0,0,0,0,1,[1],0.7999999999999999,0.7699999999999999,0.030000000000000027,False,False,True,False,False,True
+replication_g199,gradient_seed_2,0,0,0,0,1,[1],0.7999999999999999,0.7699999999999999,0.030000000000000027,False,False,True,False,False,True
