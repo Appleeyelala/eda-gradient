@@ -23,7 +23,10 @@ class Builder(unittest.TestCase):
    self.assertEqual(len(g['candidates']),4); self.assertTrue(all(c['legal_extraction'] and c['cec'] for c in g['candidates']))
    for c in g['candidates']: tops.setdefault(c['topology_hash'],set()).add(g['split'])
   self.assertTrue(all(len(x)==1 for x in funcs.values()));self.assertTrue(all(len(x)==1 for x in tops.values()))
-  self.assertFalse((ROOT/'artifacts/m4_4b1/final_test_mapping.csv').exists())
+  final_mapping=ROOT/'artifacts/m4_4b1/final_test_mapping.csv'
+  if final_mapping.exists():
+   freeze=json.loads((ROOT/'artifacts/m4_4b2/model_freeze.json').read_text())
+   self.assertEqual(freeze['benchmark_lock_fingerprint'],'e6a6cca1ced30c94f8641b2a4cb85a3fa48885c4a8be9f2fe9a8079d0f53034f')
   final=[x for x in csv.DictReader((ROOT/'reports/m4_4b1_data_manifest.csv').open()) if x['split']=='final_test'];self.assertEqual(len(final),400);self.assertTrue(all(not x['abc_mapped_area'] for x in final))
  def test_corrected_counter_and_negative_fixture_are_preserved(self):
   rows=list(csv.DictReader((ROOT/'artifacts/m4_4b1/development_mapping.csv').open()));self.assertEqual(len(rows),400);self.assertTrue(all(0 <= int(x['cut_count_corrected']) < 2**63 for x in rows))
