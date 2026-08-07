@@ -21,8 +21,9 @@ def restore_model(root, config, freeze):
     """Recover missing B2 serialized parameters only if its recorded hash matches."""
     train = load(root, "development")
     _, model = fit_predict(train, train, config["frozen_b2"]["feature_columns"], "absolute", config["frozen_b2"]["ridge_alpha"])
-    if sha(model) != freeze["model_coefficients_hash"]:
-        raise RuntimeError("cannot restore frozen B2 coefficients: model hash mismatch")
+    actual_model_hash=sha(model)
+    if actual_model_hash != freeze["model_coefficients_hash"]:
+        raise RuntimeError("cannot restore frozen B2 coefficients: expected %s, got %s" % (freeze["model_coefficients_hash"], actual_model_hash))
     if sha({"mean":model["scaler_mean"], "scale":model["scaler_scale"]}) != freeze["scaler_fingerprint"]:
         raise RuntimeError("cannot restore frozen B2 scaler: scaler hash mismatch")
     return model
