@@ -1,0 +1,13 @@
+split,config,method,mean_regret_difference_vs_proxy,ci95_low,ci95_high
+locked_validation,old_structure_absolute,predictor_greedy,0.0,0.0,0.0
+locked_validation,new_feature_absolute,predictor_greedy,0.0,0.0,0.0
+locked_validation,proxy_new_feature_absolute,predictor_greedy,0.0,0.0,0.0
+locked_validation,proxy_residual,predictor_greedy,0.0,0.0,0.0
+locked_validation,canonical_proxy,canonical_proxy_greedy,0.0,0.0,0.0
+locked_validation,proxy_new_feature_absolute,factorized_gradient,0.0,0.0,0.0
+final_test,old_structure_absolute,predictor_greedy,0.0,0.0,0.0
+final_test,new_feature_absolute,predictor_greedy,0.0,0.0,0.0
+final_test,proxy_new_feature_absolute,predictor_greedy,0.0,0.0,0.0
+final_test,proxy_residual,predictor_greedy,0.0,0.0,0.0
+final_test,canonical_proxy,canonical_proxy_greedy,0.0,0.0,0.0
+final_test,proxy_new_feature_absolute,factorized_gradient,0.0,0.0,0.0
