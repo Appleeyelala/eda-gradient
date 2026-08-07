@@ -1,0 +1,6 @@
+historical_scope,kind,overlap_count,replication_count,historical_set_checked
+legacy_50_m2,function_signature,0,200,True
+legacy_50_m2,topology_hash,0,800,True
+b1_pilot_development_validation_final,function_signature,0,200,True
+b1_pilot_development_validation_final,topology_hash,0,800,True
+b1_invalid_v1,function_signature_and_topology_hash,0,1000,True

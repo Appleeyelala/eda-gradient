@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "benchmark_id": "m4_4c1_independent_frozen_replication",
+  "groups": 200,
+  "candidates_per_group": 4,
+  "master_seed": 7444101,
+  "split_seed": 7444111,
+  "retry": {"max_attempts_per_group": 64, "policy": "increment deterministic attempt; retain every rejection"},
+  "selector": {"internal_eclasses": 2, "alternatives_per_eclass": 2, "encoding": "candidate_id=2*choice_a+choice_b"},
+  "inputs": {"min": 9, "max": 11},
+  "topology": {"min_aig_nodes": 10, "max_aig_nodes": 40, "require_group_feature_variation": true},
+  "paths": {"artifact_root": "artifacts/m4_4c1", "library": "configs/m0_asap7_subset.genlib", "library_manifest": "configs/m0_library_manifest.csv"},
+  "abc": {"binary": "/home/share/process/abc/abc", "fixed_command": "strash; map -a", "tie_tolerance": 1e-9},
+  "cec": {"command": "cec -n reference candidate", "negative_fixture": "artifacts/m0_5/cec_negative_result.json"},
+  "frozen_b2": {"model_freeze_commit": "3ff88a3047549e807404f400678282720e54074b", "evaluation_api_commit": "570a1dff794c3262fad98f80731e8bc5b69de971", "feature_columns": ["proxy_action_area", "inversion_edges", "depth"], "target": "absolute", "ridge_alpha": 1.0, "scaler": "B2 development StandardScaler, restored only after hash equality", "gradient": {"temperature": 0.08, "steps": 250, "initialization": "zero logits", "learning_rate": 0.08}, "seeds": [0, 1, 2]},
+  "bootstrap": {"seed": 7444201, "iterations": 5000},
+  "acceptance_rule": "legal/CEC/function-topology completeness/two topology hashes/pre-registered feature variation/node range only; no ABC, proxy, predictor, or gradient fields"
+}
