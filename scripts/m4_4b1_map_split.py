@@ -35,7 +35,13 @@ def write_reports(root, rows, split, eps):
  wc(p,[x for x in existing if x['split']!=split]+output)
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,required=True);ap.add_argument('--split',required=True,choices=['pilot_excluded','development','locked_validation','final_test']);ap.add_argument('--jobs',type=int,default=8);ap.add_argument('--unlock-final',action='store_true');ap.add_argument('--model-freeze-commit');ap.add_argument('--acknowledge-final-once',action='store_true');a=ap.parse_args();root=a.root.resolve();config=json.loads((root/'configs/m4_4b1_benchmark.json').read_text())
- if a.split=='final_test' and not(a.unlock_final and a.model_freeze_commit and a.acknowledge_final_once): raise SystemExit('final_test mapping is locked; require --unlock-final --model-freeze-commit COMMIT --acknowledge-final-once')
+ if a.split=='final_test':
+  if not(a.unlock_final and a.model_freeze_commit and a.acknowledge_final_once): raise SystemExit('final_test mapping is locked; require --unlock-final --model-freeze-commit COMMIT --acknowledge-final-once')
+  freeze_path=root/'artifacts/m4_4b2/model_freeze.json'
+  if not freeze_path.exists(): raise SystemExit('final_test mapping requires artifacts/m4_4b2/model_freeze.json')
+  freeze=json.loads(freeze_path.read_text())
+  if freeze.get('code_commit') != a.model_freeze_commit: raise SystemExit('final_test mapping freeze commit does not match --model-freeze-commit')
+  if freeze.get('benchmark_lock_fingerprint') != 'e6a6cca1ced30c94f8641b2a4cb85a3fa48885c4a8be9f2fe9a8079d0f53034f': raise SystemExit('final_test mapping freeze has wrong benchmark fingerprint')
  # Pilot is explicitly excluded and precedes the formal pre-ABC lock.  Every
  # formal split is verified against the immutable lock before mapping.
  if a.split != 'pilot_excluded':

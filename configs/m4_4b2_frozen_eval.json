@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "benchmark_lock_fingerprint": "e6a6cca1ced30c94f8641b2a4cb85a3fa48885c4a8be9f2fe9a8079d0f53034f",
+  "canonical_proxy": "proxy_action_area:aig_nodes_times_minimum_cell_area_0.04",
+  "tie_tolerance": 1e-9,
+  "seeds": [0, 1, 2],
+  "ridge_alpha": 1.0,
+  "scaler": "StandardScaler fit on development train rows only; transform-only elsewhere",
+  "gradient": {"temperature": 0.08, "steps": 250, "initialization": "zero logits", "learning_rate": 0.08},
+  "feature_sets": {
+    "old_structure_absolute": ["aig_nodes", "depth"],
+    "new_feature_absolute": ["inversion_edges", "depth"],
+    "proxy_new_feature_absolute": ["proxy_action_area", "inversion_edges", "depth"],
+    "proxy_residual": ["proxy_action_area", "inversion_edges", "depth"]
+  },
+  "targets": {"absolute": "abc_mapped_area", "proxy_residual": "abc_mapped_area - proxy_action_area"},
+  "validation_selection_rule": "Pre-selected main configuration: proxy_new_feature_absolute/absolute. No configuration is selected by validation metrics; validation is a one-time frozen evaluation.",
+  "final_retrain_rule": "Refit the pre-selected configuration on development plus locked_validation using only frozen columns, target, alpha, scaler and gradient settings."
+}

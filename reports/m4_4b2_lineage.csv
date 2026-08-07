@@ -1,0 +1,5 @@
+column,source,role
+abc_mapped_area,"artifacts/m4_4b1/{development,locked_validation}_mapping.csv",target/evaluation
+proxy_action_area,proxy_action_area:aig_nodes_times_minimum_cell_area_0.04,feature/baseline
+inversion_edges,locked benchmark manifest,feature
+cut_count,not read; no legacy M2 cut count,excluded
