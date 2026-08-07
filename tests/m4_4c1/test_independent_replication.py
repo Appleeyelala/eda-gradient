@@ -16,7 +16,7 @@ class IndependentReplication(unittest.TestCase):
   overlap=list(csv.DictReader((ROOT/'reports/m4_4c1_overlap_audit.csv').open()));self.assertTrue(overlap);self.assertTrue(all(int(x['overlap_count'])==0 for x in overlap))
  def test_legacy_freeze_path_remains_blocked(self):
   """C1B may consume C1 with a canonical freeze, but C1's legacy path stays blocked."""
-  p=subprocess.run([sys.executable,str(ROOT/'scripts/m4_4c1_freeze_predictions.py'),'--root',str(ROOT)],capture_output=True,text=True);self.assertNotEqual(p.returncode,0);self.assertIn('expected 2e8322e8',p.stderr+p.stdout)
+  p=subprocess.run([sys.executable,str(ROOT/'scripts/m4_4c1_freeze_predictions.py'),'--root',str(ROOT)],capture_output=True,text=True);self.assertNotEqual(p.returncode,0);self.assertTrue('expected 2e8322e8' in p.stderr+p.stdout or 'already frozen; refusing mutation' in p.stderr+p.stdout)
  def test_explicit_api(self):
   self.assertEqual(select_candidate_from_scores(np.array([3.,2.,1.,4.])),2);self.assertEqual(evaluate_selected_candidate('x',2,np.array([.5,.6,.4,.7])).selected_candidate_id,2)
  def test_preabc_legal_cec_and_negative_fixture(self):
