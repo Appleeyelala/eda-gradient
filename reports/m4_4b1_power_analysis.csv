@@ -1,0 +1,13 @@
+assumed_groups,assumed_proxy_regret_reduction,bootstrap_mean_reduction,ci95_low,ci95_high,assumption
+50,0.1,0.0019708599999999983,0.00136,0.0026200000000000004,IID resampling of development+locked-validation proxy regrets; planning only
+50,0.25,0.004888099999999998,0.0033500000000000005,0.006499999999999995,IID resampling of development+locked-validation proxy regrets; planning only
+50,0.5,0.009744000000000001,0.006599999999999999,0.012899999999999991,IID resampling of development+locked-validation proxy regrets; planning only
+100,0.1,0.001965689999999995,0.0015399999999999988,0.0024199999999999985,IID resampling of development+locked-validation proxy regrets; planning only
+100,0.25,0.004901187500000003,0.0038249999999999994,0.005999999999999998,IID resampling of development+locked-validation proxy regrets; planning only
+100,0.5,0.009791500000000002,0.007599999999999993,0.011950000000000002,IID resampling of development+locked-validation proxy regrets; planning only
+200,0.1,0.001961337499999995,0.001654999999999999,0.002294999999999998,IID resampling of development+locked-validation proxy regrets; planning only
+200,0.25,0.004912137500000001,0.0041249999999999985,0.005737499999999996,IID resampling of development+locked-validation proxy regrets; planning only
+200,0.5,0.009805462500000004,0.00825,0.011424999999999994,IID resampling of development+locked-validation proxy regrets; planning only
+500,0.1,0.0019613619999999947,0.0017619999999999995,0.0021599999999999966,IID resampling of development+locked-validation proxy regrets; planning only
+500,0.25,0.004902532499999995,0.004419999999999993,0.005364999999999992,IID resampling of development+locked-validation proxy regrets; planning only
+500,0.5,0.009801084999999998,0.008829999999999996,0.01077999999999998,IID resampling of development+locked-validation proxy regrets; planning only

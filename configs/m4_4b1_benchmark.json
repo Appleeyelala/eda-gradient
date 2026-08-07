@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "benchmark_id": "m4_4b1_fresh_locked_tree_like",
+  "master_seed": 4441001,
+  "sizes": {"pilot_excluded": 20, "development": 100, "locked_validation": 50, "final_test": 100},
+  "size_rationale": "The pre-registered minimum permitted scale is used before any formal ABC result: 600 development/validation mappings plus 1,080 strict candidate/reference CEC checks fit the available serial ABC budget; final remains unmapped.",
+  "candidates_per_group": 4,
+  "selector": {"internal_eclasses": 2, "alternatives_per_eclass": 2, "encoding": "c00=0,0;c01=0,1;c10=1,0;c11=1,1"},
+  "inputs": {"min": 9, "max": 11},
+  "topology": {"min_aig_nodes": 10, "max_aig_nodes": 40, "require_group_feature_variation": true},
+  "retry": {"max_attempts_per_group": 32, "policy": "increment deterministic attempt counter; record every rejected attempt"},
+  "paths": {"artifact_root": "artifacts/m4_4b1", "library": "configs/m0_asap7_subset.genlib", "library_manifest": "configs/m0_library_manifest.csv"},
+  "prelock_fix": "v2 fixes an invalid v1 pre-lock construction which allowed cross-split duplicate function/topology signatures. The retained v1 artifacts are explicitly archived as m4_4b1_invalid_split_overlap; v2 global uniqueness is checked before lock and before any valid ABC acceptance mapping.",
+  "abc": {"binary": "/home/share/process/abc/abc", "fixed_command": "strash; map -a", "tie_tolerance": 1e-9},
+  "cec": {"command": "cec -n reference candidate", "negative_fixture": "artifacts/m0_5/cec_negative_result.json"},
+  "split_seeds": {"pilot_excluded": 4441011, "development": 4441021, "locked_validation": 4441031, "final_test": 4441041},
+  "final_mapping_policy": "refuse unless --unlock-final --model-freeze-commit COMMIT --acknowledge-final-once",
+  "legacy_overlap_policy": "reject any exact function signature or candidate topology hash matching legacy M2/M4 data before formal lock"
+}
