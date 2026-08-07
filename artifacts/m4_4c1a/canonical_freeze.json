@@ -1,0 +1,56 @@
+{
+  "alpha": 1.0,
+  "c1_abc_read": false,
+  "c1_predictions_generated": false,
+  "environment": {
+    "numpy": "1.26.3",
+    "python": "3.11.5",
+    "sklearn": "1.2.2"
+  },
+  "feature_columns": [
+    "proxy_action_area",
+    "inversion_edges",
+    "depth"
+  ],
+  "fit_intercept": true,
+  "freeze_bundle_hash": "f887626aec4cdc18c9d03cba705b19ccf5447fafbf164c49d8710c66278c2144",
+  "legacy_expected_model_hash": "2e8322e8f1546cfed2439fd2ce3df47531155e43a9a209ec08094ce2c203a927",
+  "legacy_reconstructed_model_hash": "8c6febe6b609358a23a71505d985216f77fc42c4a64fe8e60a4a860f58837aa4",
+  "legacy_scaler_hash_actual": "5af0fea7bd4b7418183d2e3a81f47a536db31612eb7cc70891fd816f33b64c73",
+  "legacy_scaler_hash_expected": "5af0fea7bd4b7418183d2e3a81f47a536db31612eb7cc70891fd816f33b64c73",
+  "model": {
+    "alpha": 1.0,
+    "coef": [
+      0.0,
+      0.01612738156265459,
+      -0.00427620632279534
+    ],
+    "features": [
+      "proxy_action_area",
+      "inversion_edges",
+      "depth"
+    ],
+    "intercept": 0.8659499999999999,
+    "scaler_mean": [
+      0.4000000000000039,
+      5.6,
+      5.5
+    ],
+    "scaler_scale": [
+      1.0,
+      1.7320508075688763,
+      0.5
+    ],
+    "target": "absolute"
+  },
+  "parameter_hash": "b48839bdda24589e1c2634b5fdca1e76b38c1d6b669d4a0d68420e1db40a4171",
+  "route": "three_unrecoverable_legacy_artifact",
+  "schema_version": 1,
+  "status": "new_canonical_model_not_exact_b2_replication",
+  "target": "absolute",
+  "training_lineage_hash": "67213bcf4e6c0798a01ab0e89dc15f562034e8409e5b37a36d7a1ce6ac1562cf",
+  "training_splits": [
+    "development",
+    "locked_validation"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "canonical_parameter_hash": "b48839bdda24589e1c2634b5fdca1e76b38c1d6b669d4a0d68420e1db40a4171",
+  "legacy_hash": "2e8322e8f1546cfed2439fd2ce3df47531155e43a9a209ec08094ce2c203a927",
+  "numeric_equivalence_proven": false,
+  "reason": "legacy freeze stores only hash; exhaustive inventory found no matching serialized parameters; deterministic development reconstruction differs",
+  "schema_version": 1,
+  "status": "not_applicable_legacy_artifact_missing_not_serialization_equivalence"
+}

@@ -1,0 +1,5 @@
+comparison,feature,expected_value,reconstructed_value,absolute_difference,bitwise_equal,reason
+legacy_expected_vs_reconstructed,proxy_action_area,not_recoverable,0.0,not_applicable,False,expected serialized coefficients missing
+legacy_expected_vs_reconstructed,inversion_edges,not_recoverable,0.01612738156265459,not_applicable,False,expected serialized coefficients missing
+legacy_expected_vs_reconstructed,depth,not_recoverable,-0.00427620632279534,not_applicable,False,expected serialized coefficients missing
+legacy_reconstructed_metadata,intercept,not_recoverable,0.8704,not_applicable,False,legacy expected hash mismatch
