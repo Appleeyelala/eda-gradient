@@ -6,14 +6,14 @@ import numpy as np, torch
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from m4_2_diagnose import finite_difference
 from m4_4b2_frozen_evaluation import load,fit_predict,manifest,sha
+from m4_4b2_evaluation_api import (decode_joint_choice, encode_joint_choice,
+                                    select_candidate_from_scores)
 torch.set_default_dtype(torch.float64)
 EPS=1e-9; CHECKPOINTS={0,1,2,5,10,25,50,100,250}
 def encode(a,b):
- if a not in (0,1) or b not in (0,1):raise ValueError('binary choice required')
- return 2*a+b
+ return encode_joint_choice(a,b)
 def decode(i):
- if i not in range(4):raise ValueError('joint candidate must be 0..3')
- return i//2,i%2
+ return decode_joint_choice(i)
 def wc(path,rows):
  path.parent.mkdir(parents=True,exist_ok=True)
  if not rows:return
@@ -60,7 +60,7 @@ def main():
  for split in ('development','locked_validation','final_test'):
   rows,pred=prediction_rows(root,cfg,split);by=rows_by_group(rows)
   for gid,q in by.items():
-   costs=np.array([pred[rows.index(r)] for r in q]); proxy=np.array([r['proxy_action_area'] for r in q]);abc=np.array([r['abc'] for r in q]);ridge=int(costs.argmin());soft=int(costs.argmin());grad,steps=trajectory(costs,cfg['gradient']);proxy_i=int(proxy.argmin());abc_i=int(abc.argmin());orig=[x for x in original if x['split']==split and x['method']=='factorized_gradient' and x['seed']=='0' and x['group_id']==gid]
+   costs=np.array([pred[rows.index(r)] for r in q]); proxy=np.array([r['proxy_action_area'] for r in q]);abc=np.array([r['abc'] for r in q]);ridge=select_candidate_from_scores(costs);soft=select_candidate_from_scores(costs);grad,steps=trajectory(costs,cfg['gradient']);proxy_i=select_candidate_from_scores(proxy);abc_i=int(abc.argmin());orig=[x for x in original if x['split']==split and x['method']=='factorized_gradient' and x['seed']=='0' and x['group_id']==gid]
    if len(orig)!=1:raise RuntimeError(f'missing original gradient row {split}/{gid}')
    original_choice=int(orig[0]['selected_choice']);expected_bug=1 if grad==0 else 0
    if original_choice!=expected_bug:fails.append({'split':split,'group_id':gid,'invariant':'original_one_hot_argmin_mapping','expected':expected_bug,'actual':original_choice,'detail':'B2 original row differs from reconstructed one-hot argmin'})

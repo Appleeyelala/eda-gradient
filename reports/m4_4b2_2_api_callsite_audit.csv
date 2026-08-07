@@ -1,0 +1,13 @@
+file,function,passed_semantics,shape_type,expected_semantics,risk,migration
+scripts/m4_4b2_frozen_evaluation.py,evaluate_groups_from_scores,float candidate score vector,float[4] per group,minimized scores,low after validation,yes
+scripts/m4_4b2_frozen_evaluation.py,evaluate_groups,explicit integer selected candidate,int plus float[4] ranking scores,evaluate only; no argmin,low after selected-ID check,yes
+scripts/m4_4b2_frozen_evaluation.py,factorized gradient hardening,hard selector choices -> joint candidate ID,int 0..3,evaluate already selected candidate,fixed: old one-hot argmin,yes
+scripts/m4_4b2_1_consistency_audit.py,corner/trajectory audit,float scores and explicit hard IDs,"float[4], int",diagnostic comparison,low; now shares encode/select API,yes
+scripts/m4_2_diagnose.py,diagnostic direct indices,local argmin index,int,same local candidate array,reviewed: no score/ID helper mixing,"no, not B2 API"
+scripts/m4_1_factorized.py,factorized candidate index,local hard candidate index,int,same local candidate rows,reviewed: no one-hot score evaluation,"no, historical isolated evaluator"
+scripts/m4_eg_minimal_loop.py,M4 predictor selection,local argmax/argmin topology index,int,same local candidate rows,reviewed: no selected-ID helper or one-hot path,"no, historical isolated evaluator"
+scripts/m4_3a_stability_audit.py,Ridge stability greedy,local float score vector,float[4],direct local argmin,reviewed: no one-hot passed to evaluator,"no, historical isolated evaluator"
+scripts/m4_3b_target_audit.py,predictor/gradient audit,local candidate index,int,same local candidate array,reviewed: no one-hot passed to score evaluator,"no, historical isolated evaluator"
+scripts/m4_3c1_feature_audit.py,feature metrics,prediction score vector,float[4],direct local argmin,reviewed: no selected-ID evaluator,"no, historical isolated evaluator"
+scripts/m4_4a_benchmark_audit.py,benchmark proxy audit,proxy score vector,float[4],direct local argmin,reviewed: no one-hot path,"no, historical isolated evaluator"
+scripts/m4_4b1_report.py,benchmark report,proxy score vector,float[4],deterministic proxy selection,reviewed: no selected-ID evaluator,"no, pre-B2 report"
