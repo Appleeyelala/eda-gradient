@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from m4_4b2_evaluation_api import encode_joint_choice,decode_joint_choice,select_candidate_from_scores
 def readj(p):return [json.loads(x) for x in p.read_text().splitlines() if x.strip()]
 def grad(scores,cfg,seed):
- torch.manual_seed(seed);a=torch.nn.Parameter(torch.zeros(2));b=torch.nn.Parameter(torch.zeros(2));o=torch.optim.Adam([a,b],lr=cfg['learning_rate']);c=torch.tensor(scores)
+ torch.manual_seed(seed);a=torch.nn.Parameter(torch.zeros(2));b=torch.nn.Parameter(torch.zeros(2));o=torch.optim.Adam([a,b],lr=cfg['learning_rate']);c=torch.tensor(scores,dtype=a.dtype)
  for _ in range(cfg['steps']):
   pa=torch.softmax(a/cfg['temperature'],0);pb=torch.softmax(b/cfg['temperature'],0);loss=(pa[:,None]*pb[None,:]).reshape(-1).dot(c);o.zero_grad();loss.backward();o.step()
  pa=torch.softmax(a/cfg['temperature'],0);pb=torch.softmax(b/cfg['temperature'],0);return int(encode_joint_choice(int(a.argmax()),int(b.argmax()))),a.detach().tolist(),b.detach().tolist(),(pa[:,None]*pb[None,:]).reshape(-1).detach().tolist()
