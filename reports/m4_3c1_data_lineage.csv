@@ -1,0 +1,16 @@
+feature,definition,artifact,technology_independent,inference_available,shared_dag_applicable,variance
+fanout_mean,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,0.0
+fanout_max,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,0.0
+fanout_gt1,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,0.0
+inv_edges,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,15.1536
+depth_weighted_nodes,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,63.0
+width_peak,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,4.1275
+reconvergence_count,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,False,0.0
+shared_cone_count,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,False,0.0
+cut_size_2,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,7.360000000000001
+cut_size_3,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,9.36
+cut_mean,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,0.0011200920737357645
+cut_max,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,0.0
+distinct_leaf_sets,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,33.2
+cut_count_corrected,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,33.2
+proxy_action_area,Boolean DAG/cut artifact statistic,topology.json or cuts.json,True,True,True,0.025410577499999993
