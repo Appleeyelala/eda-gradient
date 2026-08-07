@@ -1,0 +1,5 @@
+kind,value,splits,overlap
+fresh_function_signature,all,development;locked_validation;final_test,False
+fresh_topology_hash,all,development;locked_validation;final_test,False
+legacy_function_signature,all,legacy_diagnostic vs fresh formal,False
+legacy_topology_hash,all,legacy_diagnostic vs fresh formal,False
