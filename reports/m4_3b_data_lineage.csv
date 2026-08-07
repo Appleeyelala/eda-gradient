@@ -1,0 +1,4 @@
+column,source,target
+abc_mapped_area,reports/m3_4_candidate_metrics.csv,True
+cut_count,artifacts/m2/mapping/*/cuts/*.json recomputed,False
+proxy_action_area,reports/m3_4_candidate_metrics.csv,False
