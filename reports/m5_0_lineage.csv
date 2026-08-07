@@ -1,0 +1,6 @@
+item,value
+scope,M5.0 controlled acyclic shared-DAG diagnostic only
+abc_flow,strash; map -a
+library,configs/m0_asap7_subset.genlib
+ml_training,false
+gradient,false
