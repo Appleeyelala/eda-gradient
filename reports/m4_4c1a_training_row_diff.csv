@@ -1,0 +1,3 @@
+comparison,first_difference_layer,detail,rows_compared
+legacy_expected_vs_legacy_reconstructed,legacy_model_metadata,freeze record omits training row hashes/order and serialized parameters; exact row comparison unavailable,0
+canonical_training,intentional_predeclared_training_split,development+locked_validation per B2 final_retrain_rule; no C1 row used,600
