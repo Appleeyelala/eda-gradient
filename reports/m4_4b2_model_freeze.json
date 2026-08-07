@@ -1,0 +1,24 @@
+{
+  "alpha": 1.0,
+  "benchmark_lock_fingerprint": "e6a6cca1ced30c94f8641b2a4cb85a3fa48885c4a8be9f2fe9a8079d0f53034f",
+  "code_commit": "3ff88a3047549e807404f400678282720e54074b",
+  "final_retrain_rule": "Refit the pre-selected configuration on development plus locked_validation using only frozen columns, target, alpha, scaler and gradient settings.",
+  "gradient": {
+    "initialization": "zero logits",
+    "learning_rate": 0.08,
+    "steps": 250,
+    "temperature": 0.08
+  },
+  "model_coefficients_hash": "2e8322e8f1546cfed2439fd2ce3df47531155e43a9a209ec08094ce2c203a927",
+  "random_seeds": [
+    0,
+    1,
+    2
+  ],
+  "scaler_fingerprint": "5af0fea7bd4b7418183d2e3a81f47a536db31612eb7cc70891fd816f33b64c73",
+  "schema_version": 1,
+  "selected_feature_set": "proxy_new_feature_absolute",
+  "selected_target": "absolute",
+  "selection_rule": "Pre-selected main configuration: proxy_new_feature_absolute/absolute. No configuration is selected by validation metrics; validation is a one-time frozen evaluation.",
+  "training_split": "development"
+}

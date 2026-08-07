@@ -1,0 +1,9 @@
+{
+  "benchmark_lock_fingerprint": "e6a6cca1ced30c94f8641b2a4cb85a3fa48885c4a8be9f2fe9a8079d0f53034f",
+  "frozen_code_commit": "3ff88a3047549e807404f400678282720e54074b",
+  "freeze_record_commit": "ec3e3423e551d81f080558c0f0c7fad27d84c44b",
+  "retrain_splits": ["development", "locked_validation"],
+  "selected_feature_set": "proxy_new_feature_absolute",
+  "selected_target": "absolute",
+  "retrain_model_hash": "c0c81be8a3940cb896d088edcfe75dfee57c812e9511694c514fbe72206bb1a2"
+}
