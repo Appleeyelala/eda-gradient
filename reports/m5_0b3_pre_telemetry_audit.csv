@@ -1,0 +1,6 @@
+check,result,evidence
+v2_lock,verified,d04417a117eeb699111140352971d422aedc1593444c65d6b0debdea48fb1035
+manifest,40 groups / 160 assignments,frozen v2 manifest
+b2_formal,160 rows present,formal stage metrics
+invalid_v1_input,false,separate telemetry input root
+smoke_input,false,separate formal and telemetry roots
