@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "random_seeds": [0, 1, 2, 3, 4],
+  "deterministic_tie_break": "minimum assignment_id",
+  "baselines": {
+    "tree_unfolded": "tree_unfolded_node_count",
+    "unique_dag": "unique_dag_node_count",
+    "sharing_aware_frontend": "3*unique_dag_node_count + inversion_edge_count + 0.5*logic_depth + 2*shared_node_count",
+    "m4_canonical_proxy": "unique_dag_node_count"
+  },
+  "abc_used_for_score": false,
+  "dataset_role": "development_diagnostic_only"
+}

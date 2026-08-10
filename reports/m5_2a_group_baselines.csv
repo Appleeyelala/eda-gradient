@@ -1,0 +1,361 @@
+group_id,method,selected_assignment,selected_abc_area,abc_optimum,abc_optimum_set,area_spread,exact_recovery,tie_aware_recovery,regret,normalized_regret,frontend_available,abc_used_for_score
+m5b_g000,tree_unfolded,0,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,True,False
+m5b_g000,unique_dag,0,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,True,False
+m5b_g000,m4_canonical_proxy,0,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,True,False
+m5b_g000,sharing_aware_frontend,0,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,True,False
+m5b_g000,random_seed_0,3,0.23,0.23,"[2, 3]",0.19000000000000003,False,True,0.0,0.0,False,False
+m5b_g000,random_seed_1,1,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,False,False
+m5b_g000,random_seed_2,0,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,False,False
+m5b_g000,random_seed_3,1,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,False,False
+m5b_g000,random_seed_4,1,0.42000000000000004,0.23,"[2, 3]",0.19000000000000003,False,False,0.19000000000000003,1.0,False,False
+m5b_g001,tree_unfolded,0,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,True,False
+m5b_g001,unique_dag,0,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,True,False
+m5b_g001,m4_canonical_proxy,0,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,True,False
+m5b_g001,sharing_aware_frontend,0,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,True,False
+m5b_g001,random_seed_0,3,0.54,0.54,"[2, 3]",0.010000000000000009,False,True,0.0,0.0,False,False
+m5b_g001,random_seed_1,1,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,False,False
+m5b_g001,random_seed_2,0,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,False,False
+m5b_g001,random_seed_3,1,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,False,False
+m5b_g001,random_seed_4,1,0.55,0.54,"[2, 3]",0.010000000000000009,False,False,0.010000000000000009,1.0,False,False
+m5b_g002,tree_unfolded,0,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g002,unique_dag,0,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g002,m4_canonical_proxy,0,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g002,sharing_aware_frontend,0,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g002,random_seed_0,3,0.41000000000000003,0.41000000000000003,"[2, 3]",0.19000000000000006,False,True,0.0,0.0,False,False
+m5b_g002,random_seed_1,1,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g002,random_seed_2,0,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g002,random_seed_3,1,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g002,random_seed_4,1,0.6000000000000001,0.41000000000000003,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g003,tree_unfolded,0,0.8,0.8,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g003,unique_dag,0,0.8,0.8,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g003,m4_canonical_proxy,0,0.8,0.8,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g003,sharing_aware_frontend,0,0.8,0.8,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g003,random_seed_0,3,0.8,0.8,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g003,random_seed_1,1,0.8,0.8,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g003,random_seed_2,0,0.8,0.8,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g003,random_seed_3,1,0.8,0.8,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g003,random_seed_4,1,0.8,0.8,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g004,tree_unfolded,0,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g004,unique_dag,0,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g004,m4_canonical_proxy,0,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g004,sharing_aware_frontend,0,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,True,False
+m5b_g004,random_seed_0,3,0.62,0.62,"[2, 3]",0.19000000000000006,False,True,0.0,0.0,False,False
+m5b_g004,random_seed_1,1,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g004,random_seed_2,0,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g004,random_seed_3,1,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g004,random_seed_4,1,0.81,0.62,"[2, 3]",0.19000000000000006,False,False,0.19000000000000006,1.0,False,False
+m5b_g005,tree_unfolded,0,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g005,unique_dag,0,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g005,m4_canonical_proxy,0,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g005,sharing_aware_frontend,0,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g005,random_seed_0,3,0.42000000000000004,0.42000000000000004,"[2, 3]",0.07999999999999996,False,True,0.0,0.0,False,False
+m5b_g005,random_seed_1,1,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g005,random_seed_2,0,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g005,random_seed_3,1,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g005,random_seed_4,1,0.5,0.42000000000000004,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g006,tree_unfolded,0,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,True,False
+m5b_g006,unique_dag,0,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,True,False
+m5b_g006,m4_canonical_proxy,0,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,True,False
+m5b_g006,sharing_aware_frontend,0,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,True,False
+m5b_g006,random_seed_0,3,0.39,0.39,"[2, 3]",0.20000000000000007,False,True,0.0,0.0,False,False
+m5b_g006,random_seed_1,1,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,False,False
+m5b_g006,random_seed_2,0,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,False,False
+m5b_g006,random_seed_3,1,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,False,False
+m5b_g006,random_seed_4,1,0.5900000000000001,0.39,"[2, 3]",0.20000000000000007,False,False,0.20000000000000007,1.0,False,False
+m5b_g007,tree_unfolded,0,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g007,unique_dag,0,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g007,m4_canonical_proxy,0,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g007,sharing_aware_frontend,0,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g007,random_seed_0,3,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g007,random_seed_1,1,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g007,random_seed_2,0,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g007,random_seed_3,1,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g007,random_seed_4,1,0.6399999999999999,0.6399999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g008,tree_unfolded,0,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g008,unique_dag,0,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g008,m4_canonical_proxy,0,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g008,sharing_aware_frontend,0,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g008,random_seed_0,3,0.45999999999999996,0.45999999999999996,"[2, 3]",0.26,False,True,0.0,0.0,False,False
+m5b_g008,random_seed_1,1,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g008,random_seed_2,0,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g008,random_seed_3,1,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g008,random_seed_4,1,0.72,0.45999999999999996,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g009,tree_unfolded,0,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,True,False
+m5b_g009,unique_dag,0,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,True,False
+m5b_g009,m4_canonical_proxy,0,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,True,False
+m5b_g009,sharing_aware_frontend,0,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,True,False
+m5b_g009,random_seed_0,3,0.8599999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,True,0.0,0.0,False,False
+m5b_g009,random_seed_1,1,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,False,False
+m5b_g009,random_seed_2,0,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,False,False
+m5b_g009,random_seed_3,1,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,False,False
+m5b_g009,random_seed_4,1,0.8899999999999999,0.8599999999999999,"[2, 3]",0.030000000000000027,False,False,0.030000000000000027,1.0,False,False
+m5b_g010,tree_unfolded,0,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,True,False
+m5b_g010,unique_dag,0,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,True,False
+m5b_g010,m4_canonical_proxy,0,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,True,False
+m5b_g010,sharing_aware_frontend,0,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,True,False
+m5b_g010,random_seed_0,3,0.27,0.27,"[2, 3]",0.10999999999999999,False,True,0.0,0.0,False,False
+m5b_g010,random_seed_1,1,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,False,False
+m5b_g010,random_seed_2,0,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,False,False
+m5b_g010,random_seed_3,1,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,False,False
+m5b_g010,random_seed_4,1,0.38,0.27,"[2, 3]",0.10999999999999999,False,False,0.10999999999999999,1.0,False,False
+m5b_g011,tree_unfolded,0,0.55,0.55,"[0, 1]",0.06999999999999984,True,True,0.0,0.0,True,False
+m5b_g011,unique_dag,0,0.55,0.55,"[0, 1]",0.06999999999999984,True,True,0.0,0.0,True,False
+m5b_g011,m4_canonical_proxy,0,0.55,0.55,"[0, 1]",0.06999999999999984,True,True,0.0,0.0,True,False
+m5b_g011,sharing_aware_frontend,0,0.55,0.55,"[0, 1]",0.06999999999999984,True,True,0.0,0.0,True,False
+m5b_g011,random_seed_0,3,0.6199999999999999,0.55,"[0, 1]",0.06999999999999984,False,False,0.06999999999999984,1.0,False,False
+m5b_g011,random_seed_1,1,0.55,0.55,"[0, 1]",0.06999999999999984,False,True,0.0,0.0,False,False
+m5b_g011,random_seed_2,0,0.55,0.55,"[0, 1]",0.06999999999999984,True,True,0.0,0.0,False,False
+m5b_g011,random_seed_3,1,0.55,0.55,"[0, 1]",0.06999999999999984,False,True,0.0,0.0,False,False
+m5b_g011,random_seed_4,1,0.55,0.55,"[0, 1]",0.06999999999999984,False,True,0.0,0.0,False,False
+m5b_g012,tree_unfolded,0,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,True,False
+m5b_g012,unique_dag,0,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,True,False
+m5b_g012,m4_canonical_proxy,0,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,True,False
+m5b_g012,sharing_aware_frontend,0,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,True,False
+m5b_g012,random_seed_0,3,0.41000000000000003,0.41000000000000003,"[2, 3]",0.21999999999999986,False,True,0.0,0.0,False,False
+m5b_g012,random_seed_1,1,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,False,False
+m5b_g012,random_seed_2,0,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,False,False
+m5b_g012,random_seed_3,1,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,False,False
+m5b_g012,random_seed_4,1,0.6299999999999999,0.41000000000000003,"[2, 3]",0.21999999999999986,False,False,0.21999999999999986,1.0,False,False
+m5b_g013,tree_unfolded,0,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,True,False
+m5b_g013,unique_dag,0,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,True,False
+m5b_g013,m4_canonical_proxy,0,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,True,False
+m5b_g013,sharing_aware_frontend,0,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,True,False
+m5b_g013,random_seed_0,3,0.73,0.73,"[2, 3]",0.07000000000000006,False,True,0.0,0.0,False,False
+m5b_g013,random_seed_1,1,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,False,False
+m5b_g013,random_seed_2,0,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,False,False
+m5b_g013,random_seed_3,1,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,False,False
+m5b_g013,random_seed_4,1,0.8,0.73,"[2, 3]",0.07000000000000006,False,False,0.07000000000000006,1.0,False,False
+m5b_g014,tree_unfolded,0,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,True,False
+m5b_g014,unique_dag,0,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,True,False
+m5b_g014,m4_canonical_proxy,0,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,True,False
+m5b_g014,sharing_aware_frontend,0,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,True,False
+m5b_g014,random_seed_0,3,0.66,0.66,"[2, 3]",0.12,False,True,0.0,0.0,False,False
+m5b_g014,random_seed_1,1,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,False,False
+m5b_g014,random_seed_2,0,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,False,False
+m5b_g014,random_seed_3,1,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,False,False
+m5b_g014,random_seed_4,1,0.78,0.66,"[2, 3]",0.12,False,False,0.12,1.0,False,False
+m5b_g015,tree_unfolded,0,0.46,0.46,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g015,unique_dag,0,0.46,0.46,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g015,m4_canonical_proxy,0,0.46,0.46,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g015,sharing_aware_frontend,0,0.46,0.46,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g015,random_seed_0,3,0.46,0.46,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g015,random_seed_1,1,0.46,0.46,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g015,random_seed_2,0,0.46,0.46,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g015,random_seed_3,1,0.46,0.46,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g015,random_seed_4,1,0.46,0.46,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g016,tree_unfolded,0,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g016,unique_dag,0,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g016,m4_canonical_proxy,0,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g016,sharing_aware_frontend,0,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,True,False
+m5b_g016,random_seed_0,3,0.28,0.28,"[2, 3]",0.26,False,True,0.0,0.0,False,False
+m5b_g016,random_seed_1,1,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g016,random_seed_2,0,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g016,random_seed_3,1,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g016,random_seed_4,1,0.54,0.28,"[2, 3]",0.26,False,False,0.26,1.0,False,False
+m5b_g017,tree_unfolded,0,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g017,unique_dag,0,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g017,m4_canonical_proxy,0,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g017,sharing_aware_frontend,0,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g017,random_seed_0,3,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g017,random_seed_1,1,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g017,random_seed_2,0,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g017,random_seed_3,1,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g017,random_seed_4,1,0.6699999999999999,0.6699999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g018,tree_unfolded,0,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,True,False
+m5b_g018,unique_dag,0,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,True,False
+m5b_g018,m4_canonical_proxy,0,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,True,False
+m5b_g018,sharing_aware_frontend,0,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,True,False
+m5b_g018,random_seed_0,3,0.5299999999999999,0.5299999999999999,"[2, 3]",0.16000000000000003,False,True,0.0,0.0,False,False
+m5b_g018,random_seed_1,1,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,False,False
+m5b_g018,random_seed_2,0,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,False,False
+m5b_g018,random_seed_3,1,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,False,False
+m5b_g018,random_seed_4,1,0.69,0.5299999999999999,"[2, 3]",0.16000000000000003,False,False,0.16000000000000003,1.0,False,False
+m5b_g019,tree_unfolded,0,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,True,True,0.0,0.0,True,False
+m5b_g019,unique_dag,0,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,True,True,0.0,0.0,True,False
+m5b_g019,m4_canonical_proxy,0,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,True,True,0.0,0.0,True,False
+m5b_g019,sharing_aware_frontend,0,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,True,True,0.0,0.0,True,False
+m5b_g019,random_seed_0,3,0.8599999999999999,0.8500000000000001,"[0, 1]",0.009999999999999787,False,False,0.009999999999999787,1.0,False,False
+m5b_g019,random_seed_1,1,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,False,True,0.0,0.0,False,False
+m5b_g019,random_seed_2,0,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,True,True,0.0,0.0,False,False
+m5b_g019,random_seed_3,1,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,False,True,0.0,0.0,False,False
+m5b_g019,random_seed_4,1,0.8500000000000001,0.8500000000000001,"[0, 1]",0.009999999999999787,False,True,0.0,0.0,False,False
+m5b_g020,tree_unfolded,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g020,unique_dag,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g020,m4_canonical_proxy,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g020,sharing_aware_frontend,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g020,random_seed_0,3,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g020,random_seed_1,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g020,random_seed_2,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g020,random_seed_3,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g020,random_seed_4,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g021,tree_unfolded,0,0.57,0.57,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g021,unique_dag,0,0.57,0.57,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g021,m4_canonical_proxy,0,0.57,0.57,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g021,sharing_aware_frontend,0,0.57,0.57,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g021,random_seed_0,3,0.57,0.57,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g021,random_seed_1,1,0.57,0.57,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g021,random_seed_2,0,0.57,0.57,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g021,random_seed_3,1,0.57,0.57,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g021,random_seed_4,1,0.57,0.57,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g022,tree_unfolded,0,0.59,0.59,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g022,unique_dag,0,0.59,0.59,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g022,m4_canonical_proxy,0,0.59,0.59,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g022,sharing_aware_frontend,0,0.59,0.59,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g022,random_seed_0,3,0.59,0.59,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g022,random_seed_1,1,0.59,0.59,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g022,random_seed_2,0,0.59,0.59,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g022,random_seed_3,1,0.59,0.59,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g022,random_seed_4,1,0.59,0.59,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g023,tree_unfolded,0,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,True,False
+m5b_g023,unique_dag,0,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,True,False
+m5b_g023,m4_canonical_proxy,0,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,True,False
+m5b_g023,sharing_aware_frontend,0,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,True,False
+m5b_g023,random_seed_0,3,0.6799999999999999,0.6799999999999999,"[2, 3]",0.040000000000000036,False,True,0.0,0.0,False,False
+m5b_g023,random_seed_1,1,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,False,False
+m5b_g023,random_seed_2,0,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,False,False
+m5b_g023,random_seed_3,1,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,False,False
+m5b_g023,random_seed_4,1,0.72,0.6799999999999999,"[2, 3]",0.040000000000000036,False,False,0.040000000000000036,1.0,False,False
+m5b_g024,tree_unfolded,0,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,True,True,0.0,0.0,True,False
+m5b_g024,unique_dag,0,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,True,True,0.0,0.0,True,False
+m5b_g024,m4_canonical_proxy,0,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,True,True,0.0,0.0,True,False
+m5b_g024,sharing_aware_frontend,0,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,True,True,0.0,0.0,True,False
+m5b_g024,random_seed_0,3,0.8099999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,False,False,0.050000000000000044,1.0,False,False
+m5b_g024,random_seed_1,1,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,False,True,0.0,0.0,False,False
+m5b_g024,random_seed_2,0,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,True,True,0.0,0.0,False,False
+m5b_g024,random_seed_3,1,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,False,True,0.0,0.0,False,False
+m5b_g024,random_seed_4,1,0.7599999999999999,0.7599999999999999,"[0, 1]",0.050000000000000044,False,True,0.0,0.0,False,False
+m5b_g025,tree_unfolded,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g025,unique_dag,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g025,m4_canonical_proxy,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g025,sharing_aware_frontend,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g025,random_seed_0,3,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g025,random_seed_1,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g025,random_seed_2,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g025,random_seed_3,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g025,random_seed_4,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g026,tree_unfolded,0,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,True,False
+m5b_g026,unique_dag,0,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,True,False
+m5b_g026,m4_canonical_proxy,0,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,True,False
+m5b_g026,sharing_aware_frontend,0,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,True,False
+m5b_g026,random_seed_0,3,0.45999999999999996,0.45999999999999996,"[2, 3]",0.18999999999999995,False,True,0.0,0.0,False,False
+m5b_g026,random_seed_1,1,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,False,False
+m5b_g026,random_seed_2,0,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,False,False
+m5b_g026,random_seed_3,1,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,False,False
+m5b_g026,random_seed_4,1,0.6499999999999999,0.45999999999999996,"[2, 3]",0.18999999999999995,False,False,0.18999999999999995,1.0,False,False
+m5b_g027,tree_unfolded,0,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g027,unique_dag,0,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g027,m4_canonical_proxy,0,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g027,sharing_aware_frontend,0,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g027,random_seed_0,3,0.6599999999999999,0.6599999999999999,"[2, 3]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g027,random_seed_1,1,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g027,random_seed_2,0,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g027,random_seed_3,1,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g027,random_seed_4,1,0.6999999999999998,0.6599999999999999,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g028,tree_unfolded,0,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g028,unique_dag,0,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g028,m4_canonical_proxy,0,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g028,sharing_aware_frontend,0,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g028,random_seed_0,3,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g028,random_seed_1,1,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g028,random_seed_2,0,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g028,random_seed_3,1,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g028,random_seed_4,1,0.7199999999999999,0.7199999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g029,tree_unfolded,0,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g029,unique_dag,0,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g029,m4_canonical_proxy,0,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g029,sharing_aware_frontend,0,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g029,random_seed_0,3,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g029,random_seed_1,1,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g029,random_seed_2,0,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g029,random_seed_3,1,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g029,random_seed_4,1,0.8499999999999999,0.8499999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g030,tree_unfolded,0,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g030,unique_dag,0,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g030,m4_canonical_proxy,0,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g030,sharing_aware_frontend,0,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,True,False
+m5b_g030,random_seed_0,3,0.37,0.37,"[2, 3]",0.07999999999999996,False,True,0.0,0.0,False,False
+m5b_g030,random_seed_1,1,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g030,random_seed_2,0,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g030,random_seed_3,1,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g030,random_seed_4,1,0.44999999999999996,0.37,"[2, 3]",0.07999999999999996,False,False,0.07999999999999996,1.0,False,False
+m5b_g031,tree_unfolded,0,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g031,unique_dag,0,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g031,m4_canonical_proxy,0,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g031,sharing_aware_frontend,0,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g031,random_seed_0,3,0.62,0.5800000000000001,"[0, 1]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g031,random_seed_1,1,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g031,random_seed_2,0,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,False,False
+m5b_g031,random_seed_3,1,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g031,random_seed_4,1,0.5800000000000001,0.5800000000000001,"[0, 1]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g032,tree_unfolded,0,0.63,0.63,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g032,unique_dag,0,0.63,0.63,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g032,m4_canonical_proxy,0,0.63,0.63,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g032,sharing_aware_frontend,0,0.63,0.63,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g032,random_seed_0,3,0.63,0.63,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g032,random_seed_1,1,0.63,0.63,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g032,random_seed_2,0,0.63,0.63,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g032,random_seed_3,1,0.63,0.63,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g032,random_seed_4,1,0.63,0.63,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g033,tree_unfolded,0,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g033,unique_dag,0,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g033,m4_canonical_proxy,0,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g033,sharing_aware_frontend,0,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g033,random_seed_0,3,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g033,random_seed_1,1,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g033,random_seed_2,0,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g033,random_seed_3,1,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g033,random_seed_4,1,0.7899999999999999,0.7899999999999999,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g034,tree_unfolded,0,0.77,0.77,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g034,unique_dag,0,0.77,0.77,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g034,m4_canonical_proxy,0,0.77,0.77,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g034,sharing_aware_frontend,0,0.77,0.77,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g034,random_seed_0,3,0.77,0.77,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g034,random_seed_1,1,0.77,0.77,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g034,random_seed_2,0,0.77,0.77,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g034,random_seed_3,1,0.77,0.77,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g034,random_seed_4,1,0.77,0.77,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g035,tree_unfolded,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g035,unique_dag,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g035,m4_canonical_proxy,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g035,sharing_aware_frontend,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g035,random_seed_0,3,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g035,random_seed_1,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g035,random_seed_2,0,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g035,random_seed_3,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g035,random_seed_4,1,0.44999999999999996,0.44999999999999996,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g036,tree_unfolded,0,0.54,0.54,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g036,unique_dag,0,0.54,0.54,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g036,m4_canonical_proxy,0,0.54,0.54,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g036,sharing_aware_frontend,0,0.54,0.54,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g036,random_seed_0,3,0.54,0.54,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g036,random_seed_1,1,0.54,0.54,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g036,random_seed_2,0,0.54,0.54,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g036,random_seed_3,1,0.54,0.54,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g036,random_seed_4,1,0.54,0.54,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g037,tree_unfolded,0,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g037,unique_dag,0,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g037,m4_canonical_proxy,0,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g037,sharing_aware_frontend,0,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,True,False
+m5b_g037,random_seed_0,3,0.6999999999999998,0.6599999999999999,"[0, 1]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g037,random_seed_1,1,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g037,random_seed_2,0,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,True,True,0.0,0.0,False,False
+m5b_g037,random_seed_3,1,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g037,random_seed_4,1,0.6599999999999999,0.6599999999999999,"[0, 1]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g038,tree_unfolded,0,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g038,unique_dag,0,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g038,m4_canonical_proxy,0,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g038,sharing_aware_frontend,0,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,True,False
+m5b_g038,random_seed_0,3,0.64,0.64,"[2, 3]",0.039999999999999925,False,True,0.0,0.0,False,False
+m5b_g038,random_seed_1,1,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g038,random_seed_2,0,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g038,random_seed_3,1,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g038,random_seed_4,1,0.6799999999999999,0.64,"[2, 3]",0.039999999999999925,False,False,0.039999999999999925,1.0,False,False
+m5b_g039,tree_unfolded,0,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g039,unique_dag,0,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g039,m4_canonical_proxy,0,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g039,sharing_aware_frontend,0,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,True,False
+m5b_g039,random_seed_0,3,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g039,random_seed_1,1,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g039,random_seed_2,0,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,True,True,0.0,0.0,False,False
+m5b_g039,random_seed_3,1,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False
+m5b_g039,random_seed_4,1,0.8299999999999998,0.8299999999999998,"[0, 1, 2, 3]",0.0,False,True,0.0,0.0,False,False

@@ -1,0 +1,7 @@
+left,right,groups,agreement
+tree_unfolded,unique_dag,40,1.0
+tree_unfolded,m4_canonical_proxy,40,1.0
+tree_unfolded,sharing_aware_frontend,40,1.0
+unique_dag,m4_canonical_proxy,40,1.0
+unique_dag,sharing_aware_frontend,40,1.0
+m4_canonical_proxy,sharing_aware_frontend,40,1.0

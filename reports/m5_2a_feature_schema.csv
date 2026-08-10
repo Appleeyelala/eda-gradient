@@ -1,0 +1,20 @@
+feature_name,formula,source,technology_independent,inference_available,sharing_aware,soft_compatible,depends_on_ABC
+unique_dag_node_count,reachable non-PI operator nodes,M5.1 parser recomputation,True,True,True,True,False
+tree_unfolded_node_count,recursive operator occurrences,M5.1 parser recomputation,True,True,True,True,False
+operator_count,reachable non-PI node count,M5.1 parser recomputation,True,True,True,True,False
+inversion_edge_count,complemented child edge count,M5.1 parser recomputation,True,True,True,True,False
+shared_node_count,operator nodes with fanout > 1,M5.1 parser recomputation,True,True,True,True,False
+max_fanout,maximum reachable fanout,M5.1 parser recomputation,True,True,True,True,False
+reconvergence_count,"sum(max(fanout-1,0))",M5.1 parser recomputation,True,True,True,True,False
+logic_depth,longest PI-to-root path,M5.1 parser recomputation,True,True,True,True,False
+reachable_eclass_count,reachable DAG node count,M5.1 parser recomputation,True,True,True,True,False
+S2_stats,forbidden audit field,audit only,N/A,N/A,N/A,False,True
+S3_stats,forbidden audit field,audit only,N/A,N/A,N/A,False,True
+post_strash_nodes,forbidden audit field,audit only,N/A,N/A,N/A,False,True
+mapped_cells,forbidden audit field,audit only,N/A,N/A,N/A,False,True
+abc_mapped_area,forbidden audit field,audit only,N/A,N/A,N/A,False,True
+abc_winner,forbidden audit field,audit only,N/A,N/A,N/A,False,True
+group_id,forbidden audit field,audit only,N/A,N/A,N/A,False,False
+candidate_id,forbidden audit field,audit only,N/A,N/A,N/A,False,False
+fixture_family,forbidden audit field,audit only,N/A,N/A,N/A,False,False
+source_function_signature,forbidden audit field,audit only,N/A,N/A,N/A,False,False

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "stage": "M5.2-A Shared-DAG Label, Feature and Baseline Audit",
+  "features": ["unique_dag_node_count", "tree_unfolded_node_count", "operator_count", "inversion_edge_count", "shared_node_count", "max_fanout", "reconvergence_count", "logic_depth", "reachable_eclass_count"],
+  "source": "recomputed from frozen M5.0-B Verilog using M5.1 shared-DAG parser",
+  "technology_independent": true,
+  "inference_available": true,
+  "soft_compatible": true,
+  "forbidden": ["S2_stats", "S3_stats", "post_strash_nodes", "mapped_cells", "abc_mapped_area", "abc_winner", "group_id", "candidate_id", "fixture_family", "source_function_signature"]
+}

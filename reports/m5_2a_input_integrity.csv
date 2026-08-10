@@ -1,0 +1,8 @@
+check,expected,actual,passed
+v2_lock_fingerprint,d04417a117eeb699111140352971d422aedc1593444c65d6b0debdea48fb1035,d04417a117eeb699111140352971d422aedc1593444c65d6b0debdea48fb1035,True
+manifest_groups,40,40,True
+b2_rows,160,160,True
+b3_rows,160,160,True
+b3_equivalence_rows,160,160,True
+candidate_join,160,160,True
+unique_join_keys,160,160,True

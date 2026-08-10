@@ -1,0 +1,8 @@
+family,groups,informative_groups
+T0_exact_duplicate_control,6,2
+T1_M2_equivalent_topology,6,2
+T2_factored_vs_distributed,6,6
+T3_balanced_vs_unbalanced,6,4
+T4_polarity_variant,6,3
+T6_shared_context_topology,5,4
+T7_two_eclass_interaction,5,3
