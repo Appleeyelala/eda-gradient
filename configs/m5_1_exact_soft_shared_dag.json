@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "stage": "M5.1 Exact Soft Shared-DAG Representation",
+  "source": "M5.0 controlled acyclic fixtures",
+  "groups": 20,
+  "selector_eclasses": ["a", "b"],
+  "alternatives_per_selector": 2,
+  "joint_assignments": 4,
+  "temperature": 0.7,
+  "gradient_check": {"method": "central_finite_difference", "epsilon": 1e-6, "max_absolute_error": 1e-5},
+  "synthetic_frontend_cost": "3*unique_dag_node_count + inversion_edge_count + 0.5*logic_depth + 2*shared_node_count",
+  "forbidden_inputs": ["S2", "S3", "post_strash_node_count", "mapped_cells", "ABC_area", "ABC_winner"],
+  "predictor_training": false,
+  "approximate_reachability": false
+}
