@@ -1,0 +1,8 @@
+family,groups,s3_surviving,nonzero_area_spread,mean_spread
+T0_exact_duplicate_control,6,unavailable,2,0.05166666666666667
+T1_M2_equivalent_topology,6,unavailable,2,0.045000000000000005
+T2_factored_vs_distributed,6,unavailable,6,0.10666666666666667
+T3_balanced_vs_unbalanced,6,unavailable,4,0.03999999999999998
+T4_polarity_variant,6,unavailable,3,0.06999999999999999
+T6_shared_context_topology,5,unavailable,4,0.09999999999999991
+T7_two_eclass_interaction,5,unavailable,3,0.06200000000000001

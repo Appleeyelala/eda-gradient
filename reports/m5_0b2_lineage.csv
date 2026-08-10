@@ -1,0 +1,5 @@
+item,value
+flow,strash; map -a
+source,M2 topology explicit lineage
+ml,false
+s3_stats,unavailable in formal manifest; requires dedicated print_stats capture
