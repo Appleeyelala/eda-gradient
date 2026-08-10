@@ -1,0 +1,5 @@
+check,result,evidence
+lock,verified,d04417a117eeb699111140352971d422aedc1593444c65d6b0debdea48fb1035
+manifest,40 groups / 160 assignments,v2 frozen manifest
+invalid_v1_mixed,false,separate input root
+smoke_mixed,false,formal mapping output is separate
