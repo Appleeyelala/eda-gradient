@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "stage": "M5.2-B Topology-Aware Frontend Feature Design Audit",
+  "level_max": 12,
+  "path_length_max": 12,
+  "edge_level_delta_bins": [-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10,11,12],
+  "cut_support_size_bins": [1,2,3,4,5,6,7,8],
+  "normalization": "none in audit; future train-only scaler",
+  "zero_padding": "explicit zero for fixed bins; not_applicable remains catalog status",
+  "feature_order": "scripts/m5_2b_build_features.py::feature_names",
+  "abc_used_for_feature_generation": false,
+  "families": ["levelized", "edge_path", "motif", "cut", "shared_context"]
+}

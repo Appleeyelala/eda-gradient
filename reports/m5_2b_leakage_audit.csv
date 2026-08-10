@@ -1,0 +1,4 @@
+field,present_in_feature_columns,status
+abc_mapped_area,False,valid
+S2/S3/mapped stats,False,valid
+candidate/assignment/hash/family/function identity,False,valid
