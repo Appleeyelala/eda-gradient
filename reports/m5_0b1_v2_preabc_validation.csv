@@ -1,0 +1,6 @@
+check,result,evidence
+parser,160/160,non-ANSI emitter files
+candidate_reference_cec,160/160,fixed ABC cec -n before formal mapping
+legal_extraction,160/160,structural acceptance
+abc_area_used_for_acceptance,false,CEC-only validation
+invalid_v1_mixed,false,separate v2 root
