@@ -1,0 +1,4 @@
+path,status,sha256,source,job,usable
+artifacts/m5_0b_invalid_v1/benchmark_manifest.jsonl,invalid,retained-v1-manifest,M5.0-B v1,32109,false
+artifacts/m5_0b_invalid_v1/netlists/m5b_g000_c0.v,invalid,retained-v1-netlist,M5.0-B v1,32109,false
+reports/m5_0b_invalid_v1_logs/experiment.slurm,invalid,retained-failure-script,M5.0-B v1,32109,false

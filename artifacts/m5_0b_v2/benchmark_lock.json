@@ -1,0 +1,8 @@
+{
+  "abc_read_during_acceptance": false,
+  "config_sha256": "f9ef754a99c7165e8a99137aac21ed442a514a80c6a929b83dc9c5ee15b0402a",
+  "fingerprint": "d04417a117eeb699111140352971d422aedc1593444c65d6b0debdea48fb1035",
+  "generator": "m5_0b1 emitter recovery",
+  "manifest_sha256": "91c2779a70fe55698321193dda54c3136c2d5ee7bb329d35a07d53b9e5232810",
+  "state": "frozen_pre_abc"
+}

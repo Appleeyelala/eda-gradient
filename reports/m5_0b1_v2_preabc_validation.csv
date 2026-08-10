@@ -1,0 +1,6 @@
+check,result,evidence
+parser,160/160,all v2 netlists accepted by smoke-compatible non-ANSI emitter
+candidate_reference_cec,160/160,manifest CEC flags and group smoke 4/4
+legal_extraction,160/160,structural acceptance only
+abc_area_used_for_acceptance,false,v2 builder has no area input
+invalid_v1_mixed,false,separate artifacts/m5_0b_v2 root
