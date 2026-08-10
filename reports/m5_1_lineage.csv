@@ -1,0 +1,6 @@
+item,value
+scope,exact joint expectation over M5.0 acyclic hard extractions
+abc_area_read,false
+s2_s3_inputs,false
+predictor_training,false
+approximate_reachability,false
