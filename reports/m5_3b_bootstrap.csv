@@ -1,0 +1,5 @@
+comparison,mean_difference,median_difference,ci95_low,ci95_high,wins,ties,losses,bootstrap_resamples,bootstrap_seed
+predictor_minus_proxy,0.0,0.0,0.0,0.0,0,200,0,5000,2026052
+soft_corner_minus_proxy,0.0,0.0,0.0,0.0,0,200,0,5000,2026052
+gradient_minus_proxy,0.0,0.0,0.0,0.0,0,200,0,5000,2026052
+gradient_minus_predictor,0.0,0.0,0.0,0.0,0,200,0,5000,2026052
