@@ -16,7 +16,7 @@
   "baseline_adjudication": "complete",
   "benchmark_unchanged": true,
   "canonical_proxy_field": "unique_dag_node_count",
-  "correction_commit": "f835a67914b67578d7a5abb297a8021864f78fe1",
+  "correction_commit": "61bade684907abb99c58b0ae5e472b1842980093",
   "evaluation_api": "m4_4b2_evaluation_api.py",
   "independent_confirmation": false,
   "input_hashes": {
