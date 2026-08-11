@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "training_groups": "all_40_historical_development_groups",
+  "target": "abc_mapped_area",
+  "features": "canonical_proxy_plus_bounded_wl",
+  "model": "Ridge",
+  "alpha_grid": [0.0001, 0.01, 1.0, 10.0, 100.0],
+  "alpha_selection": "group_aware_cv_mean_group_hard_abc_regret_then_larger_alpha",
+  "near_constant_variance": 1e-12,
+  "duplicate_keep": "lexicographically_smallest",
+  "fresh_data_used_for_fit": false
+}
