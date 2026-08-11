@@ -1,0 +1,14 @@
+protocol,config,resamples,seed,mean_difference_vs_proxy
+P1_fold_0,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P1_fold_1,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P1_fold_2,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P1_fold_3,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P1_fold_4,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P2_R0_small_shallow,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P2_R1_medium_deeper,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P2_R2_high_fanout_shared,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P2_R3_nested_reconvergent,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P2_R4_polarity_heavy,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P2_R5_two_eclass_interaction,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P3-A,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
+P3-B,B_proxy_residual_wl,5000,2026052,not computed without separate proxy baseline
