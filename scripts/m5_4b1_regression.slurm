@@ -10,4 +10,5 @@
 #SBATCH --export=NONE
 set -Eeuo pipefail
 cd /data/wushangge/eda-gradient-m3
+export PYTHONPATH=/data/wushangge/eda-gradient-m3
 pytest -q --import-mode=importlib tests
