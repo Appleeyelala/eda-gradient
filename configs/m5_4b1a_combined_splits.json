@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "seed": 20260541,
+  "algorithm": "component_size_desc_seeded_hash_greedy_v1",
+  "p1_folds": 5,
+  "p2": "reference_d2_split_lock",
+  "p3": {
+    "P3-A": {"train_sources": ["D0", "D2"], "test_sources": ["D1"]},
+    "P3-B": {"train_sources": ["D0", "D1"], "test_sources": ["D2"]}
+  },
+  "label_blind_fields": ["abc_mapped_area", "mapped_cells", "winner", "rank", "regret", "proxy_score", "predictor_score", "gradient_choice", "s2", "s3"]
+}
