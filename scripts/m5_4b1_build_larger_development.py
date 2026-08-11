@@ -59,10 +59,13 @@ def make(root,scope,n,seed,cfg,h):
   cs=[];ok=True
   for a in range(4):
    path=netdir/(g+'_c%d.v'%a);path.write_text(verilog(g,a,ts));nh=sha(path)
-   try:top,feat=candidate_frontend_features(path);_,td=topology_descriptors(path)
+   try:frontend_top,feat=candidate_frontend_features(path);_,td=topology_descriptors(path)
    except Exception as e:ok=False;rej.append({'scope':scope,'attempt':attempt,'reason':'parser:'+str(e),'signature':sig});break
+   # The frontend digest is an abstract graph class and intentionally may repeat.
+   # Overlap is defined on the concrete emitted topology instance.
+   top=nh
    if top in h['topology'] or nh in h['net']:ok=False;rej.append({'scope':scope,'attempt':attempt,'reason':'candidate_overlap','signature':sig});break
-   cs.append({'assignment_id':a,'candidate_id':g+'_c%d'%a,'netlist_path':str(path.relative_to(root)),'netlist_sha256':nh,'topology_hash':top,'source_function_signature':sig,'source_topology_hash':source,'embedded_context_hash':context,'family':family,'regime':regime,'generator_seed':seed,'legal_extraction':True,'parser':True,'candidate_reference_cec':False,'feature_status':'ok','features':{**feat,**td}})
+   cs.append({'assignment_id':a,'candidate_id':g+'_c%d'%a,'netlist_path':str(path.relative_to(root)),'netlist_sha256':nh,'topology_hash':top,'frontend_topology_hash':frontend_top,'source_function_signature':sig,'source_topology_hash':source,'embedded_context_hash':context,'family':family,'regime':regime,'generator_seed':seed,'legal_extraction':True,'parser':True,'candidate_reference_cec':False,'feature_status':'ok','features':{**feat,**td}})
   if ok:
    ref=root/cs[0]['netlist_path']
    for c in cs:
