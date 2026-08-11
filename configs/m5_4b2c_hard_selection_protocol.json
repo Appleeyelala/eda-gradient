@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "stage": "M5.4-B2C Conservative Hard-Selection Protocol Preregistration",
+  "base_commit": "d4976d9520093b2cb18f50b04e24b0b0bc9e81a7",
+  "historical_locks": {
+    "canonical_baseline": "f7ce5c02f23fb0b405ce8329061e5a8a4b3846f04d78a04fe751582afb308078",
+    "combined_split": "77f81a133c73efe96cc9aac92087295dae4794f6cc806d77b0c6fe2b9fc80ce2"
+  },
+  "data_status": "consumed_development_for_protocol_design",
+  "tie_tolerance": 1e-9,
+  "feature_family": ["canonical_proxy_scalar", "bounded_wl_features"],
+  "primary": {
+    "name": "A_proxy_challenger_logistic_with_abstention",
+    "pair_orientation": "challenger_minus_proxy",
+    "label": "area(challenger) < area(proxy) - tie_tolerance",
+    "pairs_per_group": 3,
+    "group_weighting": "group total weight equal",
+    "inference": "override proxy only when challenger probability >= threshold"
+  },
+  "controls": ["B_pairwise_ridge_with_abstention", "C_residual_ridge_with_abstention", "D_proxy_only"],
+  "grids": {
+    "logistic_C": [0.0001, 0.01, 1.0, 10.0, 100.0],
+    "override_probability_threshold": [0.55, 0.65, 0.75, 0.85, 0.95],
+    "ridge_alpha": [0.0001, 0.01, 1.0, 10.0, 100.0, 1000.0],
+    "ridge_standardized_override_margin": [0.25, 0.5, 1.0, 2.0]
+  },
+  "inner_cv_selection_lexicographic": [
+    "maximize_net_corrections",
+    "require_corrections_greater_than_new_errors",
+    "minimize_mean_abc_regret",
+    "maximize_tie_aware_recovery",
+    "maximize_override_precision",
+    "prefer_higher_override_threshold",
+    "prefer_stronger_regularization"
+  ],
+  "no_qualifying_inner_config": "proxy_only",
+  "stabilization": {
+    "zero_variance_filter": true,
+    "near_constant_filter": true,
+    "exact_duplicate_filter": "retain_lexicographically_smallest",
+    "scaler": "train_only_standard_scaler",
+    "svd_relative_singular_value_tolerance": 1e-10,
+    "failure": "proxy_only_no_clipping"
+  },
+  "d3_primary_success_gate": {
+    "net_corrections_positive": true,
+    "corrections_greater_than_new_errors": true,
+    "mean_regret_at_most_proxy": true,
+    "paired_bootstrap_not_supporting_degradation": true,
+    "regimes_with_nonnegative_net_corrections_at_least": "5/6",
+    "override_precision_at_least": 0.6,
+    "legal_parser_candidate_reference_cec_mapped_cec": "100%",
+    "no_leakage": true
+  },
+  "prohibitions": ["no_D0_D1_D2_training", "no_threshold_trials", "no_gradient", "no_ABC_mapping", "no_D3", "no_confirmation"]
+}
