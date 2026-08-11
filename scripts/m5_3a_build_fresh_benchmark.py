@@ -59,7 +59,7 @@ def make_set(root,scope,count,seed,historical,cfg):
  while len(groups)<count:
   attempt+=1; terms=tuple(sorted(rng.sample(range(16),4))); signature=truth_signature(terms); gid=('m5_3a_p%03d' if scope=='pilot' else 'm5_3a_f%03d')%len(groups)
   # Signature and literal-set topology identity are generated before any prediction.
-  low,high=cfg['redundant_sop_repeat_range']; repeat_count=low+(len(groups)%(high-low+1))
+  low,high=cfg.get('redundant_sop_repeat_range',[1,1]); repeat_count=low+(len(groups)%(high-low+1))
   source_topology=sha_bytes(('sop4:'+','.join(map(str,terms))+':repeat:'+str(repeat_count)).encode()); context=sha_bytes(('context:v1:'+','.join(map(str,terms))+':repeat:'+str(repeat_count)).encode())
   if signature in historical['function'] or source_topology in historical['topology'] or context in historical['context'] or signature in used:
    rejections.append({'scope':scope,'attempt':attempt,'reason':'historical_or_within_function_topology_context_overlap','signature':signature});continue
