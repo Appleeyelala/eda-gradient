@@ -1,0 +1,11 @@
+check,passed
+benchmark_fingerprint,True
+prediction_fingerprint,True
+model_bundle,True
+benchmark_labels_zero,True
+prediction_labels_zero,True
+manifest_200_groups,True
+prediction_800_rows,True
+prediction_no_abc_fields,True
+candidate_hashes,True
+legal_parser_cec,True
