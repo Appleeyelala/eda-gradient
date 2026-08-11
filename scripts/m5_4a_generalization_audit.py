@@ -62,7 +62,7 @@ def main():
  # Fold/final coefficient stability in raw coordinates.
  stab=[];fold_rows=[]
  for b in folds:
-  fb=b['freeze_bundle']; fs=fb['features']; sc=np.asarray(fb['scale']); co=np.asarray(fb['coef']); raw={n:float(v/s) for n,v,s in zip(fs,co,sc)}; wlvals=[abs(v) for n,v in raw.items() if n.startswith('wl_')];fold_rows.append({'fold':b['fold'],'alpha':b['alpha'],'retained_features':len(fs),'retained_wl':sum(n.startswith('wl_') for n in fs),'proxy_raw_coefficient':raw.get('proxy',0.0),'wl_raw_l2':float(np.linalg.norm(wlvals)),'intercept':fb['intercept']})
+  fb=b['freeze_bundle']; fs=fb['features']; sc=np.asarray(fb['scale']); co=np.asarray(fb['coef']); raw={n:float(v/s) for n,v,s in zip(fs,co,sc)}; wlvals=[abs(v) for n,v in raw.items() if n.startswith('wl_')];fold_rows.append({'fold':b['fold'],'alpha':fb['alpha'],'retained_features':len(fs),'retained_wl':sum(n.startswith('wl_') for n in fs),'proxy_raw_coefficient':raw.get('proxy',0.0),'wl_raw_l2':float(np.linalg.norm(wlvals)),'intercept':fb['intercept']})
  for n in names:
   vals=[];present=0
   for b in folds:
