@@ -15,12 +15,15 @@ def term(index):
  bits=[]
  for pi in range(4): bits.append(('pi%d'%pi) if index&(1<<pi) else ('!pi%d'%pi))
  return '('+' & '.join(bits)+')'
-def source_expression(terms,variant):
+def source_expression(terms,variant,repeat_count):
  t=[term(x) for x in terms]
  forms=[f'((({t[0]} | {t[1]}) | {t[2]}) | {t[3]})',f'(({t[0]} | {t[1]}) | ({t[2]} | {t[3]}))',f'({t[0]} | ({t[1]} | ({t[2]} | {t[3]})))',f'(({t[0]} | {t[2]}) | ({t[1]} | {t[3]}))']
- return forms[variant]
-def verilog(gid,assignment,terms):
- module='fresh_source_%s_%d'%(gid,assignment); expr=source_expression(terms,assignment)
+ # Repeating an existing product term is a Boolean identity (x | x == x),
+ # while the bounded, seed-derived count creates a genuinely new frontend
+ # topology instance rather than a renamed copy of an historical wrapper.
+ return '('+forms[variant]+' | '+' | '.join([t[0]]*repeat_count)+')'
+def verilog(gid,assignment,terms,repeat_count):
+ module='fresh_source_%s_%d'%(gid,assignment); expr=source_expression(terms,assignment,repeat_count)
  # The two-module conservative grammar is intentionally compatible with M5.1 parsing.
  return '\n'.join([f'module {module} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;',f'assign y = {expr};','endmodule','',f'module {gid}_c{assignment} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;','wire q; ',f'{module} u_source (pi0, pi1, pi2, pi3, q);','wire c0;','wire c1;','assign c0 = q & pi0;','assign c1 = q | pi1;','assign y = c0 & c1;','endmodule',''])+'\n'
 def historical_identities(root):
@@ -56,12 +59,13 @@ def make_set(root,scope,count,seed,historical,cfg):
  while len(groups)<count:
   attempt+=1; terms=tuple(sorted(rng.sample(range(16),4))); signature=truth_signature(terms); gid=('m5_3a_p%03d' if scope=='pilot' else 'm5_3a_f%03d')%len(groups)
   # Signature and literal-set topology identity are generated before any prediction.
-  source_topology=sha_bytes(('sop4:'+','.join(map(str,terms))).encode()); context=sha_bytes(('context:v1:'+','.join(map(str,terms))).encode())
+  low,high=cfg['redundant_sop_repeat_range']; repeat_count=low+(len(groups)%(high-low+1))
+  source_topology=sha_bytes(('sop4:'+','.join(map(str,terms))+':repeat:'+str(repeat_count)).encode()); context=sha_bytes(('context:v1:'+','.join(map(str,terms))+':repeat:'+str(repeat_count)).encode())
   if signature in historical['function'] or source_topology in historical['topology'] or context in historical['context'] or signature in used:
    rejections.append({'scope':scope,'attempt':attempt,'reason':'historical_or_within_function_topology_context_overlap','signature':signature});continue
   candidates=[]; valid=True
   for a in range(4):
-   path=nets/(gid+'_c%d.v'%a); path.write_text(verilog(gid,a,terms)); net_hash=sha_file(path)
+   path=nets/(gid+'_c%d.v'%a); path.write_text(verilog(gid,a,terms,repeat_count)); net_hash=sha_file(path)
    try: top_hash,features=candidate_frontend_features(path); parser=True
    except Exception as exc: parser=False; valid=False; top_hash='';features={};rejections.append({'scope':scope,'attempt':attempt,'reason':'parser:'+str(exc),'signature':signature});break
    if top_hash in historical['topology'] or net_hash in historical['netlist']:

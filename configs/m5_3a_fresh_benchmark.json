@@ -6,6 +6,7 @@
   "candidates_per_group": 4,
   "selectors": [2, 2],
   "source_term_count": 4,
+  "redundant_sop_repeat_range": [1, 200],
   "families": ["T0_exact_duplicate_control", "T1_m2_equivalent_topology", "T2_factored_distributed", "T3_balanced_unbalanced", "T4_polarity_variant", "T5_cut_profile_variant", "T6_shared_context_topology", "T7_two_eclass_interaction"],
   "acceptance": ["acyclic_extraction", "verilog_parser", "candidate_reference_cec", "historical_identity_nonoverlap", "artifact_rebuildable"],
   "forbidden_acceptance_inputs": ["abc_mapped_area", "mapped_cells", "s2_s3", "proxy", "predictor_score", "gradient_choice", "wl_variation"],
