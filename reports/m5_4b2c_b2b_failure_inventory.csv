@@ -1,0 +1,11 @@
+item,value,status,protocol_consequence
+B2B_P1_proxy_mean_regret,0.0837837838,verified,canonical baseline remains default choice
+B2B_P1_primary_mean_regret,0.05505,verified,mean regret alone is insufficient
+B2B_P1_corrections,312,verified,retain explicit hard-selection counting
+B2B_P1_new_errors,385,verified,require abstention and positive net corrections
+B2B_P1_net_corrections,-73,verified,primary gate failed
+B2B_bootstrap_model_minus_proxy,-0.02873,verified,does not override hard-selection gate
+B2B_bootstrap_CI,"[-0.03647,-0.02113]",verified,does not override hard-selection gate
+B2B_positive_regimes,R3_and_R5_only,verified,require at least five nonnegative regimes on D3
+B2B_max_condition_number,1.84e238,verified,freeze train-only SVD stabilization
+gradient_scope,predictor_ranking_only,verified,gradient cannot repair predictor hard-choice errors
