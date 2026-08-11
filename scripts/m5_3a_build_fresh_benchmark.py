@@ -26,6 +26,8 @@ def verilog(gid,assignment,terms):
 def historical_identities(root):
  values={'function':set(),'topology':set(),'context':set(),'candidate':set(),'netlist':set(),'seed':set()}
  for path in (root/'artifacts').rglob('*'):
+  if 'm5_3a' in path.relative_to(root/'artifacts').parts:
+   continue
   if not path.is_file() or path.stat().st_size>20_000_000: continue
   if path.suffix not in ('.json','.jsonl','.csv'): continue
   try:
