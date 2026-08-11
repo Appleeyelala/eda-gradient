@@ -13,9 +13,7 @@ def expr(ts,v):
  t=[term(x) for x in ts]; forms=[f'((({t[0]} | {t[1]}) | {t[2]}) | {t[3]})',f'(({t[0]} | {t[1]}) | ({t[2]} | {t[3]}))',f'({t[0]} | ({t[1]} | ({t[2]} | {t[3]})))',f'(({t[0]} | {t[2]}) | ({t[1]} | {t[3]}))'];return forms[v]
 def verilog(g,a,ts):
  sm='m54b1_src_%s_%d'%(g,a)
- # Keep the candidate wrapper first because the repository CEC harness selects
- # the first top-level network in each Verilog file.
- return '\n'.join([f'module {g}_c{a} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;','wire q; ',f'{sm} u_source (pi0, pi1, pi2, pi3, q);','wire c0;','wire c1;','assign c0 = q & pi0;','assign c1 = q | pi1;','assign y = c0 & c1;','endmodule','',f'module {sm} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;',f'assign y = {expr(ts,a)};','endmodule',''])+'\n'
+ return '\n'.join([f'module {sm} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;',f'assign y = {expr(ts,a)};','endmodule','',f'module {g}_c{a} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;','wire q; ',f'{sm} u_source (pi0, pi1, pi2, pi3, q);','wire c0;','wire c1;','assign c0 = q & pi0;','assign c1 = q | pi1;','assign y = c0 & c1;','endmodule',''])+'\n'
 def historical(root):
  out={'function':set(),'topology':set(),'context':set(),'net':set()}
  # Read only immutable manifest/lock summaries; scanning mapping logs can be multi-GB.
