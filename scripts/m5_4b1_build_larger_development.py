@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import argparse,csv,hashlib,json,random,subprocess
+import argparse,csv,hashlib,json,random,subprocess,re,tempfile,os
 from pathlib import Path
 from m5_1_soft_shared_dag import candidate_frontend_features
 from m5_2b_build_features import topology_descriptors
@@ -40,7 +40,18 @@ def historical(root):
   visit(data)
  return out
 def cec(root,ref,cand):
- q=subprocess.run(['/home/share/process/abc/abc','-c',f'cec -n {ref} {cand}'],capture_output=True,text=True);return q.returncode==0 and 'Networks are equivalent' in q.stdout+q.stderr
+ def ordered(path):
+  blocks=re.findall(r'module\s+.*?endmodule',Path(path).read_text(),flags=re.S)
+  if len(blocks)>=2: blocks=[blocks[1],blocks[0]]+blocks[2:]
+  f=tempfile.NamedTemporaryFile('w',suffix='.v',delete=False);f.write('\n\n'.join(blocks)+'\n');f.close();return f.name
+ rr,cc=ordered(ref),ordered(cand)
+ try:
+  q=subprocess.run(['/home/share/process/abc/abc','-c',f'cec -n {rr} {cc}'],capture_output=True,text=True)
+  return q.returncode==0 and 'Networks are equivalent' in q.stdout+q.stderr
+ finally:
+  for p in (rr,cc):
+   try:os.unlink(p)
+   except OSError:pass
 def make(root,scope,n,seed,cfg,h):
  rng=random.Random(seed);base=root/'artifacts/m5_4b1';netdir=base/'netlists'/scope;netdir.mkdir(parents=True,exist_ok=True);groups=[];rej=[];valid=[]
  while len(groups)<n:
