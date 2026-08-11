@@ -1,0 +1,14 @@
+{
+  "benchmark_fingerprint": "6fb4823c870eb46c092b8c46489d268be0b3d82fcdefcdbeb78490aca59fa84c",
+  "feature_schema_hash": "a6195db437a36f5662f90be10afe398cf073a7a2c1533a298d9964aa8d94e0d2",
+  "fingerprint": "1d71c6ad822731b7a1263d221e6848e95ddb6a702685e422b57bc57183b02b30",
+  "formal_abc_mapped_area_count": 0,
+  "gradient_config_hash": "fbbfb98aa6404790f540e60ef1ab20bc4d972b6cac5f91cfb924f026f82319a6",
+  "model_freeze_bundle_hash": "c30a76a38a1cfe0634b59233fc4c03dfd7b34234dfc8b41eb964db0042d17ff7",
+  "model_parameter_hash": "7144a459188d2dc2a79d998c2f9f7d318da06f740b23f1b39adce1ba561578ff",
+  "model_preprocessing_hash": "f86ca2325ca824ce8e18b07194c31951a497878e5244c071aba1cfa697ef1dcc",
+  "model_training_lineage_hash": "b8cc3a7169289fdbcf6b9e790b5dd779119bd2f2927b8683ecd2011f87026038",
+  "prediction_code_commit": "cc1e78f454f57409e592dbf5ea75af9377fdb90f",
+  "prediction_csv_sha256": "0f7f36f5ccb2d67bb3889b6cfc9a3e336e81d407bb43bf2898b64aceac3b398a",
+  "schema_version": 1
+}
