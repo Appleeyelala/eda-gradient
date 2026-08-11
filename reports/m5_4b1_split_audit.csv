@@ -1,0 +1,12 @@
+split,fold,train_groups,test_groups,function_overlap,topology_overlap,context_overlap,abc_used
+source_held_out,0,400,100,0,0,0,False
+source_held_out,1,400,100,0,0,0,False
+source_held_out,2,400,100,0,0,0,False
+source_held_out,3,400,100,0,0,0,False
+source_held_out,4,400,100,0,0,0,False
+regime_held_out,R0_small_shallow,416,84,0,0,0,False
+regime_held_out,R1_medium_deeper,416,84,0,0,0,False
+regime_held_out,R2_high_fanout_shared,417,83,0,0,0,False
+regime_held_out,R3_nested_reconvergent,417,83,0,0,0,False
+regime_held_out,R4_polarity_heavy,417,83,0,0,0,False
+regime_held_out,R5_two_eclass_interaction,417,83,0,0,0,False

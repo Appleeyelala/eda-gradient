@@ -1,0 +1,2 @@
+groups,proxy_mean_regret,proxy_median_regret,proxy_worst_regret,random_mean_regret,oracle_headroom
+500,0.05651999999999999,0.010000000000000009,0.30999999999999983,0.09714500000000004,0.05651999999999999
