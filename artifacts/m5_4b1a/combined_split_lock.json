@@ -1,0 +1,13 @@
+{
+  "candidates": 2960,
+  "combined_lock": "dce8411aa6c67f84d45c4826017dce55dc159e62816b19f3a90808bd490671ce",
+  "config_sha256": "83dfe26742c7729ad646b9bc85a9926dab909cc01324565d8af01ceaef802ed8",
+  "d2_split_lock": "2e4fa6c66145ed14d9f2c121e04a36b206e793870f2d44a2abc0039922f385e5",
+  "fingerprint": "77f81a133c73efe96cc9aac92087295dae4794f6cc806d77b0c6fe2b9fc80ce2",
+  "groups": 740,
+  "identity_component_sha256": "e21b6c3e323688b40c38b4ac1661c75ac581b84cd5062b392d5bbb2e17fceb14",
+  "identity_only_sha256": "f906d1ff272a14301cfcc7a0cf826a144f6be49435a46096f61155924a503803",
+  "label_blindness": true,
+  "manifest_sha256": "e5e8c2bb9295fe2edc8419454aafbc05858aea9c0fd84b862aadf52d8fdcd6e0",
+  "schema_version": 1
+}

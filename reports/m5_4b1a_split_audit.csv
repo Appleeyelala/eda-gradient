@@ -1,0 +1,14 @@
+protocol,fold,train_groups,test_groups,train_candidates,test_candidates,identity_overlap,label_used
+P1,fold_0,592,148,2368,592,0,False
+P1,fold_1,592,148,2368,592,0,False
+P1,fold_2,592,148,2368,592,0,False
+P1,fold_3,592,148,2368,592,0,False
+P1,fold_4,592,148,2368,592,0,False
+P2,R0_small_shallow,416,84,1664,336,0,False
+P2,R1_medium_deeper,416,84,1664,336,0,False
+P2,R2_high_fanout_shared,417,83,1668,332,0,False
+P2,R3_nested_reconvergent,417,83,1668,332,0,False
+P2,R4_polarity_heavy,417,83,1668,332,0,False
+P2,R5_two_eclass_interaction,417,83,1668,332,0,False
+P3-A,source,540,200,2160,800,0,False
+P3-B,source,240,500,960,2000,0,False
