@@ -13,7 +13,7 @@ def test_preunlock_and_explicit_locks():
  assert len(rd('artifacts/m5_3a/frozen_predictions.csv'))==800
 def test_formal_ground_truth_complete_and_joined():
  m=jl('artifacts/m5_3b/formal_mapping.jsonl');j=rd('reports/m5_3b_candidate_results.csv');assert len(m)==800 and len(j)==800
- assert all(x['mapping_status']=='completed' and x['mapped_cec']=='True' and float(x['abc_mapped_area'])>=0 for x in m)
+ assert all(x['mapping_status']=='completed' and x['mapped_cec'] is True and float(x['abc_mapped_area'])>=0 for x in m)
  assert all(x['gradient_candidate']==x['predictor_candidate'] for x in j)
 def test_no_pilot_and_prediction_area_integrity():
  j=rd('reports/m5_3b_candidate_results.csv');assert not any(x['group_id'].startswith('m5_3a_p') for x in j)
