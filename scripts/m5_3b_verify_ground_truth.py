@@ -4,8 +4,10 @@ from pathlib import Path
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def rows(p):
  with Path(p).open() as h:return list(csv.DictReader(h))
+def jsonl(p):
+ return [json.loads(x) for x in Path(p).read_text().splitlines() if x.strip()]
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,required=True);a=ap.parse_args();r=a.root.resolve();o=r/'artifacts/m5_3b';m=[json.loads(x) for x in (r/'artifacts/m5_3a/fresh_manifest.jsonl').read_text().splitlines()];maprows=rows(o/'formal_mapping.jsonl'); pred=rows(r/'artifacts/m5_3a/frozen_predictions.csv'); keys=lambda x:(x['group_id'],str(x.get('assignment_id',x.get('assignment'))),x['candidate_id'],x['topology_hash'],x['netlist_sha256']); mk={keys(x):x for x in maprows};pk={keys(x):x for x in pred}; joined=[];fail=[]
+ ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,required=True);a=ap.parse_args();r=a.root.resolve();o=r/'artifacts/m5_3b';m=jsonl(r/'artifacts/m5_3a/fresh_manifest.jsonl');maprows=jsonl(o/'formal_mapping.jsonl'); pred=rows(r/'artifacts/m5_3a/frozen_predictions.csv'); keys=lambda x:(x['group_id'],str(x.get('assignment_id',x.get('assignment'))),x['candidate_id'],x['topology_hash'],x['netlist_sha256']); mk={keys(x):x for x in maprows};pk={keys(x):x for x in pred}; joined=[];fail=[]
  for k,p in pk.items():
   q=mk.get(k)
   if q is None: fail.append({'key':repr(k),'reason':'missing_ground_truth'})
