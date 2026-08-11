@@ -15,8 +15,13 @@ def verilog(g,a,ts):
  sm='m54b1_src_%s_%d'%(g,a);return '\n'.join([f'module {sm} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;',f'assign y = {expr(ts,a)};','endmodule','',f'module {g}_c{a} (pi0, pi1, pi2, pi3, y);','input pi0, pi1, pi2, pi3;','output y;','wire q; ',f'{sm} u_source (pi0, pi1, pi2, pi3, q);','wire c0;','wire c1;','assign c0 = q & pi0;','assign c1 = q | pi1;','assign y = c0 & c1;','endmodule',''])+'\n'
 def historical(root):
  out={'function':set(),'topology':set(),'context':set(),'net':set()}
- for p in (root/'artifacts').rglob('*'):
-  if 'm5_4b1' in p.parts or not p.is_file() or p.suffix not in ('.json','.jsonl','.csv') or p.stat().st_size>20_000_000:continue
+ # Read only immutable manifest/lock summaries; scanning mapping logs can be multi-GB.
+ candidates=[root/'artifacts/m5_0b_v2/benchmark_manifest.jsonl',
+             root/'artifacts/m5_3a/fresh_manifest.jsonl',
+             root/'artifacts/m5_3a/fresh_benchmark_lock.json',
+             root/'artifacts/m5_3b/ground_truth_lock.json']
+ for p in candidates:
+  if not p.is_file() or p.stat().st_size>20_000_000:continue
   try: data=list(csv.DictReader(p.open())) if p.suffix=='.csv' else ([json.loads(x) for x in p.read_text().splitlines() if x.strip()] if p.suffix=='.jsonl' else [json.loads(p.read_text())])
   except Exception:continue
   def visit(x):
