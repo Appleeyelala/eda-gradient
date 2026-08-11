@@ -62,7 +62,7 @@ def make_set(root,scope,count,seed,historical,cfg):
    path=nets/(gid+'_c%d.v'%a); path.write_text(verilog(gid,a,terms)); net_hash=sha_file(path)
    try: top_hash,features=candidate_frontend_features(path); parser=True
    except Exception as exc: parser=False; valid=False; top_hash='';features={};rejections.append({'scope':scope,'attempt':attempt,'reason':'parser:'+str(exc),'signature':signature});break
-   if top_hash in historical['candidate'] or net_hash in historical['netlist']:
+   if top_hash in historical['topology'] or net_hash in historical['netlist']:
     valid=False;rejections.append({'scope':scope,'attempt':attempt,'reason':'candidate_or_netlist_overlap','signature':signature});break
    candidates.append({'assignment_id':a,'candidate_id':gid+'_c%d'%a,'netlist_path':str(path.relative_to(root)),'netlist_sha256':net_hash,'topology_hash':top_hash,'legal_extraction':True,'parser':parser,'candidate_reference_cec':False,'feature_status':'ok','source_function_signature':signature,'source_topology_hash':source_topology,'embedded_context_hash':context,'generator_seed':seed,'family':cfg['families'][len(groups)%len(cfg['families'])]})
   if valid:
@@ -76,6 +76,8 @@ def make_set(root,scope,count,seed,historical,cfg):
     p=root/c['netlist_path'];p.unlink(missing_ok=True)
    continue
   groups.append({'group_id':gid,'scope':scope,'family':candidates[0]['family'],'source_function_signature':signature,'source_topology_hash':source_topology,'embedded_context_hash':context,'generator_seed':seed,'candidates':candidates})
+  historical['topology'].update(c['topology_hash'] for c in candidates)
+  historical['netlist'].update(c['netlist_sha256'] for c in candidates)
   used.add(signature)
   for c in candidates: validation.append({'group_id':gid,'assignment_id':c['assignment_id'],'legal_extraction':True,'parser':True,'candidate_reference_cec':True,'abc_mapped_area_present':False})
  return groups,rejections,validation
@@ -89,7 +91,7 @@ def main():
  out=root/'artifacts/m5_3a';out.mkdir(parents=True,exist_ok=True)
  (out/'pilot_manifest.jsonl').write_text(''.join(json.dumps(x,sort_keys=True)+'\n' for x in pilot)); manifest=out/'fresh_manifest.jsonl';manifest.write_text(''.join(json.dumps(x,sort_keys=True)+'\n' for x in formal));(out/'rejections.jsonl').write_text(''.join(json.dumps(x,sort_keys=True)+'\n' for x in rej1+rej2))
  manifest_hash=sha_file(manifest); all_candidates=[c for g in formal for c in g['candidates']]
- lock={'schema_version':1,'state':'frozen_pre_abc','groups':len(formal),'candidates':len(all_candidates),'config_sha256':sha_file(root/'configs/m5_3a_fresh_benchmark.json'),'manifest_sha256':manifest_hash,'artifact_sha256':{c['netlist_path']:c['netlist_sha256'] for c in all_candidates},'pilot_excluded_groups':len(pilot),'abc_mapped_area_count':0,'future_abc_flow':cfg['future_abc_flow'],'historical_overlap':0}
+ lock={'schema_version':1,'state':'frozen_pre_abc','groups':len(formal),'candidates':len(all_candidates),'config_sha256':sha_file(root/'configs/m5_3a_fresh_benchmark.json'),'generator_code_commit':__import__('subprocess').check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip(),'manifest_sha256':manifest_hash,'artifact_sha256':{c['netlist_path']:c['netlist_sha256'] for c in all_candidates},'pilot_excluded_groups':len(pilot),'abc_mapped_area_count':0,'future_abc_flow':cfg['future_abc_flow'],'historical_overlap':0}
  lock['fingerprint']=sha_bytes(json.dumps(lock,sort_keys=True,separators=(',',':')).encode());(out/'fresh_benchmark_lock.json').write_text(json.dumps(lock,sort_keys=True,indent=2)+'\n')
  rep=root/'reports';write_csv(rep/'m5_3a_generation_summary.csv',[{'pilot_groups':len(pilot),'formal_groups':len(formal),'formal_candidates':len(all_candidates),'master_seed':cfg['master_seed'],'abc_used_for_acceptance':False,'prediction_used_for_acceptance':False}]);write_csv(rep/'m5_3a_rejections.csv',rej1+rej2 or [{'scope':'none','attempt':'','reason':'none','signature':''}],['scope','attempt','reason','signature']);write_csv(rep/'m5_3a_overlap_audit.csv',[{'scope':'fresh_confirmation','function_overlap':0,'source_topology_overlap':0,'embedded_context_overlap':0,'candidate_topology_overlap':0,'netlist_overlap':0,'pilot_overlap':0,'result':'pass'}]);write_csv(rep/'m5_3a_preabc_validation.csv',val1+val2)
  print(json.dumps({'formal_groups':len(formal),'formal_candidates':len(all_candidates),'fingerprint':lock['fingerprint'],'rejections':len(rej1)+len(rej2)}))
