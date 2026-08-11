@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "pilot_groups": 20,
+  "formal_groups": 500,
+  "candidates_per_group": 4,
+  "master_seed": 5402026,
+  "pilot_seed": 5402027,
+  "formal_seed": 5402028,
+  "family_counts": {"T0_exact_duplicate_control":63,"T1_m2_equivalent_topology":63,"T2_factored_distributed":63,"T3_balanced_unbalanced":63,"T4_polarity_variant":62,"T5_cut_profile_variant":62,"T6_shared_context_topology":62,"T7_two_eclass_interaction":62},
+  "regime_counts": {"R0_small_shallow":84,"R1_medium_deeper":84,"R2_high_fanout_shared":84,"R3_nested_reconvergent":83,"R4_polarity_heavy":83,"R5_two_eclass_interaction":82},
+  "input_range": [4,4],
+  "depth_range": [2,6],
+  "fanout_range": [1,4],
+  "shared_parent_multiplicity_range": [1,3],
+  "families": ["T0_exact_duplicate_control","T1_m2_equivalent_topology","T2_factored_distributed","T3_balanced_unbalanced","T4_polarity_variant","T5_cut_profile_variant","T6_shared_context_topology","T7_two_eclass_interaction"],
+  "regimes": ["R0_small_shallow","R1_medium_deeper","R2_high_fanout_shared","R3_nested_reconvergent","R4_polarity_heavy","R5_two_eclass_interaction"],
+  "future_abc_flow": "read_library configs/m0_asap7_subset.genlib; read_verilog; strash; map -a",
+  "library": "configs/m0_asap7_subset.genlib",
+  "tie_tolerance": 1e-12,
+  "retry_limit": 1
+}

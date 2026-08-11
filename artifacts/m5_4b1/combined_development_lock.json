@@ -1,0 +1,12 @@
+{
+  "candidates": 2960,
+  "fingerprint": "dce8411aa6c67f84d45c4826017dce55dc159e62816b19f3a90808bd490671ce",
+  "groups": 740,
+  "m5_3_status_preserved": true,
+  "manifest_sha256": "96db3425c119a98a89f7b364d3e42369efeb729ed84dc187133b1069f220ea3e",
+  "sources": {
+    "D0": 40,
+    "D1": 200,
+    "D2": 500
+  }
+}

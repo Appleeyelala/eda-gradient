@@ -1,0 +1,10 @@
+{
+  "candidates": 2000,
+  "fingerprint": "e6c41cfdaf473cbc3db2c16c43f58e5b493769784f1afec0d7f3021ef7fadeae",
+  "flow": "read_library; read_verilog; strash; map -a",
+  "groups": 500,
+  "library_sha256": "249e5506a82552273e29aab7b1d7409c776dacba079c122b8246177b4e6ec788",
+  "manifest_sha256": "f61a5149f76b7f4a0dd232fe90aecc517cd63a020db1d363b65ceec58f9c3417",
+  "mapped_cec_count": 2000,
+  "mapping_sha256": "bac893b3ff1551fdc997875d56298562db9365495f5276971129b269698705c4"
+}
