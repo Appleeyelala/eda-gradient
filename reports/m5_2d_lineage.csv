@@ -1,0 +1,4 @@
+item,value
+scope,frozen M5.2-C Ridge + exact M5.1 soft expectation
+abc_remapping,false
+selector_gradient,audit only; no predictor retraining

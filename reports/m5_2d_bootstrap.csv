@@ -1,0 +1,2 @@
+comparison,mean_difference,bootstrap_resamples,seed
+gradient_minus_proxy,-0.02175,5000,2026052

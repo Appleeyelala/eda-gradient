@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "primary_predictor": "absolute_proxy_wl",
+  "temperature": 0.08,
+  "steps": 250,
+  "initial_logits": [0.0, 0.0],
+  "optimizer": "Adam",
+  "learning_rate": 0.08,
+  "hardening": "per-selector argmax; encode 2*a+b",
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 2026052,
+  "secondary": "proxy-residual/WL exploratory only"
+}
