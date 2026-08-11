@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "scope": "read_only_post_confirmation_diagnostic",
+  "fresh_data_role": "consumed_diagnostic_data",
+  "no_refit": true,
+  "no_abc_rerun": true,
+  "tie_tolerance": 1e-12,
+  "datasets": ["m5_2_development_40_groups", "m5_3_fresh_consumed_200_groups"],
+  "root_cause_labels": ["A_finalization_failure", "B_distribution_shift", "C_proxy_margin_dominance", "D_small_sample_motif_instability", "E_multiple_factors"]
+}

@@ -1,0 +1,5 @@
+item,value
+scope,read-only post-confirmation diagnostic; fresh benchmark consumed
+model_mutation,none
+abc_rerun,none
+fresh_labels_role,diagnostic only
