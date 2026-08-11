@@ -1,0 +1,41 @@
+{
+  "D0": {
+    "corrected_value": 0.062,
+    "legacy_value": 0.062
+  },
+  "D1": {
+    "corrected_value": 0.08385,
+    "legacy_value": 0.08385
+  },
+  "D2": {
+    "corrected_value": 0.0855,
+    "error_classification": "fixed_assignment_used_as_proxy_choice",
+    "legacy_value": 0.05652
+  },
+  "affected_dataset": "D2",
+  "baseline_adjudication": "complete",
+  "benchmark_unchanged": true,
+  "canonical_proxy_field": "unique_dag_node_count",
+  "correction_commit": "61bade684907abb99c58b0ae5e472b1842980093",
+  "evaluation_api": "m4_4b2_evaluation_api.py",
+  "independent_confirmation": false,
+  "input_hashes": {
+    "D0": {
+      "labels": "2ef6e7936bc8400acc330f86ab337e8cfefaa55324765837f91528e531724ddc",
+      "manifest": "91c2779a70fe55698321193dda54c3136c2d5ee7bb329d35a07d53b9e5232810"
+    },
+    "D1": {
+      "labels": "86cb893de21aacae3b5a6625a01a8dc55a8954305f334913e92ac18b84349b1a",
+      "manifest": "4377d57ef40a5c34deff8d23244affc6c26540d82ea3c4fadf4ad5297ba8541b"
+    },
+    "D2": {
+      "labels": "bac893b3ff1551fdc997875d56298562db9365495f5276971129b269698705c4",
+      "manifest": "f61a5149f76b7f4a0dd232fe90aecc517cd63a020db1d363b65ceec58f9c3417"
+    }
+  },
+  "labels_unchanged": true,
+  "old_script": "scripts/m5_4b1_analyze.py",
+  "predictor_training": "not_started",
+  "score_direction": "minimize",
+  "tie_break": "minimum candidate ID"
+}

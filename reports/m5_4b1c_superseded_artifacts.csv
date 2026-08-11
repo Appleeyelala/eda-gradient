@@ -1,0 +1,6 @@
+path,status,reason,replacement
+scripts/m5_4b1_analyze.py,superseded,D2 proxy used assignment_id=0 instead of canonical argmin,reports/m5_4b1c_corrected_baseline_by_group.csv
+reports/m5_4b1_d2_baseline_summary.csv,superseded,D2 proxy used assignment_id=0 instead of canonical argmin,reports/m5_4b1c_corrected_baseline_by_dataset.csv
+reports/m5_4b1_d2_group_summary.csv,superseded,proxy columns only; ABC data unchanged,reports/m5_4b1c_corrected_baseline_by_group.csv
+reports/m5_4b1_combined_summary.csv,superseded,combined baseline interpretation depends on invalid D2 proxy,artifacts/m5_4b1c/canonical_proxy_baseline_lock.json
+PR #39 / b9eb5fff,superseded,incomplete draft consumed invalid D2 baseline,B2B after B1C lock

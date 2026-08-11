@@ -1,0 +1,4 @@
+dataset,groups,legacy_mean_regret,corrected_mean_regret,legacy_status,exact_recovery,tie_aware_recovery
+D0,40,0.062,0.062,valid,0.525,0.525
+D1,200,0.08385,0.08385000000000004,valid,0.35,0.36
+D2,500,0.05652,0.08550000000000005,superseded,0.32,0.332

@@ -1,0 +1,30 @@
+{
+  "benchmark_unchanged": true,
+  "candidate_and_label_hashes": {
+    "D0": {
+      "labels": "2ef6e7936bc8400acc330f86ab337e8cfefaa55324765837f91528e531724ddc",
+      "manifest": "91c2779a70fe55698321193dda54c3136c2d5ee7bb329d35a07d53b9e5232810"
+    },
+    "D1": {
+      "labels": "86cb893de21aacae3b5a6625a01a8dc55a8954305f334913e92ac18b84349b1a",
+      "manifest": "4377d57ef40a5c34deff8d23244affc6c26540d82ea3c4fadf4ad5297ba8541b"
+    },
+    "D2": {
+      "labels": "bac893b3ff1551fdc997875d56298562db9365495f5276971129b269698705c4",
+      "manifest": "f61a5149f76b7f4a0dd232fe90aecc517cd63a020db1d363b65ceec58f9c3417"
+    }
+  },
+  "canonical_proxy_feature": "unique_dag_node_count",
+  "cec_unchanged": true,
+  "corrected_dataset_summary_hash": "50f688e26b60d39d0a49bfc18715e900731492ed172306db914a75e98b2ff845",
+  "corrected_group_result_hash": "7c528272d251fb25b291741cc2a0c61a761ecc7676dd452c76053caaed8f1f48",
+  "evaluation_api_hash": "1588dab9a3b3129832d27c7b34b681e1e129226374f8ae69fbb91e325113b84a",
+  "fingerprint": "f7ce5c02f23fb0b405ce8329061e5a8a4b3846f04d78a04fe751582afb308078",
+  "kind": "baseline_interpretation_lock",
+  "labels_unchanged": true,
+  "schema_version": 1,
+  "score_direction": "minimize",
+  "split_lock": "77f81a133c73efe96cc9aac92087295dae4794f6cc806d77b0c6fe2b9fc80ce2",
+  "tie_break": "minimum_candidate_id",
+  "tie_tolerance": 1e-09
+}
