@@ -1,0 +1,13 @@
+{
+  "attempted_probes": 500,
+  "complete_legal_parser_cec_probes": 500,
+  "four_way_candidate_diverse_groups": 500,
+  "historical_overlap_free_complete_probes": 500,
+  "manifest_sha256": "b207ce695ce52b2e473a28e4f34866e39558b9aea6b981fadae246fc69583328",
+  "map_a_executions": 0,
+  "s3_two_way_groups": 500,
+  "status": "passed",
+  "unique_candidate_topology_identities": 1980,
+  "unique_canonical_netlist_identities": 495,
+  "unique_parser_topology_identities": 1980
+}
