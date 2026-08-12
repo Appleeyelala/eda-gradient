@@ -1,0 +1,23 @@
+{
+  "stage": "M5.4-B3B1 D3 Zero-Spread Stage-Collapse Audit",
+  "dataset_status": "consumed_development_ground_truth",
+  "selector_evaluation_eligible": false,
+  "reason": "insufficient_qor_information",
+  "independent_confirmation": false,
+  "abc_executable": "/home/share/process/abc/abc",
+  "technology_library": "configs/m0_asap7_subset.genlib",
+  "library_manifest": "configs/m0_library_manifest.csv",
+  "flow": ["read_library", "read_verilog", "print_stats", "write_blif:S2", "strash", "print_stats", "write_blif:S3", "map -a", "print_stats", "write_blif:S4"],
+  "tie_tolerance": 1e-9,
+  "workers": 16,
+  "timeout_seconds": 300,
+  "collapse_classes": {
+    "A_s0_already_identical": "S0 unique structure count equals 1",
+    "B_s1_text_or_emitter_collapse": "S0 > 1 and S1 equals 1",
+    "C_s2_read_verilog_collapse": "S1 > 1 and S2 equals 1",
+    "D_s3_strash_collapse": "S2 > 1 and S3 equals 1",
+    "E_s3_survives_s4_structure_collapses": "S3 > 1 and S4 equals 1",
+    "F_s4_structure_survives_area_ties": "S4 > 1 and area spread <= tie tolerance",
+    "G_other_or_mixed": "otherwise"
+  }
+}
