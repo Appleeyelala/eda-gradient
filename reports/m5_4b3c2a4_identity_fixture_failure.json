@@ -1,0 +1,9 @@
+{
+  "status": "failed_identity_schema_validation",
+  "fixture": "same_function_shared_subgraph_vs_duplicated_subgraphs",
+  "function_identity": "same",
+  "required_structural_identity_v2": "different",
+  "legacy_normalized_blif_hash": "same",
+  "technical_reason": "norm_blif_hash recursively encodes fanin subtrees and does not preserve shared-node/fanout identity.",
+  "consequence": "No canonical_structural_netlist_identity_v2 schema lock, registry-v2 migration, protocol lock, or v5 identity-v2 reconnaissance may be created."
+}

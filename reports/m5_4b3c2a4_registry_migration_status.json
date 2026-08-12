@@ -1,11 +1,11 @@
 {
   "stage": "M5.4-B3C2A4",
-  "status": "failed_registry_migration_incomplete",
+  "status": "failed_identity_schema_validation",
   "legacy_rows": 10200,
   "legacy_fingerprint": "60c8ec94d2cb39edfa3e870f80aa21f99a5da47ede782f1f00961b2ede44f4f6",
   "migration_started": false,
   "reconnaissance_started": false,
-  "reason": "Frozen legacy registry rows do not provide reconstructible netlist/artifact paths or required candidate/parser/structural identity fields. Missing required identity rows are nonzero, so 100% schema-v2 migration cannot be claimed.",
+  "reason": "Raw manifest coverage is 10200/10200 candidate netlists, but the available normalized-BLIF hash fails the required sharing/fanout distinction fixture. It cannot be frozen as canonical_structural_netlist_identity_v2; no compliant v2 algorithm was available to migrate the registry.",
   "example": {
     "candidate_id": "development_g000_c00",
     "candidate_topology_hash": null,
