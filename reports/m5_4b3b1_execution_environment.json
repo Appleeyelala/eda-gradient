@@ -8,4 +8,10 @@
   "telemetry_failures": 0,
   "b3b_mismatches": 0,
   "gpu_requested": false
+  ,"regression_slurm_job": "32458"
+  ,"regression_slurm_state": "COMPLETED"
+  ,"regression_wall_time": "00:00:19"
+  ,"regression_max_rss_kib": 1640
+  ,"focused_tests_passed": 3
+  ,"historical_tests_passed": 239
 }
