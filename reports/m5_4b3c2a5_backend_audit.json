@@ -1,0 +1,9 @@
+{
+  "status": "failed_exact_backend_unavailable",
+  "python_backends": {"networkx": "available_noncanonical_oracle_only", "igraph": "absent", "pynauty": "absent", "bliss": "absent", "graph_tool": "absent"},
+  "system_executables": {"dreadnaut": "absent", "bliss": "absent"},
+  "vendored_sources": ["/data/wushangge/power_ablation_nocg/lingyanprojectnew2/synth_tool/tools/LogicOpt/lib/mockturtle/lib/nauty"],
+  "vendored_source_status": "external unbuilt source; not a dependency of this repository and not a frozen executable/library",
+  "production_canonicalizer_created": false,
+  "reason": "No mature exact canonical-labeling backend is available under the repository dependency policy; a heuristic/WL-only implementation is explicitly prohibited."
+}

@@ -1,0 +1,11 @@
+{
+  "source_branch": "m5_4b3c2a4-canonical-structural-identity-v2",
+  "source_head": "f29dc98af0ea593d7e1d28ce527ec7175f443c82",
+  "tracked_modified_files": [],
+  "untracked_preserved": ["scripts/m5_4b3c2a3_bind_protocol.py", "scripts/m5_4b3c2a3_transaction.py", "tests/m5_4b3c2a3/test_protocol_binding.py", "historical Slurm logs"],
+  "preservation_method": "left untouched; new branch from clean committed base",
+  "files_intentionally_reused": [],
+  "files_intentionally_excluded": ["B3C2A3 qualification implementation prototypes"],
+  "user_changes_lost": false,
+  "status": "verified"
+}
