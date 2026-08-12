@@ -1,0 +1,2 @@
+module d3_src_d3_p000_2 (pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; assign y=((!pi0 & !pi1 & !pi2 & !pi3) | ((!pi0 & pi1 & pi2 & !pi3) | ((pi0 & pi1 & pi2 & !pi3) | ((!pi0 & pi1 & !pi2 & pi3) | (pi0 & pi1 & !pi2 & pi3))))); endmodule
+module d3_p000_c2 (pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q,c0,c1; d3_src_d3_p000_2 u_source(pi0,pi1,pi2,pi3,q); assign c0=q & pi0; assign c1=q | pi1; assign y=c0 & c1; endmodule

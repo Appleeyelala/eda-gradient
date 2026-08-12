@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset_id": "D3",
+  "pilot": {"groups": 20, "candidates_per_group": 4, "master_seed": 5502027, "permanently_excluded": true},
+  "formal": {"groups": 600, "candidates_per_group": 4, "master_seed": 5502028},
+  "split_seed": 5502038,
+  "families": ["T0_exact_duplicate_control", "T1_m2_equivalent_topology", "T2_factored_distributed", "T3_balanced_unbalanced", "T4_polarity_variant", "T5_cut_profile_variant", "T6_shared_context_topology", "T7_two_eclass_interaction"],
+  "regimes": ["R0_small_shallow", "R1_medium_deeper", "R2_high_fanout_shared", "R3_nested_reconvergent", "R4_polarity_heavy", "R5_two_eclass_interaction"],
+  "cell_counts": [[13,13,13,12,12,12],[13,13,12,13,12,12],[13,12,13,12,13,12],[13,12,12,13,12,13],[12,13,13,12,13,12],[12,13,12,13,12,13],[12,12,13,13,13,12],[12,12,13,12,13,13]],
+  "feature_schema": "M5.2-B frozen 233 descriptors",
+  "source_minterm_count": 5,
+  "acceptance_is_label_blind": true,
+  "formal_abc_label_count": 0,
+  "future_mapping_requires_explicit_unlock": true
+}

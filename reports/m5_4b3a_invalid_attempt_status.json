@@ -1,0 +1,9 @@
+{
+  "generator_v1_status": "invalid_capacity_function_signature",
+  "generator_v2_status": "invalid_capacity_parser_topology_identity",
+  "v1_v2_outputs_reused": false,
+  "formal_d3_generated": false,
+  "formal_abc_labels": 0,
+  "predictor_training": false,
+  "gradient_run": false
+}
