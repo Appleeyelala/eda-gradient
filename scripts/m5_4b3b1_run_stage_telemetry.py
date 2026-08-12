@@ -14,7 +14,7 @@ def one(root,cfg,row,job):
  out=root/'artifacts/m5_4b3b1'; paths={s:out/s/(row['candidate_id']+'.blif') for s in ('s2','s3','s4')};[x.parent.mkdir(parents=True,exist_ok=True) for x in paths.values()];started=time.time();base={f:row[f] for f in KEY_FIELDS};base.update({'family':row['family'],'regime':row['regime'],**verilog_stats(root/row['netlist_path']),'ABC_hash':sha(cfg['abc_executable']),'library_hash':sha(root/cfg['technology_library']),'telemetry_flow_hash':digest(cfg['flow']),'runtime_seconds':'','slurm_job_id':job,'telemetry_status':'completed','failure_category':''})
  cmd=f"read_library {root/cfg['technology_library']}; read_verilog {root/row['netlist_path']}; print_stats; write_blif {paths['s2']}; strash; print_stats; write_blif {paths['s3']}; map -a; print_stats; write_blif {paths['s4']}"
  try:
-  p=subprocess.run([cfg['abc_executable'],'-c',cmd,capture_output=True,text=True,timeout=cfg['timeout_seconds']);
+  p=subprocess.run([cfg['abc_executable'],'-c',cmd],capture_output=True,text=True,timeout=cfg['timeout_seconds'])
   if p.returncode or not all(x.exists() for x in paths.values()):raise RuntimeError('abc flow')
   lines=[x for x in p.stdout.splitlines() if 'i/o =' in x]
   for index,stage in enumerate(('s2','s3','s4')):
