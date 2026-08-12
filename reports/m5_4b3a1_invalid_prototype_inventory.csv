@@ -1,0 +1,4 @@
+prototype,job_id,status,accepted_groups,eligible_for_formal_d3,reason
+v3_precleanup,32427,invalid_implementation_attempt,14,false,candidate cleanup/progressive artifact defect; isolated before rerun
+v3_preselector,32428,invalid_semantics_attempt,100,false,did not encode four candidates as two binary selector hard extractions; isolated and not reused
+v3_selector_qualified,32448,qualified,100,false,only valid generator qualification stream

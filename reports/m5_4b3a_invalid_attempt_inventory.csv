@@ -1,0 +1,3 @@
+version,status,job_id,seed,accepted_groups,accepted_candidates,root_cause,eligible_for_d3
+v1,invalid_capacity_function_signature,32421,5502027_and_5502028,0,0,"four-minterm signature space 1820; historical registry 1244; remaining maximum 576 below required 620",false
+v2,invalid_capacity_parser_topology_identity,32422,5502027_and_5502028,1,4,"five-minterm source signatures survived but parser-derived candidate topology identity collapsed; 10:01:02 yielded only one accepted pilot group",false

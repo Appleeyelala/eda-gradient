@@ -1,0 +1,5 @@
+parameter_change,source_hash_changes,netlist_hash_changes,parser_topology_changes,v2_status,v3_status
+minterm function,yes,yes,yes,not enough independent candidate structure,retained
+ordered source OR tree,yes,yes,yes,limited four forms,retained
+reachable identity context depth/operator/support/polarity,no,yes,yes,four fixed contexts,retained; primary capacity expansion
+wire/module names or whitespace,no,yes,no,normalized away,not used for identity

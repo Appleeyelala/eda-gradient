@@ -1,0 +1,4 @@
+scope,collision_class,hash_multiplicity,hashes,diagnosis
+v3_qualification,parser_topology,1,400,none; all accepted parser hashes are unique
+v2_frozen_emitter_probe,parser-derived candidate topology,50,2,source term changes normalize to four fixed assignment DAG shapes
+v2_frozen_emitter_probe,parser-derived candidate topology,100,1,source term changes normalize to four fixed assignment DAG shapes

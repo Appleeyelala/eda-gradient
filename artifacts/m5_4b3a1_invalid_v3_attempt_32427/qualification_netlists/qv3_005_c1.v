@@ -1,0 +1,2 @@
+module d3v3_src_qv3_005_1 (pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; assign y = ((((!pi0 & !pi1 & pi2 & pi3) | (!pi0 & !pi1 & pi2 & !pi3)) | (pi0 & pi1 & !pi2 & !pi3)) | ((!pi0 & pi1 & !pi2 & !pi3) | (pi0 & !pi1 & !pi2 & !pi3))); endmodule
+module qv3_005_c1 (pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; d3v3_src_qv3_005_1 u_source(pi0,pi1,pi2,pi3,q); wire u0; assign u0 = q & (pi0 | !pi0); assign y = u0; endmodule

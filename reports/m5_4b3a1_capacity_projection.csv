@@ -1,0 +1,2 @@
+qualification_groups,qualification_candidates,total_attempts,attempts_per_accepted_group_mean,attempts_per_accepted_group_p95,max_consecutive_parser_identity_rejections,wall_seconds,projected_620_group_seconds,projected_620_group_hours,capacity_gate
+100,400,102,1.0200,1,0,19.4068,120.3224,0.033423,passed

@@ -1,0 +1,2 @@
+version,job_id,elapsed,accepted_groups,accepted_candidates,retained_netlists,diagnosis
+v2,32422,10:01:02,1,4,4,parser-derived candidate topology collisions prevented further label-blind acceptance
