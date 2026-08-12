@@ -1,0 +1,19 @@
+{
+  "stage": "M5.4-B3C2A4",
+  "status": "failed_registry_migration_incomplete",
+  "legacy_rows": 10200,
+  "legacy_fingerprint": "60c8ec94d2cb39edfa3e870f80aa21f99a5da47ede782f1f00961b2ede44f4f6",
+  "migration_started": false,
+  "reconnaissance_started": false,
+  "reason": "Frozen legacy registry rows do not provide reconstructible netlist/artifact paths or required candidate/parser/structural identity fields. Missing required identity rows are nonzero, so 100% schema-v2 migration cannot be claimed.",
+  "example": {
+    "candidate_id": "development_g000_c00",
+    "candidate_topology_hash": null,
+    "parser_topology_hash": null,
+    "netlist_sha256": null,
+    "source_manifest": "artifacts/m4_4b1/benchmark_manifest.jsonl"
+  },
+  "formal_D4_groups": 0,
+  "qualification_groups": 0,
+  "map_a_executions": 0
+}

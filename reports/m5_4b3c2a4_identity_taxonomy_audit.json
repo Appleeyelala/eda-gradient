@@ -1,0 +1,11 @@
+{
+  "function_identity_v1": "truth-table/minterm signature; functional identity only",
+  "frontend_dag_identity_v1": "parser-extracted reachable typed DAG hash with canonical fanin order",
+  "parser_topology_identity_v1": "parser-visible extracted DAG identity; currently implementation-equivalent to frontend hash",
+  "canonical_structural_netlist_identity_v2": "not frozen; requires structured BLIF IR migration and historical source coverage",
+  "s2_diversity_identity_v1": "S2 snapshot mechanism-diversity diagnostic only",
+  "s3_strash_identity_v1": "S3 strash snapshot mechanism-diversity diagnostic only",
+  "bundle_identity_v1": "ordered complete-four-candidate identity; not constructed in this failed stage",
+  "schema_changed": true,
+  "status": "blocked_by_registry_migration"
+}

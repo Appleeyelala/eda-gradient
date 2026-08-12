@@ -1,0 +1,18 @@
+{
+  "source_branch": "m5_4b3c2a3-generator-v5-fresh-qualification",
+  "source_head": "81ca68f59196f941f744f8a4a8f9f6b4aa437510",
+  "changed_files": [
+    "scripts/m5_4b3c2a3_bind_protocol.py",
+    "scripts/m5_4b3c2a3_transaction.py",
+    "tests/m5_4b3c2a3/test_protocol_binding.py"
+  ],
+  "preservation_method": "left untracked and untouched; new branch created from clean commit",
+  "files_reused_in_b3c2a4": [],
+  "files_explicitly_not_reused": [
+    "scripts/m5_4b3c2a3_bind_protocol.py",
+    "scripts/m5_4b3c2a3_transaction.py",
+    "tests/m5_4b3c2a3/test_protocol_binding.py"
+  ],
+  "user_changes_lost": false,
+  "status": "verified"
+}
