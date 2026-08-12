@@ -1,0 +1,8 @@
+{
+  "status": "invalid_semantics_attempt",
+  "reason": "four candidates were not encoded as the two binary selector hard extractions required by the frozen research boundary",
+  "eligible_for_training": false,
+  "eligible_for_evaluation": false,
+  "eligible_for_formal_d3": false,
+  "outputs_reused": false
+}

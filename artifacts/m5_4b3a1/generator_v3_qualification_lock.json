@@ -1,0 +1,41 @@
+{
+  "capacity_report_sha256": "b6df3f8268ef98912878e84e2d8b135996974b99bf2fb64a2f9055651c847e92",
+  "collision_audit_sha256": "fb5d77288748515c15923624ee2ec286d8f87a886b87e2c48af15468aa41d6aa",
+  "config_sha256": "98d6ecafd2552fb2a05ad3c5a214d0e0182432908a56e5c8ca106f5052f33b38",
+  "family_regime_capacity_sha256": "1b2b24921619724a3a9240cc42171f695ee70a87db1038e09737aceb08380ed8",
+  "feature_schema_sha256": "5d81068dd7a5bdf04132c1dc6c5ebdc52659bc536ee802b80bdfdd07220bc1a9",
+  "fingerprint": "7cebc5293f1a435b0af380e5e78405fdaacb0556315e8a6d6a405fc172d1b4b2",
+  "generator_code_sha256": "30e0bef3ceff786f52337e4bfc57c75fa9a47591edc5a20948df130f701e9319",
+  "generator_version": "v3",
+  "historical_locks": {
+    "b2c_protocol": "5472805eddda5a11a67af53a98bf0502cba9817f222caeef0d6997adc3bf7e32",
+    "canonical_baseline": "f7ce5c02f23fb0b405ce8329061e5a8a4b3846f04d78a04fe751582afb308078",
+    "combined_split": "77f81a133c73efe96cc9aac92087295dae4794f6cc806d77b0c6fe2b9fc80ce2"
+  },
+  "historical_overlap": 0,
+  "historical_registry_sha256": "e834f1045255ca27bd402ac56656692d665fcc8dd3c2e34f53291b658553c465",
+  "identity_schema_sha256": "168d9ac0a8b306af2f9a6e12889f4e040af249ae6517e2a39cc4ea74537d278f",
+  "legal_parser_reference_cec": "400/400",
+  "parser_topology_implementation_sha256": "27ff3a5c51509937a6b9429ea40e07cf27a96519a6d46a84d7c3af0a50f3f57b",
+  "projected_620_groups_wall_seconds": 120.3224,
+  "qualification_candidates": 400,
+  "qualification_groups": 100,
+  "qualification_manifest_sha256": "149e1bc4a98701c607f975a55706f6722e14371b5295953842b43813317e03fd",
+  "qualification_rejections_sha256": "6062b939c7276dacb288b4401079c3530716dd0b264d91667e9286e9f7c9f08a",
+  "qualification_seed": 5502026,
+  "same_generator_semantics": false,
+  "same_master_seed": true,
+  "stage": "M5.4-B3A1 D3 Structural-Identity Generator Recovery",
+  "v1_v2_invalid_inventory_sha256": "3f838f735e3a6e00e496b634e89e6d2441a8efb176c0b6cc9c855fa3eadb6082",
+  "v1_v2_outputs_reused": false,
+  "zero_counts": {
+    "d3_splits": 0,
+    "formal_abc_labels": 0,
+    "formal_d3_groups": 0,
+    "formal_d3_manifest": 0,
+    "gradient_rows": 0,
+    "mapped_blif": 0,
+    "mapped_cec": 0,
+    "predictor_rows": 0
+  }
+}

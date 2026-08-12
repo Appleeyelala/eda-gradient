@@ -1,0 +1,19 @@
+{
+  "generator_version": "v3",
+  "qualification_seed": 5502026,
+  "pilot_seed": 5502027,
+  "formal_seed": 5502028,
+  "split_seed": 5502038,
+  "qualification_groups": 100,
+  "candidates_per_group": 4,
+  "max_attempts_per_group": 100,
+  "max_consecutive_parser_identity_rejections": 5000,
+  "source_minterm_count": 5,
+  "families": ["T0_exact_duplicate_control", "T1_m2_equivalent_topology", "T2_factored_distributed", "T3_balanced_unbalanced", "T4_polarity_variant", "T5_cut_profile_variant", "T6_shared_context_topology", "T7_two_eclass_interaction"],
+  "regimes": ["R0_small_shallow", "R1_medium_deeper", "R2_high_fanout_shared", "R3_nested_reconvergent", "R4_polarity_heavy", "R5_two_eclass_interaction"],
+  "identity_schema": ["function_signature", "source_topology_hash", "embedded_context_hash", "candidate_topology_hash", "parser_topology_hash", "netlist_sha256"],
+  "same_master_seed": true,
+  "same_generator_semantics": false,
+  "v1_v2_outputs_reused": false,
+  "formal_d3_generation": false
+}

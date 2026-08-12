@@ -1,0 +1,10 @@
+version,layer,inputs,unique_count,unique_input_ratio,interpretation
+v3_qualification,accepted_group_inputs,100,100,1.00000000,identity input
+v3_qualification,function_signature,100,100,1.00000000,identity input
+v3_qualification,source_topology_hash,100,100,1.00000000,parser-visible retained
+v3_qualification,embedded_context_hash,100,100,1.00000000,identity input
+v3_qualification,candidate_topology_hash,400,400,1.00000000,parser-visible retained
+v3_qualification,netlist_sha256,400,400,1.00000000,identity input
+v3_qualification,parser_topology_hash,400,400,1.00000000,parser-visible retained
+v1,function_signature,1820,1820,1.00000000,invalid: historical signature capacity leaves <=576
+v2,parser_topology_hash,200,3,0.01500000,direct frozen-emitter parser probe confirms insufficient identity space
