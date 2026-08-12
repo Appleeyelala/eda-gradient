@@ -1,0 +1,13 @@
+protocol,partition,train_groups,test_groups,identity_overlap,function_overlap,source_overlap,context_overlap
+P1,fold_0,480,120,0,0,0,0
+P1,fold_1,480,120,0,0,0,0
+P1,fold_2,480,120,0,0,0,0
+P1,fold_3,480,120,0,0,0,0
+P1,fold_4,480,120,0,0,0,0
+P2,R0_small_shallow,500,100,0,0,0,0
+P2,R1_medium_deeper,500,100,0,0,0,0
+P2,R2_high_fanout_shared,500,100,0,0,0,0
+P2,R3_nested_reconvergent,500,100,0,0,0,0
+P2,R4_polarity_heavy,500,100,0,0,0,0
+P2,R5_two_eclass_interaction,500,100,0,0,0,0
+P3,historical_to_d3,740,600,0,0,0,0

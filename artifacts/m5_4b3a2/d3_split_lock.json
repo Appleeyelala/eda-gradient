@@ -1,0 +1,17 @@
+{
+  "P1_groups": 600,
+  "P2_regimes": 6,
+  "P3_membership": [
+    740,
+    600
+  ],
+  "fingerprint": "63283e5e4590c4d78300ed46dc05287c8f41a837d5cac32b39891d4965dc4cf9",
+  "formal_manifest_sha256": "da49d973c620769abea5eeb2d982ea0ea25d57225014a84e2abf324b36ca99a0",
+  "identity_component_sha256": "abbd97ecda47292716319535a945ead1c6ef491f16f44cdee161b6bd839e6ecf",
+  "identity_only_manifest_sha256": "f3254ba525c9dd980cb4f4d988e1ee28b0ca832092ca2cebced02b75bfcb5038",
+  "label_blind_audit_sha256": "16d9bf44ba74907640832434bbc6ac7a209e073dc6577f41db2a74384235e6c3",
+  "split_builder_code_sha256": "944da9f40c36fa5eba4082e33eb2cebad0a2e1b6561b2493523348bd1652b0b6",
+  "split_manifest_sha256": "bb9763e6dba3811d6e8feeff36f9f24c3bb750d964d36d36d0568900eb67d5d9",
+  "split_seed": 5502038,
+  "stage": "M5.4-B3A2 label-blind split lock"
+}
