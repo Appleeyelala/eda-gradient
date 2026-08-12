@@ -1,0 +1,9 @@
+{
+  "failure_count": 14,
+  "formal_candidates": 2400,
+  "formal_groups": 600,
+  "historical_manifest_count": 15,
+  "pilot_groups": 20,
+  "rule": "all frozen identity fields require zero historical, pilot/formal, and internal overlap",
+  "status": "failed_integrity"
+}

@@ -1,0 +1,15 @@
+scope,peer,identity_field,current_values,peer_values,overlap,result
+formal,internal,function_signature,566,566,34,fail
+formal,pilot,function_signature,566,20,2,fail
+formal,artifacts/m5_4b3a1/qualification_manifest.jsonl,function_signature,566,100,19,fail
+formal,artifacts/m5_4b3a2/d3_pilot_manifest.jsonl,function_signature,566,20,3,fail
+formal,artifacts/m5_4b3a2/d3_formal_manifest.jsonl,function_signature,566,600,72,fail
+formal,artifacts/m5_4b3c1/qualification_manifest.jsonl,function_signature,566,116,11,fail
+formal,pilot,candidate_topology_hash,3,3,3,fail
+formal,artifacts/m5_4b3c1/qualification_manifest.jsonl,candidate_topology_hash,3,3,3,fail
+formal,pilot,parser_topology_hash,3,3,3,fail
+formal,artifacts/m5_4b3c1/qualification_manifest.jsonl,parser_topology_hash,3,3,3,fail
+pilot,artifacts/m5_4b3a1/qualification_manifest.jsonl,function_signature,20,100,1,fail
+pilot,artifacts/m5_4b3a2/d3_formal_manifest.jsonl,function_signature,20,600,3,fail
+pilot,artifacts/m5_4b3c1/qualification_manifest.jsonl,candidate_topology_hash,3,3,3,fail
+pilot,artifacts/m5_4b3c1/qualification_manifest.jsonl,parser_topology_hash,3,3,3,fail
