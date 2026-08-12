@@ -1,10 +1,10 @@
-# Benchmark "positive_reconvergence_c0" written by ABC on Wed Aug 12 12:05:08 2026
+# Benchmark "positive_reconvergence_c0" written by ABC on Wed Aug 12 12:08:33 2026
 .model positive_reconvergence_c0
 .inputs pi0 pi1 pi2 pi3
 .outputs y
-.names pi2 pi0 pi3 pi1 new_q
+.names new_positive_reconvergence_c0|q y
+1 1
+.names pi2 pi0 pi3 pi1 new_positive_reconvergence_c0|q
 --01 1
 00-1 1
-.names new_q y
-1 1
 .end

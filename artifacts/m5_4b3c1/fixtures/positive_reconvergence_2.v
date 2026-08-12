@@ -1,1 +1,2 @@
-module positive_reconvergence_c2(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; assign q = (!pi0 & pi1 & !pi2 & !pi3) | (pi0 & pi1 & !pi2 & !pi3) | (!pi0 & pi1 & pi2 & !pi3) | (pi0 & pi1 & pi2 & !pi3) | (!pi0 & pi1 & !pi2 & pi3); assign y = (q | (pi0 & pi1 & !pi2 & !pi3)); endmodule
+module v4src_positive_reconvergence(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; assign y = (!pi0 & pi1 & !pi2 & !pi3) | (pi0 & pi1 & !pi2 & !pi3) | (!pi0 & pi1 & pi2 & !pi3) | (pi0 & pi1 & pi2 & !pi3) | (!pi0 & pi1 & !pi2 & pi3); endmodule
+module positive_reconvergence_c2(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; v4src_positive_reconvergence u_source(pi0,pi1,pi2,pi3,q); assign y = (q | (pi0 & pi1 & !pi2 & !pi3)); endmodule

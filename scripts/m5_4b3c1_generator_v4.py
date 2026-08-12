@@ -7,5 +7,5 @@ def emit(gid,candidate,minterms):
  # All alternatives equal q because a and b are implicants of q. They differ
  # in reachable shared divisors and root reconvergence, which strash preserves.
  alternatives=['q',f'(q | {a})',f'(q | {b})',f'(q | ({a} | {b}))']
- return f'module {gid}_c{candidate}(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; assign q = {source}; assign y = {alternatives[candidate]}; endmodule\n'
+ return f'module v4src_{gid}(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; assign y = {source}; endmodule\nmodule {gid}_c{candidate}(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; v4src_{gid} u_source(pi0,pi1,pi2,pi3,q); assign y = {alternatives[candidate]}; endmodule\n'
 def schedule():return [(i,j) for i in range(8) for j in range(6) for _ in range(2+(1 if (i+j)%2==0 else 0))][:120]
