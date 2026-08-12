@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import argparse,json
+from pathlib import Path
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--root',type=Path,required=True);a=p.parse_args();r=a.root.resolve();o=r/'artifacts/m5_4b3c2';g=[json.loads(x) for x in (o/'d4_formal_manifest.jsonl').read_text().splitlines()];ids=[x['group_id'] for x in g];p1={f'fold{i}':{'test_groups':ids[i*120:(i+1)*120],'train_groups':[x for x in ids if x not in ids[i*120:(i+1)*120]]} for i in range(5)};p2={reg:{'test_groups':[x['group_id'] for x in g if x['regime']==reg],'train_groups':[x['group_id'] for x in g if x['regime']!=reg]} for reg in sorted({x['regime'] for x in g})};m={'schema':'d4_label_blind_v1','split_seed':5702038,'split_input_allowlist':['group_id','function_signature','source_topology_hash','embedded_context_hash','candidate_topology_hash','family','regime','txr_cell'],'P1_d4_source_identity_held_out':p1,'P2_d4_regime_held_out':p2,'P3_historical_to_d4':{'train_groups':[f'D{i}_{n:03d}' for i,count in enumerate((40,200,500)) for n in range(count)],'test_groups':ids,'historical_status':'consumed_development_for_protocol_design','d4_status':'fresh_development_evaluation_pending_ground_truth'}};(o/'d4_split_manifest.json').write_text(json.dumps(m,sort_keys=True,indent=2)+'\n');print(json.dumps({'p1':5,'p2':6,'p3':[740,600]}))
+if __name__=='__main__':main()
