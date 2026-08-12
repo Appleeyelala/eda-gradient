@@ -1,0 +1,11 @@
+{
+  "status": "invalid_pre_feature_schema_attempt",
+  "reason": "candidate feature payload contained 242 values instead of the frozen 233-descriptor schema",
+  "formal_eligible": false,
+  "training_eligible": false,
+  "evaluation_eligible": false,
+  "outputs_reused": false,
+  "abc_mapping_run": false,
+  "predictor_training": false,
+  "gradient_run": false
+}

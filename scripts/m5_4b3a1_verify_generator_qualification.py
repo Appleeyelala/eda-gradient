@@ -51,7 +51,9 @@ def main():
     assert not (root / "artifacts/m5_4b3a/d3_formal_manifest.jsonl").exists()
     assert not (root / "artifacts/m5_4b3a/d3_pre_abc_lock.json").exists()
     assert not (root / "artifacts/m5_4b3a/d3_split_lock.json").exists()
-    forbidden = [path for path in root.glob("artifacts/m5_4b3a*/**/*") if any(token in path.name.lower() for token in ("abc", "mapped", "prediction", "gradient"))]
+    # B3A1's zero-label gate applies to its own qualification scope. Later
+    # phases may legitimately carry a pre-ABC *lock*, which is not an ABC row.
+    forbidden = [path for path in (root / "artifacts/m5_4b3a1").glob("**/*") if any(token in path.name.lower() for token in ("mapped", "prediction", "gradient")) or ("abc" in path.name.lower() and "lock" not in path.name.lower())]
     assert not forbidden, f"zero-label/model gate failed: {forbidden}"
     print(json.dumps({"verified": True, "fingerprint": actual, "qualification_groups": 100, "qualification_candidates": 400, "formal_D3": False, "ABC_labels": 0, "model_rows": 0, "gradient_rows": 0}))
 

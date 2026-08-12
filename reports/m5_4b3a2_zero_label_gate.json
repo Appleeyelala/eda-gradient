@@ -1,0 +1,12 @@
+{
+  "formal_D3_groups": 600,
+  "formal_D3_candidates": 2400,
+  "formal_ABC_label_count": 0,
+  "mapped_BLIF_count": 0,
+  "mapped_CEC_count": 0,
+  "prediction_rows": 0,
+  "predictor_model_artifacts": 0,
+  "gradient_rows": 0,
+  "gradient_artifacts": 0,
+  "formal_mapping_unlock_record": "absent"
+}
