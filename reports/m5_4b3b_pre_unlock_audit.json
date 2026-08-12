@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "assignments": true,
+    "b2c_protocol": true,
+    "candidate_artifact_hashes": true,
+    "canonical_baseline": true,
+    "combined_split": true,
+    "d3_pre_abc": true,
+    "d3_split": true,
+    "family_schedule": true,
+    "formal_candidates": true,
+    "formal_groups": true,
+    "generator_qualification": true,
+    "invalid_attempts_excluded": true,
+    "legal_parser_reference_cec": true,
+    "no_label_fields": true,
+    "pilot_excluded": true,
+    "regime_schedule": true,
+    "stable_keys_unique": true,
+    "txr_schedule": true,
+    "zero_label_before_unlock": true
+  },
+  "formal_abc_label_count": 0,
+  "mapping_input_candidates": 2400,
+  "pre_unlock_status": "passed"
+}
