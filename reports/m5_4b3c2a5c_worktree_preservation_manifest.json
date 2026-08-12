@@ -1,0 +1,20 @@
+{
+  "stage": "M5.4-B3C2A5C",
+  "source_branch": "m5_4b3c2a5b-verified-backend-source-provenance",
+  "source_head": "85b920870008c106047f653f2578f4468de68a97",
+  "current_branch": "m5_4b3c2a5c-signed-source-package-retrieval",
+  "current_head_at_audit": "85b920870008c106047f653f2578f4468de68a97",
+  "tracked_changes": [],
+  "untracked_preserved": [
+    "scripts/m5_4b3c2a3_bind_protocol.py",
+    "scripts/m5_4b3c2a3_transaction.py",
+    "tests/m5_4b3c2a3/test_protocol_binding.py",
+    "historical Slurm logs",
+    "prior stage reports and evidence"
+  ],
+  "preservation_method": "non-destructive audit; no reset, checkout, or clean; prior files left untouched",
+  "files_intentionally_reused": ["configs/m5_4b3c2a5c_fedora_retrieval_protocol.json"],
+  "files_intentionally_excluded": ["production builds", "wrappers", "structural identity artifacts", "qualification/D4/mapping/model artifacts"],
+  "user_changes_lost": false,
+  "notes": "Existing unrelated untracked files were not modified or removed. Incomplete SRPM downloads are isolated under reports/m5_4b3c2a5c_unaccepted and are not dependencies."
+}

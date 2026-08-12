@@ -1,0 +1,27 @@
+{
+  "stage": "M5.4-B3C2A5C",
+  "status": "failed_source_rpm_retrieval",
+  "production_backend_builds": 0,
+  "backend_binaries_libraries": 0,
+  "canonical_labeling_wrapper": 0,
+  "exact_backend_capability_lock": 0,
+  "source_provenance_lock": 0,
+  "candidate_structural_graph_v2": "not implemented",
+  "canonical_structural_identity_v2_lock": 0,
+  "registry_v2_migrated_rows": 0,
+  "registry_v2_fingerprint": null,
+  "v5_reconnaissance_probes": 0,
+  "qualification_probes_groups_candidates": 0,
+  "qualification_locks": 0,
+  "pilot_formal_D4": 0,
+  "pre_ABC_split_locks": 0,
+  "map_a_mapped_labels_S4": 0,
+  "predictor_SVD_threshold_soft_gradient_confirmation": 0,
+  "E_graph_artifacts": 0,
+  "unaccepted_downloads": [
+    "reports/m5_4b3c2a5c_unaccepted/nauty-2.9.3-2.fc44.src.rpm",
+    "reports/m5_4b3c2a5c_unaccepted/nauty-2.9.3-2.fc44.src.rpm.zero_byte"
+  ],
+  "legacy_registry_rows": 10200,
+  "legacy_registry_fingerprint": "60c8ec94d2cb39edfa3e870f80aa21f99a5da47ede782f1f00961b2ede44f4f6"
+}
