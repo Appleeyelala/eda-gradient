@@ -1,0 +1,3 @@
+{"fixture": "positive_shared_implicant", "s3_unique_hashes": 4, "positive": true, "passed": true}
+{"fixture": "positive_reconvergence", "s3_unique_hashes": 4, "positive": true, "passed": true}
+{"fixture": "negative_wire_rename", "s3_unique_hashes": 1, "positive": false, "passed": true}

@@ -1,0 +1,1 @@
+module positive_shared_implicant_c3(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; assign q = (pi0 & !pi1 & !pi2 & !pi3) | (pi0 & pi1 & !pi2 & !pi3) | (pi0 & !pi1 & pi2 & !pi3) | (pi0 & pi1 & pi2 & !pi3) | (pi0 & !pi1 & !pi2 & pi3); assign y = (q | ((pi0 & !pi1 & !pi2 & !pi3) | (pi0 & pi1 & !pi2 & !pi3))); endmodule

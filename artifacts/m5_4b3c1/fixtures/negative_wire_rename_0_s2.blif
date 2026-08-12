@@ -1,0 +1,10 @@
+# Benchmark "negative_wire_rename_c0" written by ABC on Wed Aug 12 12:05:08 2026
+.model negative_wire_rename_c0
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names pi1 pi2 pi3 pi0 new_q
+--01 1
+00-1 1
+.names new_q y
+1 1
+.end
