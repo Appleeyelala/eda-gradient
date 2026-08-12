@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": {
+    "ground_truth_lock": true,
+    "rows": true,
+    "mapping_complete": true,
+    "cec": true,
+    "abc_hash": true,
+    "library_hash": true
+  },
+  "formal_candidates": 2400,
+  "area_spread_groups": 0
+}

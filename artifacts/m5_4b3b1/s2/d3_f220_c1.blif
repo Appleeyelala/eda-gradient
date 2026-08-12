@@ -1,0 +1,40 @@
+# Benchmark "d3_f220_c1" written by ABC on Wed Aug 12 11:48:45 2026
+.model d3_f220_c1
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f220_c1|q pi2 pi1 new_n13
+1-- 1
+.names new_n13 pi1 new_n15
+1- 1
+.names new_n15 pi3 new_n17
+1- 1
+.names new_n17 pi3 new_n19
+1- 1
+.names new_n19 pi2 new_n21
+1- 1
+.names new_n21 pi2 new_n23
+1- 1
+.names new_n23 pi3 pi2 new_n25
+1-- 1
+.names new_n25 pi3 pi2 new_n27
+1-- 1
+.names new_n27 new_n12
+1 1
+.names new_n12 pi3 new_n30
+1- 1
+.names new_n30 pi3 pi1 new_n32
+1-- 1
+.names new_n32 pi1 pi0 new_n34
+1-- 1
+.names new_n34 pi1 new_n36
+1- 1
+.names new_n36 pi3 pi1 new_n38
+1-- 1
+.names new_n38 pi3 new_n40
+1- 1
+.names new_n40 y
+1 1
+.names pi0 pi1 pi2 pi3 new_d3_f220_c1|q
+--10 1
+1101 1
+.end

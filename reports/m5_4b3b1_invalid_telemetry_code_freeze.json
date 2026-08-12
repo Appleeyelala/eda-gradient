@@ -1,0 +1,10 @@
+{
+  "invalid_telemetry_attempt": true,
+  "commit": "381f72c19315dc5db4fd7a7f5ea1677145a0be8a",
+  "reason": "pre-execution syntax error in telemetry runner",
+  "telemetry_slurm_submitted": false,
+  "telemetry_rows_created": 0,
+  "snapshots_created": 0,
+  "eligible_for_telemetry_lock": false,
+  "recovery": "new code freeze commit required before first full telemetry run"
+}

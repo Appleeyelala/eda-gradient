@@ -1,0 +1,7 @@
+regime,group_count,s0_sensitive_groups,s1_sensitive_groups,s2_sensitive_groups,s3_sensitive_groups,s4_sensitive_groups,s4_area_sensitive_groups,mean_s3_unique_hashes,mean_s4_unique_hashes,collapse_classes
+R0_small_shallow,100,100,100,100,0,0,0,1,1,"{""D_s3_strash_collapse"": 100}"
+R1_medium_deeper,100,100,100,100,0,0,0,1,1,"{""D_s3_strash_collapse"": 100}"
+R2_high_fanout_shared,100,100,100,100,0,0,0,1,1,"{""D_s3_strash_collapse"": 100}"
+R3_nested_reconvergent,100,100,100,100,0,0,0,1,1,"{""D_s3_strash_collapse"": 100}"
+R4_polarity_heavy,100,100,100,100,0,0,0,1,1,"{""D_s3_strash_collapse"": 100}"
+R5_two_eclass_interaction,100,100,100,100,0,0,0,1,1,"{""D_s3_strash_collapse"": 100}"

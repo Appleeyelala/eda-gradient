@@ -1,0 +1,57 @@
+# Benchmark "d3_f362_c0" written by ABC on Wed Aug 12 11:49:01 2026
+.model d3_f362_c0
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f362_c0|q pi0 pi1 new_n13
+1-- 1
+.names new_n13 pi0 new_n15
+1- 1
+.names new_n15 pi1 new_n17
+1- 1
+.names new_n17 pi2 pi1 new_n19
+1-- 1
+.names new_n19 pi1 new_n21
+1- 1
+.names new_n21 pi3 pi2 new_n23
+1-- 1
+.names new_n23 pi2 new_n25
+1- 1
+.names new_n25 pi2 pi1 new_n27
+1-- 1
+.names new_n27 pi0 new_n29
+1- 1
+.names new_n29 pi1 new_n31
+1- 1
+.names new_n31 pi2 pi0 new_n33
+1-- 1
+.names new_n33 new_n12
+1 1
+.names new_n12 pi1 new_n36
+1- 1
+.names new_n36 pi0 pi2 new_n38
+1-- 1
+.names new_n38 pi0 pi1 new_n40
+1-- 1
+.names new_n40 pi3 new_n42
+1- 1
+.names new_n42 pi3 new_n44
+1- 1
+.names new_n44 pi0 new_n46
+1- 1
+.names new_n46 pi1 new_n48
+1- 1
+.names new_n48 pi2 pi3 new_n50
+1-- 1
+.names new_n50 pi0 new_n52
+1- 1
+.names new_n52 pi2 pi1 new_n54
+1-- 1
+.names new_n54 pi2 pi0 new_n56
+1-- 1
+.names new_n56 y
+1 1
+.names pi3 pi1 pi0 pi2 new_d3_f362_c0|q
+-100 1
+0001 1
+1-10 1
+.end

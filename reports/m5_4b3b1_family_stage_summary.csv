@@ -1,0 +1,9 @@
+family,group_count,s0_sensitive_groups,s1_sensitive_groups,s2_sensitive_groups,s3_sensitive_groups,s4_sensitive_groups,s4_area_sensitive_groups,mean_s3_unique_hashes,mean_s4_unique_hashes,collapse_classes
+T0_exact_duplicate_control,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T1_m2_equivalent_topology,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T2_factored_distributed,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T3_balanced_unbalanced,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T4_polarity_variant,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T5_cut_profile_variant,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T6_shared_context_topology,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"
+T7_two_eclass_interaction,75,75,75,75,0,0,0,1,1,"{""D_s3_strash_collapse"": 75}"

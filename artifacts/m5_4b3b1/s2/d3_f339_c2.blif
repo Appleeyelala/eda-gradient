@@ -1,0 +1,45 @@
+# Benchmark "d3_f339_c2" written by ABC on Wed Aug 12 11:48:58 2026
+.model d3_f339_c2
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f339_c2|q pi2 pi0 new_n13
+1-- 1
+.names new_n13 pi2 pi0 new_n15
+1-- 1
+.names new_n15 pi0 new_n17
+1- 1
+.names new_n17 pi3 new_n19
+1- 1
+.names new_n19 pi0 pi2 new_n21
+1-- 1
+.names new_n21 new_n12
+1 1
+.names new_n12 pi1 new_n24
+1- 1
+.names new_n24 pi1 pi0 new_n26
+1-- 1
+.names new_n26 pi2 new_n28
+1- 1
+.names new_n28 pi1 new_n30
+1- 1
+.names new_n30 pi2 new_n32
+1- 1
+.names new_n32 pi1 new_n34
+1- 1
+.names new_n34 pi0 new_n36
+1- 1
+.names new_n36 pi2 pi3 new_n38
+1-- 1
+.names new_n38 pi3 pi2 new_n40
+1-- 1
+.names new_n40 pi3 new_n42
+1- 1
+.names new_n42 pi0 pi1 new_n44
+1-- 1
+.names new_n44 y
+1 1
+.names pi0 pi1 pi2 pi3 new_d3_f339_c2|q
+-101 1
+0000 1
+1-11 1
+.end

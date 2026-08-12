@@ -1,0 +1,43 @@
+# Benchmark "d3_f344_c3" written by ABC on Wed Aug 12 11:48:59 2026
+.model d3_f344_c3
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f344_c3|q pi2 new_n13
+1- 1
+.names new_n13 pi1 pi2 new_n15
+1-- 1
+.names new_n15 pi3 new_n17
+1- 1
+.names new_n17 pi1 new_n19
+1- 1
+.names new_n19 pi1 new_n21
+1- 1
+.names new_n21 pi3 new_n23
+1- 1
+.names new_n23 pi0 new_n25
+1- 1
+.names new_n25 pi1 new_n27
+1- 1
+.names new_n27 pi1 new_n29
+1- 1
+.names new_n29 pi2 pi3 new_n31
+1-- 1
+.names new_n31 pi1 new_n33
+1- 1
+.names new_n33 new_n12
+1 1
+.names new_n12 pi1 pi0 new_n36
+1-- 1
+.names new_n36 pi0 pi2 new_n38
+1-- 1
+.names new_n38 pi3 pi2 new_n40
+1-- 1
+.names new_n40 pi0 pi3 new_n42
+1-- 1
+.names new_n42 y
+1 1
+.names pi0 pi3 pi1 pi2 new_d3_f344_c3|q
+-100 1
+0111 1
+1-01 1
+.end
