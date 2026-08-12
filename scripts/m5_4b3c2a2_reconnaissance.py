@@ -8,7 +8,7 @@ from m5_4b3c2a2_generator_v5 import emit,signature
 from m5_1_soft_shared_dag import candidate_frontend_features
 from m5_2b_build_features import topology_descriptors,feature_names
 from m5_4b3b1_common import norm_blif_hash,sha
-from m5_0_check_cec import classify
+from m0_check_cec import classify
 
 ABC='/home/share/process/abc/abc'
 def registry(root):
