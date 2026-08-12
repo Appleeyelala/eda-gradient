@@ -1,0 +1,14 @@
+# Benchmark "qv4_018_c3" written by ABC on Wed Aug 12 12:08:37 2026
+.model qv4_018_c3
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_qv4_018_c3|q pi0 pi3 pi2 pi1 y
+-0000 1
+-0011 1
+1---- 1
+.names pi0 pi3 pi2 pi1 new_qv4_018_c3|q
+-011 1
+0000 1
+1-11 1
+1100 1
+.end
