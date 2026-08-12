@@ -1,0 +1,1 @@
+{"stage":"M5.4-B3C2A2","backend_interface_version":"candidate_backend_v1","generator_version":"v5","reconnaissance_seed":5722026,"attempted_probes":500,"families":["F0_left_deep","F1_balanced","F2_shannon","F3_partitioned","F4_left_deep","F5_balanced"],"regimes":["R0","R1","R2","R3","R4","R5"],"topology_regimes":["left","balanced","shannon","partitioned"],"map_a_allowed":false}
