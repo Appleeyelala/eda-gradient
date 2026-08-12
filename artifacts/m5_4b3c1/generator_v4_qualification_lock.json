@@ -1,0 +1,32 @@
+{
+  "assignment_encoding": "2*a+b",
+  "base_commit": "847d2cd5",
+  "config_sha256": "13ab03357f2183f9286f0631c8314bd67f5a0e6357bc3ba5b9bc22717fa782fa",
+  "fingerprint": "ba0a14fc959d6bc069bddc55781f94ada3581f23bd914101b0965023eb969f65",
+  "fixture_sha256": "dd595d860e30b340e9f28b38be675330ee6fec6f47e90869fcbe12bfee224248",
+  "future_D4_eligibility": "eligible_for_future_pre_abc_build_only",
+  "generator_code_sha256": "0bcbcf46307c5097924ab396998aac8be81eb1bc56c035b3486e0cea3e48b3e9",
+  "historical_locks": [
+    "5472805eddda5a11a67af53a98bf0502cba9817f222caeef0d6997adc3bf7e32",
+    "f7ce5c02f23fb0b405ce8329061e5a8a4b3846f04d78a04fe751582afb308078",
+    "77f81a133c73efe96cc9aac92087295dae4794f6cc806d77b0c6fe2b9fc80ce2",
+    "7cebc5293f1a435b0af380e5e78405fdaacb0556315e8a6d6a405fc172d1b4b2",
+    "9a0b8f50265920b63d8a0062a3f5a4bba2c367d50a98af754f4756a4c56c27ca",
+    "63283e5e4590c4d78300ed46dc05287c8f41a837d5cac32b39891d4965dc4cf9",
+    "7573f2b6a2fe4da2dfe28603d99b371f57df20df578f774fcc59e8e7bd8d4c27",
+    "0e1df21f40f043bf4fb50e8714657a3f9c6f306156a62844ab0bbc402dcc66c2"
+  ],
+  "manifest_sha256": "54eb7f92348e41161a411a644c957e4e00c9a8d2a3504c0c758b03057d4927fb",
+  "map_a_executions": 0,
+  "mapped_area_rows": 0,
+  "predictor_model_gradient_rows": 0,
+  "qualification_candidates": 480,
+  "qualification_groups": 120,
+  "qualification_seed": 5602026,
+  "s2_snapshot_aggregate_sha256": "5993cd0b12dea1a2b1611902984c7a372a37d901ee507d4735e7a99fb1fb7a41",
+  "s2_surviving_groups": 120,
+  "s3_snapshot_aggregate_sha256": "10780897944e8236fe0c6bc04f6d142ca8ce6b3a01b43291f655146668cafe20",
+  "s3_surviving_groups": 120,
+  "stage": "M5.4-B3C1 generator v4 qualification",
+  "telemetry_sha256": "61714a597461ed426338f81cde1a55d2c7082dc884a6b47d3f9358679f41dcab"
+}

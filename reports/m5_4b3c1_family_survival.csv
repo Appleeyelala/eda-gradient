@@ -1,0 +1,9 @@
+family,groups,s2_diverse,s3_surviving,full,partial,collapsed,mean_s3_unique
+T0_exact_duplicate_control,15,15,15,15,0,0,4
+T1_m2_equivalent_topology,15,15,15,15,0,0,4
+T2_factored_distributed,15,15,15,15,0,0,4
+T3_balanced_unbalanced,15,15,15,15,0,0,4
+T4_polarity_variant,15,15,15,15,0,0,4
+T5_cut_profile_variant,15,15,15,15,0,0,4
+T6_shared_context_topology,15,15,15,15,0,0,4
+T7_two_eclass_interaction,15,15,15,15,0,0,4

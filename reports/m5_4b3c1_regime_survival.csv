@@ -1,0 +1,7 @@
+regime,groups,s2_diverse,s3_surviving,full,partial,collapsed,mean_s3_unique
+R0_small_shallow,20,20,20,20,0,0,4
+R1_medium_deeper,20,20,20,20,0,0,4
+R2_high_fanout_shared,20,20,20,20,0,0,4
+R3_nested_reconvergent,20,20,20,20,0,0,4
+R4_polarity_heavy,20,20,20,20,0,0,4
+R5_two_eclass_interaction,20,20,20,20,0,0,4

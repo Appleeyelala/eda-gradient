@@ -1,0 +1,2 @@
+module v4src_qv4_019(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; assign y = (!pi0 & pi1 & !pi2 & !pi3) | (!pi0 & !pi1 & pi2 & !pi3) | (!pi0 & !pi1 & pi2 & pi3) | (pi0 & !pi1 & pi2 & pi3) | (!pi0 & pi1 & pi2 & pi3); endmodule
+module qv4_019_c2(pi0,pi1,pi2,pi3,y); input pi0,pi1,pi2,pi3; output y; wire q; v4src_qv4_019 u_source(pi0,pi1,pi2,pi3,q); assign y = (q | (!pi0 & !pi1 & pi2 & !pi3)); endmodule
