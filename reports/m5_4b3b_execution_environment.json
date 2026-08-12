@@ -1,0 +1,21 @@
+{
+  "slurm_mapping_job": "32455",
+  "slurm_mapping_state": "COMPLETED",
+  "mapping_workers": 16,
+  "allocated_memory": "48G",
+  "wall_time": "00:01:28",
+  "max_rss_kib": 1640096,
+  "python": "3.11.5",
+  "numpy": "1.26.3",
+  "scipy": "1.11.4",
+  "scikit_learn": "1.2.2",
+  "gpu_requested": false,
+  "mapping_failures": 0,
+  "mapped_cec_failures": 0
+  ,"slurm_regression_job": "32456"
+  ,"slurm_regression_state": "COMPLETED"
+  ,"regression_wall_time": "00:00:19"
+  ,"regression_max_rss_kib": 1388
+  ,"focused_tests_passed": 4
+  ,"historical_tests_passed": 236
+}

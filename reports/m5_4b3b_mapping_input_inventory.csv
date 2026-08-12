@@ -1,0 +1,7 @@
+source,status,candidate_count,eligible_for_mapping,included_in_mapping,reason
+D3 formal,fresh_development_benchmark,2400,True,True,frozen formal manifest
+D3 pilot,permanently_excluded_pilot,80,False,False,pilot exclusion
+B3A1 qualification,generator_qualification_only,400,False,False,qualification exclusion
+B3A v1/v2 invalid,invalid,excluded,False,False,invalid lineage
+B3A2 rejections,rejected,59,False,False,label-blind rejection lineage
+Slurm 32454,invalid_retry_excluded,0,False,False,self_exclusion_registry_capacity_failure

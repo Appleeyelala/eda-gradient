@@ -1,0 +1,7 @@
+{
+  "abc_exit_code": 0,
+  "equivalent": true,
+  "matched_failure_pattern": null,
+  "matched_success_pattern": "Networks are equivalent.  Time =     0.01 sec",
+  "status": "equivalent"
+}

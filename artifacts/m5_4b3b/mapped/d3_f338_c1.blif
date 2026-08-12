@@ -1,0 +1,19 @@
+# Benchmark "d3_f338_c1" written by ABC on Wed Aug 12 11:25:37 2026
+.model d3_f338_c1
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.gate INVx1_ASAP7_75t_R   A=pi3 Y=new_n6
+.gate AND2x2_ASAP7_75t_R  A=pi0 B=pi1 Y=new_n7
+.gate NAND2x1_ASAP7_75t_R A=pi2 B=new_n7 Y=new_n8
+.gate INVx1_ASAP7_75t_R   A=pi2 Y=new_n9
+.gate INVx1_ASAP7_75t_R   A=pi0 Y=new_n10
+.gate NOR2x1_ASAP7_75t_R  A=pi1 B=new_n10 Y=new_n11
+.gate NAND2x1_ASAP7_75t_R A=new_n9 B=new_n11 Y=new_n12
+.gate OA21x2_ASAP7_75t_R  A1=new_n12 A2=new_n6 B=new_n8 Y=new_n13
+.gate NOR2x1_ASAP7_75t_R  A=pi0 B=pi1 Y=new_n14
+.gate NAND2x1_ASAP7_75t_R A=new_n9 B=new_n14 Y=new_n15
+.gate AND2x2_ASAP7_75t_R  A=new_n10 B=pi1 Y=new_n16
+.gate NAND2x1_ASAP7_75t_R A=new_n9 B=new_n16 Y=new_n17
+.gate AO21x1_ASAP7_75t_R  A1=new_n17 A2=new_n15 B=new_n6 Y=new_n18
+.gate NAND2x1_ASAP7_75t_R A=new_n18 B=new_n13 Y=y
+.end

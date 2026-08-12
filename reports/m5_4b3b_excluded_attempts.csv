@@ -1,0 +1,2 @@
+source,status,candidate_count,eligible_for_mapping,included_in_mapping,reason
+Slurm 32454,invalid_retry_excluded,0,False,False,self_exclusion_registry_capacity_failure

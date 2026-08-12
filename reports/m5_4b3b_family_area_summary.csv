@@ -1,0 +1,9 @@
+family,candidates,area_min,area_max,area_mean,area_median
+T0_exact_duplicate_control,300,0.8,1.5,1.2750666666666666,1.3
+T1_m2_equivalent_topology,300,0.96,1.5,1.2750666666666666,1.31
+T2_factored_distributed,300,0.72,1.5,1.2517333333333334,1.3
+T3_balanced_unbalanced,300,0.67,1.5,1.2722666666666667,1.3
+T4_polarity_variant,300,0.8,1.5,1.2614666666666667,1.3
+T5_cut_profile_variant,300,0.85,1.52,1.2584,1.29
+T6_shared_context_topology,300,0.95,1.52,1.3053333333333332,1.31
+T7_two_eclass_interaction,300,0.84,1.5,1.2861333333333334,1.31

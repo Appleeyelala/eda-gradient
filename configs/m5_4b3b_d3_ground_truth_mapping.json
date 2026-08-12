@@ -1,0 +1,22 @@
+{
+  "stage": "M5.4-B3B One-Shot D3 ABC Ground-Truth Mapping",
+  "dataset_identity": "fresh_development_benchmark",
+  "independent_confirmation": false,
+  "abc_executable": "/home/share/process/abc/abc",
+  "technology_library": "configs/m0_asap7_subset.genlib",
+  "library_manifest": "configs/m0_library_manifest.csv",
+  "flow": ["read_library", "read_verilog", "strash", "map -a", "write_blif"],
+  "area_field": "abc_mapped_area",
+  "mapped_cells_field": "mapped_cells",
+  "area_parser": "m3_4_evaluate.cells_area against frozen m0_library_manifest.csv",
+  "candidate_reference_cec": "read_library; cec -n <candidate_verilog> <mapped_blif>",
+  "timeout_seconds": 300,
+  "workers": 16,
+  "tie_tolerance": 1e-9,
+  "float_format": ".12g",
+  "csv_lineterminator": "\\n",
+  "retry_policy": "no_retry_no_best_of",
+  "output_rule": "artifacts/m5_4b3b/mapped/<candidate_id>.blif",
+  "stable_key_fields": ["dataset_id", "group_id", "candidate_id", "assignment_id", "function_signature", "source_topology_hash", "embedded_context_hash", "candidate_topology_hash", "parser_topology_hash", "netlist_sha256"],
+  "permanently_excluded": ["D3 pilot", "B3A1 qualification", "B3A v1 invalid", "B3A v2 invalid", "B3A2 rejections", "Slurm 32454 invalid retry"]
+}

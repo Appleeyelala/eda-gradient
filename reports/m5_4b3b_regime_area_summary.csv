@@ -1,0 +1,7 @@
+regime,candidates,area_min,area_max,area_mean,area_median
+R0_small_shallow,400,0.76,1.5,1.2614,1.3
+R1_medium_deeper,400,0.9,1.5,1.2747,1.3050000000000002
+R2_high_fanout_shared,400,0.81,1.5,1.2742,1.3
+R3_nested_reconvergent,400,0.67,1.5,1.2694,1.3
+R4_polarity_heavy,400,0.72,1.52,1.2521,1.3
+R5_two_eclass_interaction,400,1.08,1.52,1.3073,1.31
