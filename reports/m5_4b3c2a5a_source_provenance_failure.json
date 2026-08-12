@@ -1,0 +1,14 @@
+{
+  "stage": "M5.4-B3C2A5A",
+  "status": "failed_source_provenance",
+  "candidate_backend": "nauty/Traces 2.8.8",
+  "official_source_url": "https://pallini.di.uniroma1.it/nauty2_8_8.tar.gz",
+  "download_result": "TLS certificate verification failed: certificate has expired",
+  "insecure_download_used": false,
+  "external_data_source_used": false,
+  "unverified_mirror_used": false,
+  "reason": "A source archive SHA-256 and license provenance cannot be frozen without a successfully verified official source acquisition.",
+  "backend_build_started": false,
+  "wrapper_started": false,
+  "canonical_backend_lock_created": false
+}
