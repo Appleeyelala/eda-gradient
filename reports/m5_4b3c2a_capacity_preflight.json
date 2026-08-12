@@ -1,0 +1,10 @@
+{
+  "candidate_identities_outside_v4_qualification": 0,
+  "candidate_identity_space": 3,
+  "parser_identities_outside_v4_qualification": 0,
+  "parser_identity_space": 3,
+  "probe_functions": 100,
+  "qualification_groups_possible": 0,
+  "reason": "all v4 parser/candidate identities required by a four-candidate bundle are permanently excluded by B3C1 qualification",
+  "status": "failed_capacity"
+}

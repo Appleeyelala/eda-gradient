@@ -1,0 +1,15 @@
+{
+  "dataset_id": "D4_invalid_identity_v1",
+  "status": "invalid_identity_integrity",
+  "valid_formal_D4_groups": 0,
+  "eligible_for_training": false,
+  "eligible_for_evaluation": false,
+  "eligible_for_mapping": false,
+  "eligible_for_formal_D4": false,
+  "eligible_for_confirmation": false,
+  "eligible_for_future_pilot": false,
+  "eligible_for_future_qualification": false,
+  "s2_diverse_groups": "600/600",
+  "s3_surviving_groups": "600/600",
+  "note": "S3 survival cannot override identity-integrity failure."
+}

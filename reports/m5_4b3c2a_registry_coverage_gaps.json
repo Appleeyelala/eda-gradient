@@ -1,0 +1,6 @@
+{
+  "status": "failed_registry_integrity",
+  "reason": "The available manifest-bearing source inventory does not provide independently reconstructible rows for every named M2/D0/M5.0-B historical source in the requested registry contract.",
+  "missing_or_schema_insufficient_sources": ["M2 legacy", "D0 explicit manifest", "M5.0-A explicit manifest", "M5.0-B explicit manifest", "D3 rejection rows with all candidate identities", "B3C1 mechanism fixtures with all identity fields", "Slurm 32465 identifiable identities"],
+  "policy": "These gaps are recorded as unknown coverage, never as zero overlap."
+}

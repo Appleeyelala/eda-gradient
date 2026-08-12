@@ -1,0 +1,20 @@
+{
+  "invalid_D4_batch_groups": 600,
+  "valid_formal_D4_groups": 0,
+  "valid_formal_D4_candidates": 0,
+  "D4_pre_abc_lock": "absent",
+  "D4_split_lock": "absent",
+  "map_a_executions": 0,
+  "mapped_BLIF_count": 0,
+  "S4_snapshot_count": 0,
+  "mapped_area_rows": 0,
+  "mapped_cell_rows": 0,
+  "mapped_CEC_rows": 0,
+  "predictor_model_rows": 0,
+  "predictor_prediction_rows": 0,
+  "train_fitted_SVD": 0,
+  "selected_threshold": 0,
+  "gradient_artifacts": 0,
+  "confirmation_artifacts": 0,
+  "builder_v4_1_qualification": "failed_capacity"
+}

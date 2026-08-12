@@ -1,0 +1,10 @@
+question,evidence,result,root_cause
+historical registry loaded at generation,5219c990 build_d4.py has no registry input or lookup,no,C_posthoc_audit_without_acceptance_enforcement
+pilot added before formal,build() independently emits pilot/formal with no shared registry,no,D_internal_accepted_registry_not_updated
+v3/v4 qualification and D3 formal loaded,no manifest reads other than config,no,A_registry_sources_incomplete
+current accepted identities updated,groups.append only; no identity sets exist,no,D_internal_accepted_registry_not_updated
+candidate collision rejects whole bundle,candidate hashes are recorded after emit without comparison,no,C_posthoc_audit_without_acceptance_enforcement
+function duplicates caused,rng.sample gives no without-replacement registry check; 566 unique / 600 formal,yes,D_internal_accepted_registry_not_updated
+post-hoc audit only,finalize.py computes overlap after manifests already written,yes,C_posthoc_audit_without_acceptance_enforcement
+parallel check/commit race,generation was sequential; telemetry-only ThreadPoolExecutor,not primary,
+resume registry loss,no resume implementation exists,not exercised,

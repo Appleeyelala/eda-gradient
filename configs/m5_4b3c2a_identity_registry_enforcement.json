@@ -1,0 +1,11 @@
+{
+  "stage": "M5.4-B3C2A",
+  "generator_version": "v4",
+  "builder_version": "v4.1_registry_enforced",
+  "qualification_seed": 5712026,
+  "qualification_groups": 120,
+  "candidates_per_group": 4,
+  "identity_fields": ["function_signature", "group_identity", "source_topology_hash", "embedded_context_hash", "candidate_topology_hash", "parser_topology_hash", "netlist_sha256", "stable_key"],
+  "missing_field_policy": "missing_is_not_clearance_and_is_reported",
+  "map_a_allowed": false
+}
