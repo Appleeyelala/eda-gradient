@@ -1,0 +1,3 @@
+dataset,groups,nonzero_area_spread_groups,stage_telemetry
+D2,500,498,not recomputed; source-only historical comparison
+D3,600,0,full S2/S3/S4

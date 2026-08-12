@@ -1,0 +1,3 @@
+# D3 zero-spread root cause
+
+Primary: `D_strash_structural_collapse`. S0 candidate topology hashes and S1 emitted structures differ within groups, S2 retains those differences, while S3 strash canonicalizes them. S4 consequently has no area variation. Parser-derived identity verifies frontend structural distinction, not ABC mapping-sensitive distinction. V3 qualification verified parser-visible identity, legal/parser/reference CEC and feature compatibility; it did not require S3 survival. A D4 generator qualification must add a qualification-only, label-blind ABC-internal S2/S3 survival gate before formal construction.

@@ -1,0 +1,11 @@
+{
+  "telemetry_slurm_job": "32457",
+  "telemetry_slurm_state": "COMPLETED",
+  "workers": 16,
+  "allocated_memory": "48G",
+  "wall_time": "00:01:12",
+  "max_rss_kib": 1837176,
+  "telemetry_failures": 0,
+  "b3b_mismatches": 0,
+  "gpu_requested": false
+}

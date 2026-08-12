@@ -1,0 +1,32 @@
+# Benchmark "d3_f017_c1" written by ABC on Wed Aug 12 11:48:20 2026
+.model d3_f017_c1
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f017_c1|q pi2 new_n13
+1- 1
+.names new_n13 pi3 new_n15
+1- 1
+.names new_n15 pi0 new_n17
+1- 1
+.names new_n17 pi1 new_n19
+1- 1
+.names new_n19 new_n12
+1 1
+.names new_n12 pi1 pi0 new_n22
+1-- 1
+.names new_n22 pi3 new_n24
+1- 1
+.names new_n24 pi1 pi0 new_n26
+1-- 1
+.names new_n26 pi2 pi1 new_n28
+1-- 1
+.names new_n28 pi1 new_n30
+1- 1
+.names new_n30 y
+1 1
+.names pi3 pi0 pi1 pi2 new_d3_f017_c1|q
+-110 1
+0011 1
+0101 1
+1001 1
+.end

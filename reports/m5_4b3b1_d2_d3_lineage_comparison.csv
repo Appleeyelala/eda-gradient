@@ -1,0 +1,3 @@
+item,value
+D2_flow,read_library; read_verilog; strash; map -a
+D3_flow,identical B3B flow plus diagnostics

@@ -1,0 +1,47 @@
+# Benchmark "d3_f599_c3" written by ABC on Wed Aug 12 11:49:27 2026
+.model d3_f599_c3
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f599_c3|q pi2 new_n13
+1- 1
+.names new_n13 pi2 pi0 new_n15
+1-- 1
+.names new_n15 pi3 new_n17
+1- 1
+.names new_n17 pi1 pi0 new_n19
+1-- 1
+.names new_n19 pi1 new_n21
+1- 1
+.names new_n21 pi1 new_n23
+1- 1
+.names new_n23 pi0 pi3 new_n25
+1-- 1
+.names new_n25 pi1 pi0 new_n27
+1-- 1
+.names new_n27 new_n12
+1 1
+.names new_n12 pi1 pi0 new_n30
+1-- 1
+.names new_n30 pi1 new_n32
+1- 1
+.names new_n32 pi3 new_n34
+1- 1
+.names new_n34 pi0 pi2 new_n36
+1-- 1
+.names new_n36 pi3 pi2 new_n38
+1-- 1
+.names new_n38 pi3 pi2 new_n40
+1-- 1
+.names new_n40 pi0 pi2 new_n42
+1-- 1
+.names new_n42 pi3 pi1 new_n44
+1-- 1
+.names new_n44 pi1 new_n46
+1- 1
+.names new_n46 y
+1 1
+.names pi1 pi2 pi3 pi0 new_d3_f599_c3|q
+-110 1
+0-10 1
+01-1 1
+.end

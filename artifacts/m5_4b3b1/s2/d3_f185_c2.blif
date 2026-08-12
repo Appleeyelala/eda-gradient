@@ -1,0 +1,39 @@
+# Benchmark "d3_f185_c2" written by ABC on Wed Aug 12 11:48:40 2026
+.model d3_f185_c2
+.inputs pi0 pi1 pi2 pi3
+.outputs y
+.names new_d3_f185_c2|q pi0 new_n13
+1- 1
+.names new_n13 pi2 pi1 new_n15
+1-- 1
+.names new_n15 pi2 pi1 new_n17
+1-- 1
+.names new_n17 pi1 new_n19
+1- 1
+.names new_n19 pi1 pi2 new_n21
+1-- 1
+.names new_n21 pi2 pi1 new_n23
+1-- 1
+.names new_n23 pi1 pi2 new_n25
+1-- 1
+.names new_n25 pi0 pi1 new_n27
+1-- 1
+.names new_n27 new_n12
+1 1
+.names new_n12 pi3 new_n30
+1- 1
+.names new_n30 pi2 new_n32
+1- 1
+.names new_n32 pi0 new_n34
+1- 1
+.names new_n34 pi1 new_n36
+1- 1
+.names new_n36 pi2 pi1 new_n38
+1-- 1
+.names new_n38 y
+1 1
+.names pi0 pi2 pi3 pi1 new_d3_f185_c2|q
+-001 1
+0-11 1
+0100 1
+.end

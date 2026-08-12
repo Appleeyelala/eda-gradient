@@ -1,0 +1,6 @@
+stage,sensitive_groups,mean_unique_hashes,median_unique_hashes
+S0,600,4,4.0
+S1,600,4,4.0
+S2,600,4,4.0
+S3,0,1,1.0
+S4,0,1,1.0
