@@ -1,0 +1,16 @@
+{
+  "schema": "fedora_srpm_transport_protocol_v1",
+  "stage": "M5.4-B3C2A5D",
+  "artifact_authority": ["Fedora Koji", "official Fedora repository"],
+  "target_nvr": "nauty-2.9.3-2.fc44",
+  "target_koji_build": 2904466,
+  "artifact_url": "https://kojipkgs.fedoraproject.org/packages/nauty/2.9.3/2.fc44/src/nauty-2.9.3-2.fc44.src.rpm",
+  "expected_srpm_size": 3616415,
+  "expected_archive": "nauty2_9_3.tar.gz",
+  "trusted_archive_sha512": "a39a79d1697d3f603db69dea8b5c48c631d7517f44be1a4bb6ade4f5fcf0a61edaf5886230227bba69dd9a50f5db4439a33296fae58a3397321da64828aece9c",
+  "allowed_protocols": ["HTTPS with normal certificate verification", "HTTP Range only after verified stable 206 semantics"],
+  "required_response_evidence": ["status", "Content-Length", "Content-Range", "Accept-Ranges", "Transfer-Encoding", "ETag", "Last-Modified", "redirect chain", "TLS peer/certificate summary", "client/tool/version", "exit code"],
+  "rejection_rules": ["unexpected size", "missing or inconsistent validators for range recovery", "changing ETag", "changing Last-Modified", "wrong Content-Range", "unexpected content type", "partial transfer without resumable proof", "signature or checksum mismatch"],
+  "partial_evidence_is_ineligible": true,
+  "build_prohibited": true
+}

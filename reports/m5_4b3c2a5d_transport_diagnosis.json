@@ -1,0 +1,32 @@
+{
+  "stage": "M5.4-B3C2A5D",
+  "artifact_url": "https://kojipkgs.fedoraproject.org/packages/nauty/2.9.3/2.fc44/src/nauty-2.9.3-2.fc44.src.rpm",
+  "tool": "curl 8.5.0 with OpenSSL 3.0.12",
+  "fedora_native_tool": "fedpkg/rpkg/koji CLI not installed; no tool was installed or configured during this stage",
+  "tls_verification": "normal certificate verification; no bypass used",
+  "head": {
+    "status": 200,
+    "content_length": 3616415,
+    "content_type": "application/x-rpm",
+    "accept_ranges": "bytes",
+    "last_modified": "Sat, 17 Jan 2026 18:08:40 GMT",
+    "etag": null
+  },
+  "discarded_get": {
+    "status": 200,
+    "content_length": 3616415,
+    "content_type": "application/x-rpm",
+    "body_result": "persistently slow transfer; terminated before successful completion to avoid unbounded request",
+    "etag": null,
+    "last_modified": "Sat, 17 Jan 2026 18:08:40 GMT"
+  },
+  "range_tests": [
+    {"requested": "bytes=0-1023", "status": 206, "content_range": "bytes 0-1023/3616415", "content_length": 1024, "sha256": "77c30f4eb9d6585b231b93ef84ecdc2f72d3a1f69dcb3584f6bf5ed9e9d2cdee"},
+    {"requested": "bytes=110592-111615", "status": 206, "content_range": "bytes 110592-111615/3616415", "content_length": 1024, "sha256": "138e2d953f20a6d9c25527885111d019603dc4921f0ff61aeb581287477c1f7c"}
+  ],
+  "filesystem": {"free_space": "9.4T", "quota_or_file_limit_issue": false},
+  "proxy_environment": "no proxy environment variables present",
+  "root_cause_classification": "F_range_supported_but_validator_missing; full-body transport was also persistently slow",
+  "range_capable_for_safe_assembly": false,
+  "reason": "The endpoint has no ETag. The frozen protocol rejects range assembly without stable artifact validators binding all chunks to one immutable artifact."
+}

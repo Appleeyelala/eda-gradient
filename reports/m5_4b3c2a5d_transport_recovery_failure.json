@@ -1,0 +1,20 @@
+{
+  "stage": "M5.4-B3C2A5D Official Fedora SRPM Transport Diagnosis and Content-Verified Recovery",
+  "status": "failed_range_capability",
+  "base_commit": "66ebdbf52f28a2f2e92b76c95b9b7f27f863e7f7",
+  "branch": "m5_4b3c2a5d-srpm-transport-recovery",
+  "artifact_authority": "Fedora Koji / kojipkgs.fedoraproject.org",
+  "nvr": "nauty-2.9.3-2.fc44",
+  "koji_build_id": 2904466,
+  "expected_srpm_size": 3616415,
+  "trusted_archive_sha512": "a39a79d1697d3f603db69dea8b5c48c631d7517f44be1a4bb6ade4f5fcf0a61edaf5886230227bba69dd9a50f5db4439a33296fae58a3397321da64828aece9c",
+  "diagnosis": "Official HEAD and GET headers are correct; nonadjacent range requests return correct 206 Content-Range responses. However, ETag is absent. Full-body GET remained too slow to complete during the bounded diagnostic request. The protocol forbids chunk assembly when artifact validators are missing.",
+  "complete_srpm_acquired": false,
+  "source_provenance_lock_created": false,
+  "backend_compiled": false,
+  "wrapper_implemented": false,
+  "structural_identity_implemented": false,
+  "tls_bypass_used": false,
+  "unrelated_data_source_used": false,
+  "decision": "All partial evidence remains ineligible. No archive extraction, build, or source integration was performed."
+}

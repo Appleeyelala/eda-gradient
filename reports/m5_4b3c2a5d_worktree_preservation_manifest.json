@@ -1,0 +1,13 @@
+{
+  "stage": "M5.4-B3C2A5D",
+  "source_branch": "m5_4b3c2a5c-signed-source-package-retrieval",
+  "source_head": "66ebdbf52f28a2f2e92b76c95b9b7f27f863e7f7",
+  "branch": "m5_4b3c2a5d-srpm-transport-recovery",
+  "tracked_changes_at_start": ["reports/m5_4b3c2a5c_unaccepted/nauty-2.9.3-2.fc44.src.rpm.zero_byte (externally modified after A5C commit; preserved evidence-only)"],
+  "untracked_preserved": ["B3C2A3 protocol/transaction prototypes", "identity audit tests", "historical Slurm logs", "prior stage evidence"],
+  "preservation_method": "non-destructive audit; no reset, checkout, or clean; no user files deleted or overwritten",
+  "files_intentionally_reused": ["A5C Fedora identity and prior retrieval evidence"],
+  "files_intentionally_excluded": ["backend builds", "wrappers", "structural identity", "registry migration", "v5/qualification/D4/mapping/model artifacts"],
+  "user_changes_lost": false,
+  "note": "Both A5C partial-evidence paths remain ineligible as source regardless of their current contents."
+}

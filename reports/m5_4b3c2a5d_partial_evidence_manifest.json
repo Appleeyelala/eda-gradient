@@ -1,0 +1,33 @@
+{
+  "stage": "M5.4-B3C2A5D",
+  "retrieval_url": "https://kojipkgs.fedoraproject.org/packages/nauty/2.9.3/2.fc44/src/nauty-2.9.3-2.fc44.src.rpm",
+  "authoritative_expected_size": 3616415,
+  "items": [
+    {
+      "path": "reports/m5_4b3c2a5c_unaccepted/nauty-2.9.3-2.fc44.src.rpm",
+      "size": 110592,
+      "sha256": "4823381f00c455aca36efa4666d2ff191dfd2863a31772c2605ff15b48d14915",
+      "sha512": "8aab15e68a1cd10ccc628eebdf4191f45033a85a04496b2da19ee101f2a93eab77376357ba159656107bb35ad1b4095d9f418fb10e18d40a55f64cb57eceaa39",
+      "file_magic": "RPM v3.0 src",
+      "retrieval_timestamp": "2026-08-12T15:56:06+08:00",
+      "http_status": "not accepted; partial-transfer evidence",
+      "exit_code": "not a successful acquisition",
+      "accepted_as_source": false,
+      "eligible_for_extraction": false,
+      "eligible_for_build": false
+    },
+    {
+      "path": "reports/m5_4b3c2a5c_unaccepted/nauty-2.9.3-2.fc44.src.rpm.zero_byte",
+      "size": 3616415,
+      "sha256": "ced7d65f27c428faeebfe8e5164e0a318916dd891270e2b7360d6391db23c65b",
+      "sha512": "e64dea7a0b955eea6f6eff433dba8e84a21feb9ab3187fe5ee76876de14a90a4884b36c40ed28110d9f173163d69f36b8afc4befc941c216612d1859598ae543",
+      "file_magic": "RPM v3.0 src",
+      "retrieval_timestamp": "2026-08-12T16:20:16+08:00",
+      "http_status": "provenance not recorded; externally modified after A5C commit",
+      "exit_code": "unknown",
+      "accepted_as_source": false,
+      "eligible_for_extraction": false,
+      "eligible_for_build": false
+    }
+  ]
+}
