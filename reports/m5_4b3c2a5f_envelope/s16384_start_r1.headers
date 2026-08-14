@@ -1,0 +1,21 @@
+HTTP/1.1 206 Partial Content
+Date: Fri, 14 Aug 2026 05:39:28 GMT
+Server: Apache
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Accept-Ranges: bytes
+Age: 1
+Apptime: D=16378
+Content-Length: 16384
+Content-Range: bytes 0-16383/3616415
+Content-Type: application/x-rpm
+Last-Modified: Sat, 17 Jan 2026 18:08:40 GMT
+Referrer-Policy: same-origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Via: 1.1 kojipkgs01.rdu3.fedoraproject.org (Varnish/8.0)
+X-Content-Type-Options: nosniff
+X-Fedora-Appserver: kojipkgs01.rdu3.fedoraproject.org
+X-Fedora-Proxyserver: proxy10.rdu3.fedoraproject.org
+X-Fedora-Requestid: an6qEZxPoCl2yPhC8-kvvQAAI9g
+X-Frame-Options: SAMEORIGIN
+X-Varnish: 206677276 206842112
+X-Xss-Protection: 1; mode=block
