@@ -1,0 +1,6 @@
+check,passed,value
+split_lock,True,77f81a133c73efe96cc9aac92087295dae4794f6cc806d77b0c6fe2b9fc80ce2
+rows,True,2960
+groups,True,740
+labels_finite,True,2960/2960
+cec_legal,True,frozen B1 locks
