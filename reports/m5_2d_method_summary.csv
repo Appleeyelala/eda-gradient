@@ -1,0 +1,5 @@
+method,groups,mean_regret,median_regret,worst_regret,tie_aware_recovery,corrections_vs_proxy,new_errors_vs_proxy
+proxy,40,0.062,0.0,0.26,0.525,0,0
+predictor,40,0.04025,0.0,0.21999999999999986,0.75,9,0
+soft_corner,40,0.04025,0.0,0.21999999999999986,0.75,9,0
+gradient,40,0.04025,0.0,0.21999999999999986,0.75,9,0
