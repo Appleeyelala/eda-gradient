@@ -1,0 +1,18 @@
+{
+  "candidates": 300,
+  "cec_rate": 1.0,
+  "diagnosis": "B: M3 matches M1 soft greedy, but M1 soft ranking is not equivalent to M0 hard ranking.",
+  "groups": 50,
+  "m3_m0_gap_max": 0.050000000000000044,
+  "m3_m0_gap_nonzero_groups": 10,
+  "m3_oracle_recovery": 0.8,
+  "m3_soft_greedy_agreement": 1.0,
+  "objective_max_abs_error": 1.1102230246251565e-16,
+  "runs": 250,
+  "soft_greedy_m0_gap_max": 0.050000000000000044,
+  "soft_greedy_m0_gap_nonzero_groups": 10,
+  "soft_m0_kendall_mean": 0.8827738927738927,
+  "soft_m0_spearman_mean": 0.8687363214882992,
+  "soft_to_hard_gap_max": 2.220446049250313e-16,
+  "soft_to_hard_gap_mean": 2.7755575615628915e-18
+}
