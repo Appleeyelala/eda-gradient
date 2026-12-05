@@ -1,0 +1,57 @@
+{
+  "folds": {
+    "0": [
+      "m5b_g000",
+      "m5b_g005",
+      "m5b_g010",
+      "m5b_g015",
+      "m5b_g020",
+      "m5b_g025",
+      "m5b_g030",
+      "m5b_g035"
+    ],
+    "1": [
+      "m5b_g001",
+      "m5b_g006",
+      "m5b_g011",
+      "m5b_g016",
+      "m5b_g021",
+      "m5b_g026",
+      "m5b_g031",
+      "m5b_g036"
+    ],
+    "2": [
+      "m5b_g002",
+      "m5b_g007",
+      "m5b_g012",
+      "m5b_g017",
+      "m5b_g022",
+      "m5b_g027",
+      "m5b_g032",
+      "m5b_g037"
+    ],
+    "3": [
+      "m5b_g003",
+      "m5b_g008",
+      "m5b_g013",
+      "m5b_g018",
+      "m5b_g023",
+      "m5b_g028",
+      "m5b_g033",
+      "m5b_g038"
+    ],
+    "4": [
+      "m5b_g004",
+      "m5b_g009",
+      "m5b_g014",
+      "m5b_g019",
+      "m5b_g024",
+      "m5b_g029",
+      "m5b_g034",
+      "m5b_g039"
+    ]
+  },
+  "group_count": 40,
+  "protocol": "group-held-out; source function/topology connected components",
+  "schema_version": 1
+}

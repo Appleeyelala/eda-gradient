@@ -1,0 +1,10 @@
+feature_name,global_min,global_max,global_mean,global_std,varying_groups,zero_variance_group_ratio,abc_descriptive_spearman
+unique_dag_node_count,6.0,10.0,8.0,1.4142135623730951,0,1.0,0.8654634946677604
+tree_unfolded_node_count,9.0,17.0,13.0,2.8284271247461903,0,1.0,0.8654634946677604
+operator_count,6.0,10.0,8.0,1.4142135623730951,0,1.0,0.8654634946677604
+inversion_edge_count,1.0,5.0,3.025,1.3320566804757221,0,1.0,0.4879643736083441
+shared_node_count,1.0,1.0,1.0,0.0,0,1.0,unavailable
+max_fanout,2.0,2.0,2.0,0.0,0,1.0,unavailable
+reconvergence_count,3.0,3.0,3.0,0.0,0,1.0,unavailable
+logic_depth,5.0,9.0,7.0,1.4142135623730951,0,1.0,0.8654634946677604
+reachable_eclass_count,10.0,18.0,14.0,2.8284271247461903,0,1.0,0.8654634946677604

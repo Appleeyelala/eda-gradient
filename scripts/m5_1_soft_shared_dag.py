@@ -9,11 +9,13 @@ an EClass is instantiated at most once.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
+import re
 from typing import Mapping, Sequence
 
 import torch
 
-from m5_0_shared_dag import ExtractionError, decode, encode
+from m5_0_shared_dag import ENode, ExtractionError, SharedDAG, decode, encode
 
 
 FEATURE_NAMES = (
@@ -110,3 +112,121 @@ def exhaustive_synthetic_optimum(rows: Sequence[HardExtraction]) -> tuple[int, t
 
 def hard_assignment_from_logits(logits_a: torch.Tensor, logits_b: torch.Tensor) -> int:
     return encode(int(torch.argmax(logits_a).item()), int(torch.argmax(logits_b).item()))
+
+
+class _ExprParser:
+    """Small parser for the frozen emitter's non-ANSI AND/OR/INV expressions."""
+    def __init__(self, text):
+        self.tokens = re.findall(r"[A-Za-z_][A-Za-z0-9_]*|[~&|()]", text)
+        self.pos = 0
+
+    def parse(self):
+        value = self._or()
+        if self.pos != len(self.tokens):
+            raise ExtractionError("unparsed Verilog expression")
+        return value
+
+    def _or(self):
+        value = self._and()
+        while self._take("|"):
+            value = ("OR", value, self._and())
+        return value
+
+    def _and(self):
+        value = self._atom()
+        while self._take("&"):
+            value = ("AND", value, self._atom())
+        return value
+
+    def _atom(self):
+        inv = self._take("~")
+        if self._take("("):
+            value = self._or()
+            if not self._take(")"):
+                raise ExtractionError("unclosed Verilog expression")
+        elif self.pos < len(self.tokens):
+            value = ("WIRE", self.tokens[self.pos]); self.pos += 1
+        else:
+            raise ExtractionError("empty Verilog expression")
+        return ("INV", value) if inv else value
+
+    def _take(self, token):
+        if self.pos < len(self.tokens) and self.tokens[self.pos] == token:
+            self.pos += 1
+            return True
+        return False
+
+
+def _module_texts(text):
+    modules = {}
+    for match in re.finditer(r"module\s+(\w+)\s*\([^;]*\);(.*?)endmodule", text, re.S):
+        modules[match.group(1)] = match.group(2)
+    return modules
+
+
+def verilog_shared_dag(path: str | Path) -> SharedDAG:
+    """Parse one frozen M5.0-B wrapper into a memoized shared Boolean DAG.
+
+    The wrapper has one source-module instance and a top module whose wires are
+    emitted in deterministic order.  The parser intentionally accepts only
+    this conservative emitter grammar; unsupported syntax fails closed.
+    """
+    text = Path(path).read_text()
+    modules = _module_texts(text)
+    if len(modules) < 2:
+        raise ExtractionError("expected source and wrapper modules")
+    top_name = list(modules)[-1]; body = modules[top_name]
+    source_match = re.search(r"(\w+)\s+u_source\s*\(([^;]+)\);", body)
+    if not source_match:
+        raise ExtractionError("expected frozen source instance")
+    source_name = source_match.group(1)
+    source_body = modules.get(source_name)
+    if source_body is None:
+        raise ExtractionError("missing source module")
+    source_assign = re.search(r"assign\s+y\s*=\s*(.*?);", source_body, re.S)
+    if not source_assign:
+        raise ExtractionError("missing source assignment")
+    assignments = {name: expr.strip() for name, expr in re.findall(r"assign\s+(\w+)\s*=\s*(.*?);", body, re.S)}
+    if "y" not in assignments:
+        raise ExtractionError("missing wrapper output assignment")
+    nodes, order, memo = {}, [], {}
+    def materialize(ast, env):
+        kind = ast[0]
+        if kind == "WIRE":
+            name = ast[1]
+            if name in env: return env[name]
+            node = "pi_" + name
+            if node not in nodes:
+                if not name.startswith("pi"):
+                    raise ExtractionError("unresolved Verilog wire: " + name)
+                nodes[node] = ENode("PI", pi=int(name[2:])); order.append(node)
+            return node, False
+        if kind == "INV":
+            child, inv = materialize(ast[1], env); return child, not inv
+        op, left, right = ast
+        lnode, linv = materialize(left, env); rnode, rinv = materialize(right, env)
+        key = (op, lnode, linv, rnode, rinv)
+        node = memo.get(key)
+        if node is None:
+            node = "n_%04d" % len(memo); memo[key] = node
+            nodes[node] = ENode(op, ((lnode, linv), (rnode, rinv))); order.append(node)
+        return node, False
+    source_ast = _ExprParser(source_assign.group(1)).parse()
+    source_value = materialize(source_ast, {})
+    env = {"q": source_value}
+    for name, expr in assignments.items():
+        if name == "y": continue
+        env[name] = materialize(_ExprParser(expr).parse(), env)
+    root, root_inv = materialize(_ExprParser(assignments["y"]).parse(), env)
+    if root_inv:
+        # Preserve complemented PO without inventing a node; represent it as an
+        # explicit inverter edge by adding a one-input legal node is outside the
+        # M5.0 operator set, so reject unsupported top-level polarity here.
+        raise ExtractionError("top-level complemented output unsupported")
+    return SharedDAG(root, nodes, order)
+
+
+def candidate_frontend_features(path: str | Path) -> tuple[str, dict]:
+    dag = verilog_shared_dag(path)
+    metrics = dag.metrics()
+    return dag.topology_hash(), {name: metrics[name] for name in FEATURE_NAMES}

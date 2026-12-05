@@ -1,0 +1,7 @@
+item,value
+v2_lock_fingerprint,d04417a117eeb699111140352971d422aedc1593444c65d6b0debdea48fb1035
+feature_source,recomputed frozen Verilog through M5.1 parser
+labels,B2 area plus B3 equality audit; audit only
+dataset_role,development/diagnostic only
+predictor_training,false
+abc_used_for_proxy_score,false
