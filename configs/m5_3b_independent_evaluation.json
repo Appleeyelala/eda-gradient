@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "tie_tolerance": 1e-12,
+  "regret": "selected_abc_area - group_minimum_abc_area",
+  "normalized_regret": "regret / group_minimum_abc_area, zero_when_minimum_zero",
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 2026052,
+  "random_baseline": "exact_uniform_expectation_over_four_candidates",
+  "families": "T0-T7 from frozen fresh manifest",
+  "pilot_included": false,
+  "evaluation_after_mapping_retrain": false
+}

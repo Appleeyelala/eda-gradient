@@ -1,0 +1,11 @@
+{
+  "abc_flow": "read_library; read_verilog; strash; map -a; write_blif",
+  "area_schema": "abc_mapped_area finite nonnegative",
+  "benchmark_fingerprint": "6fb4823c870eb46c092b8c46489d268be0b3d82fcdefcdbeb78490aca59fa84c",
+  "candidate_count": 800,
+  "fingerprint": "869808233177c36306c952feba736ba11b1998ce0beb8335026828b07d7bd394",
+  "library_sha256": "249e5506a82552273e29aab7b1d7409c776dacba079c122b8246177b4e6ec788",
+  "mapped_cec_count": 800,
+  "mapping_jsonl_sha256": "46c676a9df8e89b0ed055fc4c3849a844651aed7cbcc5a697f86a525eb7b471d",
+  "schema_version": 1
+}

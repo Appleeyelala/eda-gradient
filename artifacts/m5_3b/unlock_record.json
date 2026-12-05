@@ -1,0 +1,13 @@
+{
+  "abc": "/home/share/process/abc/abc",
+  "acknowledge_one_shot": true,
+  "benchmark_fingerprint": "6fb4823c870eb46c092b8c46489d268be0b3d82fcdefcdbeb78490aca59fa84c",
+  "candidate_count": 800,
+  "code_commit": "4ef06a2f806a293fe790ed4b489e6358b4853645",
+  "evaluation_config_hash": "a8197eebf70ff18e2e83479ed1b9152febf3fe634b937db41f75fb509547fb63",
+  "library_sha256": "249e5506a82552273e29aab7b1d7409c776dacba079c122b8246177b4e6ec788",
+  "model_freeze_bundle": "c30a76a38a1cfe0634b59233fc4c03dfd7b34234dfc8b41eb964db0042d17ff7",
+  "prediction_fingerprint": "1d71c6ad822731b7a1263d221e6848e95ddb6a702685e422b57bc57183b02b30",
+  "slurm_job": "32288",
+  "timestamp": "2026-08-11T02:52:14Z"
+}
